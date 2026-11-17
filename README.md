@@ -1,7 +1,11 @@
-# Bestiary Studio desktop prototype
+﻿# Bestiary Studio desktop prototype
 
-Native Unity 6000.6.8f1 Windows desktop. Run `build/BestiaryStudio.exe` to open Director, then choose **Open Program**. Program is a separate process of the same executable; capture its `Bestiary Studio - Program` window in OBS. Director is private and silent.
+Native Unity 6000.6.8f1 Windows desktop. Run `build/BestiaryStudio.exe` to open Director, then choose **Open Program**. Program is a separate process; capture its `Bestiary Studio - Program` window and application audio in OBS. Director controls, transcript, setup and diagnostics stay private.
 
-This build starts in **silent rehearsal**. The supplied sheets are source previews, not approved rigs. Voice, microphone transcription, playback, lip sync, installer, and a finished broadcast interview are not implemented. Generated text, when the configured local model is available, is private and unheard; no synthetic or stock voice fallback is used.
+This build starts in **rehearsal**. Source sheets and configurable calling crops remain unapproved artwork, not finished talking rigs. Live readiness still requires separately verified prerequisites. No stock voice or canned response is substituted.
+
+Choose a cast member, then **Prepare**. Setup discovers installed Ollama models and Voicebox profiles, saves the local URLs and selected model, microphone, Faster Whisper model path and per-character voice profile. Capability probes run only when explicitly requested. Episode and Cast edits topic, call reason, brief, persona and editable memory. Arm Callers configures eligible cast, timeout, cooldown and DND. Art Crop saves normalized source coordinates outside the build, shared by Director and Program. Conversation accepts typed input or a bounded microphone recording; review the transcription before sending. Interrupt and mute stop Program output; only fully completed playback is acknowledged when no reliable word timing is available. Saved conversation history contains only acknowledged heard text.
+
+Missing services, unselected models and profiles are reported in private setup. Voicebox, the local transcription model, real microphone capture, OBS and voice identity must be verified on the target machine before relying on them. No approved rig, lip sync, installer or sustained broadcast validation is claimed.
 
 Rebuild with PowerShell `./scripts/build.ps1` on a machine with the Unity editor at the path configured in that script. The development build requires Python 3.11: it looks for `build/python/python.exe`, then `BESTIARY_PYTHON`, then the Python installation on Ian's machine. The script copies the worker, schemas, and cast package alongside the player. Worker data defaults to `%LOCALAPPDATA%/BestiaryStudio`; a private per-launch token and runtime info are placed in a temporary session directory. The Director owns its worker and Program child.

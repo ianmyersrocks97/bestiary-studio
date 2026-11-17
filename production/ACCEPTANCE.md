@@ -14,6 +14,8 @@ This is the first implementation pass, not a completed broadcast release. Source
 
 Eight canonical source characters: Venture Vulture (P-076), Market Capture (P-080), Prompt Emperor (P-079), Crypto Christ (P-073), Chancellor Spreadsheet (P-068), Budget Banshee (P-071), NFT Necromancer (P-074), Subscription Vampire (P-075). Crypto Christ source PDF and PNG are the same character. Roster positions are separate from printed sheet IDs.
 
+Continuation update, 2026-11-16: saved setup/context/profile mappings, runtime calling crops, bounded local transcription, reference enrollment, opted-in Program audio delivery, and armed caller timeout/cooldown controls are implemented. Twenty-four worker tests, CLI smoke, real native saves/restart, QA-tone playback/cue/interruption, actual local Whisper HTTP transcription and installed Voicebox enrollment passed. See CONTINUATION-REPORT.md for evidence and its limits. Approved rigs, original voice audition, continuous conversation, lip sync, installer, OBS and endurance gates remain open; the table above describes the preceding preview baseline.
+
 Review roles: Terra implements native app; Luna implements worker/packages; NVIDIA Nemotron independently reviews the integrated artifact. Parent assesses evidence and routes defects back to the coders. No parent implementation code.
 
 Acceptance targets must be measured, never inferred from code: warm 50-turn latency median <=2s / p95 <=4s; interruption audio stop <=200ms after confirmed speech; lip sync <100ms reported with actual mode; 1080p30 under inference+OBS; 20-30 minute unscripted offline endurance and recovery test. These remain unverified until the full audio/render pipeline exists.

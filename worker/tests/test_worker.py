@@ -14,7 +14,7 @@ from http.server import ThreadingHTTPServer
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from server import Engine, Ollama, make_handler, safe_package_path, load_catalog
+from server import Engine, Ollama, make_handler, safe_package_path, load_catalog, voicebox_audio, decode_header_text
 from importer import validate_archive
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -141,6 +141,7 @@ class WorkerTests(unittest.TestCase):
         self.assertEqual(self.engine.call_state, "connected")
 
     def test_stale_pending_attempt_cannot_answer_or_decline_retry(self):
+        self.engine.cooldown=0
         attempt_old = self.cmd("queue", character_id=self.cid)["pending_attempt_id"]
         self.cmd("decline", character_id=self.cid, attempt_id=attempt_old)
         attempt_new = self.cmd("queue", character_id=self.cid)["pending_attempt_id"]
@@ -151,6 +152,24 @@ class WorkerTests(unittest.TestCase):
         self.assertEqual(self.engine.pending, self.cid)
         self.assertEqual(self.engine.pending_attempt_id, attempt_new)
         self.assertEqual(self.engine.call_state, "ringing")
+
+    def test_timeout_and_decline_apply_cooldown_before_requeue(self):
+        self.engine.arm_timeout=5
+        self.cmd("queue",character_id=self.cid)
+        self.engine.pending_since=time.monotonic()-6
+        self.assertTrue(self.engine.expire_pending())
+        with self.assertRaisesRegex(RuntimeError,"cooldown"):
+            self.cmd("queue",character_id=self.cid)
+        # Cooldown state survives restart and also covers explicit decline.
+        self.engine.cooldown=0
+        attempt=self.cmd("queue",character_id=self.cid)["pending_attempt_id"]
+        self.cmd("decline",character_id=self.cid,attempt_id=attempt)
+        self.engine.cooldown=30
+        with self.assertRaisesRegex(RuntimeError,"cooldown"):
+            self.cmd("queue",character_id=self.cid)
+        restored=Engine(ROOT,Path(self.tmp.name),True,FakeOllama())
+        try: self.assertIn(self.cid,restored.last_ended)
+        finally: restored.store.db.close()
 
     def test_unready_live_mode_rejects_queue_and_answer_without_mutation(self):
         live = Engine(ROOT, Path(self.tmp.name)/"live", False, FakeOllama())
@@ -183,6 +202,83 @@ class WorkerTests(unittest.TestCase):
         self.assertEqual(health["mode"], "silent_rehearsal")
         self.assertFalse(health["voice_ready"])
         self.assertFalse(health["microphone_ready"])
+
+    def test_saved_character_context_is_used_for_generation_and_persists(self):
+        session = self.connect()
+        self.engine.store.save_context(self.cid, "Edited persona", "Remember the host challenged the deal", "Episode: market collapse")
+        captured = {}
+        def generate(persona, question, timeout=18):
+            captured["persona"] = persona
+            return "Context-aware reply"
+        self.engine.ollama.generate = generate
+        self.cmd("submit_text", session_id=session, character_id=self.cid, text="What changed?")
+        for _ in range(100):
+            state = self.engine.director_state()
+            if state["reply_status"] == "ready": break
+            time.sleep(.01)
+        self.assertIn("Edited persona", captured["persona"])
+        self.assertIn("Remember the host challenged the deal", captured["persona"])
+        self.assertIn("Episode: market collapse", captured["persona"])
+        saved = self.engine.store.context(self.cid, "fallback")
+        self.assertEqual(saved["persona"], "Edited persona")
+        self.assertEqual(saved["memory"], "Remember the host challenged the deal")
+
+    def test_audio_ack_saves_only_current_segment_heard_prefix_once(self):
+        session=self.connect(); self.engine.turn=1; self.engine.sequence=4
+        sid="opaque-segment-id"
+        self.engine.audio_segments[sid]={"audio":b"RIFF","session":session,"turn":1,"sequence":4,"character":self.cid,"acknowledged":False,"created":time.monotonic()}
+        self.engine.audio_segment_id=sid; self.engine.audio_text="The deal changed after the vote."
+        body={"command":"acknowledge_playback","session_id":session,"character_id":self.cid,"turn_id":1,"sequence":4,"segment_id":sid,"heard_text":"The deal changed"}
+        self.engine.command(body)
+        self.assertEqual(self.engine.store.history(self.cid)[-1]["text"],"The deal changed")
+        with self.assertRaisesRegex(RuntimeError,"stale_or_duplicate_ack"):
+            self.engine.command(body)
+
+    def test_settings_and_voice_profile_ids_survive_engine_restart(self):
+        self.engine.configure("voice_rehearsal_enabled",True)
+        self.engine.store.set_setting("topic","banking hearing")
+        with self.engine.store.lock:
+            self.engine.store.db.execute("INSERT INTO voice_profiles VALUES(?,?)",(self.cid,"profile-1")); self.engine.store.db.commit()
+        other=Engine(ROOT,Path(self.tmp.name),True,FakeOllama())
+        try:
+            self.assertTrue(other.settings["voice_rehearsal_enabled"])
+            self.assertEqual(other.store.get_setting("topic",""),"banking hearing")
+            self.assertEqual(other.profile_ids[self.cid],"profile-1")
+        finally: other.store.db.close()
+
+    def test_voicebox_refuses_uninstalled_voice_weights_without_generation_request(self):
+        profile=io.BytesIO(b'{"id":"p1","default_engine":"qwen"}')
+        inventory=io.BytesIO(b'{"models":[{"model_name":"qwen-tts-1.7B","downloaded":false}]}')
+        with patch("server.urllib.request.urlopen",side_effect=[profile,inventory]) as open_url:
+            with self.assertRaisesRegex(RuntimeError,"voicebox_model_not_installed"):
+                voicebox_audio("http://127.0.0.1:17494","p1","Hello")
+            self.assertEqual(open_url.call_count,2)
+
+    def test_voice_enrollment_headers_decode_percent_encoded_utf8_and_plain_ascii(self):
+        self.assertEqual(decode_header_text("Venture%20Vulture%20%E2%80%94%20%E9%87%91"),"Venture Vulture — 金")
+        self.assertEqual(decode_header_text("corrected plain transcript"),"corrected plain transcript")
+
+    def test_saved_ollama_selection_is_rehydrated_without_inference(self):
+        self.engine.store.set_setting("ollama_url","http://127.0.0.1:11434")
+        self.engine.store.set_setting("ollama_model","saved-model")
+        with patch("server.urllib.request.urlopen",return_value=io.BytesIO(b'{"models":[{"name":"saved-model"}]}')):
+            restored=Engine(ROOT,Path(self.tmp.name),True,Ollama("http://127.0.0.1:11434",""))
+        try:
+            self.assertEqual(restored.ollama.model,"saved-model")
+            self.assertTrue(restored.ollama.installed)
+            self.assertFalse(restored.ollama.ready)
+        finally: restored.store.db.close()
+
+    def test_voicebox_failure_does_not_poison_verified_ollama_reply(self):
+        session=self.connect(); self.engine.ollama.mark_inference_verified(); self.engine.ollama.generate=lambda *a,**k:"spoken answer"
+        self.engine.profile_ids[self.cid]="profile"
+        self.engine.settings["voice_rehearsal_enabled"]=True
+        with patch("server.voicebox_audio",side_effect=RuntimeError("weights missing")):
+            self.engine._generate(session,0,0,self.cid,"persona","question")
+        self.assertTrue(self.engine.ollama.ready)
+        self.assertEqual(self.engine.reply_status,"ready")
+        self.assertEqual(self.engine.reply_text,"spoken answer")
+        self.assertEqual(self.engine.last_error,"voice_generation_failed")
 
     def test_generation_completes_after_cue_and_updates_identity(self):
         started = threading.Event(); release = threading.Event()
@@ -274,7 +370,7 @@ class WorkerTests(unittest.TestCase):
         self.assertEqual(state["reply_text"], "A fresh answer to: What is the question?")
         self.assertEqual(self.engine.program_state()["speech_text"], "")
         self.assertEqual(self.engine.store.count_heard(self.cid), 0)
-        with self.assertRaisesRegex(RuntimeError, "playback_unavailable"):
+        with self.assertRaisesRegex(RuntimeError, "stale_or_duplicate_ack"):
             self.cmd("acknowledge_playback", session_id=session, character_id=self.cid, turn_id=state["turn_id"], sequence=state["sequence"], heard_text=state["reply_text"])
         self.assertEqual(self.engine.store.count_heard(self.cid), 0)
 

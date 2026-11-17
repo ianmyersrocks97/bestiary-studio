@@ -1,0 +1,13 @@
+# Installed dependency evidence, continued build
+
+Observed on Ian's Windows machine on 2026-11-16. These are capability checks, not completed interview or performance claims.
+
+- Unity editor: `C:/Users/ianmy/Unity/Hub/Editor/6000.6.8f1/Editor/Unity.exe`. Existing unrelated Editor windows remain untouched. Target local source: `D:/Bestiary-Studio`, branch `main`, no remote/public URL.
+- Worker Python: `C:/Users/ianmy/AppData/Local/Programs/Python/Python311/python.exe`. `importlib.util.find_spec` found Faster Whisper, NumPy and SoundFile. Torch is absent in this Python; transcription uses existing CTranslate2 on CPU int8.
+- Complete cached Faster Whisper model: `C:/Users/ianmy/.cache/huggingface/hub/models--Systran--faster-whisper-small.en/snapshots/d1d751a5f8271d482d14ca55d9e2deeebbae577f`. Includes model.bin (483,545,366 bytes), config, tokenizer and vocabulary. No new model download is required for the selected local transcription path.
+- Ollama authenticated external service is not required; local `127.0.0.1:11434/api/tags` listed only `myr5-hold-local:latest`, Qwen3.5 9B Q4_K_M, 5,627,044,373 bytes. `/api/ps` initially empty. Discovery did not load it. The application must leave model selection explicit.
+- GPU query before inference: NVIDIA RTX 5070 Ti, 16,303 MiB total, 2,130 MiB used. This is one observation, not a reserved resource or an inference benchmark.
+- Voicebox installed at `C:/Program Files/Voicebox`, executable version 0.5.0; matching source at `D:/External Tools/voicebox`. No initial Voicebox listener on 8000/17493. A task-owned installed CPU server was started on `127.0.0.1:17494` with an isolated data directory `D:/temp/BestiaryVoiceboxProbe`, HF/Transformers offline flags and no backend/model files. Its actual `/health` returned healthy, model_loaded=false, GPU unavailable. `/openapi.json` identifies API version 0.5.0 and was saved in that isolated directory. No synthesis model was loaded.
+- Read-only counts in the existing user Voicebox database: 0 profiles, 0 samples. No original character voice enrollment can be claimed. The application must support recording/enrollment and keep absent voice identity visible.
+
+Adapter references: actual installed Voicebox 0.5.0 OpenAPI/source is the primary compatibility evidence. Ollama's [chat API](https://docs.ollama.com/api/chat) and [thinking controls](https://docs.ollama.com/capabilities/thinking) document separate answer/thinking fields and explicit `think:false`. [Faster Whisper source](https://github.com/SYSTRAN/faster-whisper/blob/master/faster_whisper/transcribe.py) documents local model paths, CPU and local-files-only configuration. These references were checked on 2026-11-16; installed behavior must still pass runtime tests.
