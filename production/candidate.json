@@ -45,5 +45,12 @@
     "UnityProject/Assets/Editor/StudioBuilder.cs": "e0fb907061dce508624b4a8fae68654d38feb3f0f1fd1161b8bc12c4627a9dbf",
     "worker/server.py": "498d6285ebc957ae196ec5515f29279c62b0a734c899deb533559032d663517d",
     "worker/importer.py": "8fc08aa52464f5ceaf5043fd22ce48819e4af7d973c850a32aa4594094bd1fc1"
-  }
+  },
+  "compiled_runtime_sha256": {
+    "BestiaryStudio_Data/Managed/Assembly-CSharp.dll": "1e2838028064bdccec3ed6a271c388957fb6601d7d8b6e6502e39d6f0c7e2b38",
+    "BestiaryStudio_Data/globalgamemanagers": "a8b1e06f40dc8119a6c3a230264e58307eb94c42adf8df1a3d83fd69abd29c26",
+    "BestiaryStudio_Data/level0": "c6ccf9f8ad3c6aa63fe17605e0fe68913594aaa44f2fa5775894978022f65709",
+    "BestiaryStudio_Data/resources.assets": "c5cb7f21d9d7fec4c8fe6bb6adf808b573ed1305083727bc5d64b2f6e9e2007d"
+  },
+  "source_note": "Unity launcher exe may be unchanged across builds; compiled Assembly-CSharp.dll and data hashes identify the corrected application."
 }
