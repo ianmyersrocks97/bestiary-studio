@@ -2,7 +2,7 @@
   "candidate_commit": "a1659ac92792b5821e92461aa59928683aafe700",
   "initial_nemotron_review": "incomplete: read source and stopped mid-analysis; no verdict or findings delivered",
   "review_approval": false,
-  "next": "Fresh integrated verdict on corrected candidate with available NVIDIA Nemotron Ultra reasoning-off variant; no completed approval yet",
+  "next": "Bounded Nemotron re-check of corrected source and documented objections",
   "implementation_models": [
     "gpt-6.1-terra",
     "gpt-6-luna"
@@ -40,5 +40,8 @@
   "nvidia_documentation": "https://docs.nvidia.com/nim/large-language-models/2.1.5/get-started/advanced/get-started-nemotron-3.5-super-vl.html",
   "worker_nemotron_review": "incomplete: source read but no final verdict; superseded by corrected candidate",
   "final_reviewer_model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
-  "final_reviewer_variant": "none"
+  "final_reviewer_variant": "none",
+  "reviewer_verdict_received": true,
+  "verdict_disposition": "Report saved verbatim; disproved findings documented with source evidence; three independently reproduced defects corrected.",
+  "tests": 16
 }

@@ -29,3 +29,13 @@ Terra corrected public-state clearing on transport failure, added explicit worke
 Terra's native player regression connected Prompt Emperor and enabled walking, then stopped only its owned worker PID 49252. Program visibly cleared the caller to stationary scenery. Director showed disconnected and Retry. Retry started fresh worker PID 52236; the existing Program reattached and showed a newly accepted Market Capture with no stale Prompt Emperor. End, queue Venture Vulture, answer, two consecutive cue acknowledgments, and end passed. The parent then inspected the final Director window: eight source characters, idle call state, explicit silent rehearsal and unready voice/transcription/model/rig.
 
 These checks cover the development preview and controlled worker recovery. They do not establish exhaustive packet reordering, audio cancellation timing, real voices, OBS capture or release readiness.
+
+## Verified review followup
+
+The full Nemotron verdict is saved in NEMOTRON-REVIEW.md, with evidence and objections in REVIEW-DISPOSITION.md. Several reported races were already guarded; no duplicate socket precheck, weakening of locks, auto inference probe, or invented rig/voice dependency was added.
+
+Focused repros confirmed and Luna fixed: a reaction cue discarding a pending reply, unready live mode accepting a call, and invalid catalog metadata loading. Generation now survives unrelated cues and still rejects old session/turn work; live queue/answer fail before mutation when prerequisites are absent; catalog validation enforces the declared types, enums and rig flags while keeping voice and rig status independent. Health distinguishes service/rehearsal readiness from live readiness and explicit language model states. Terra updated private model labels and punctuation. No startup model loading was introduced.
+
+Parent reran sixteen worker tests successfully (1.757 seconds), including success/failure after cues, stale sessions/attempts, busy generation, catalog contradiction/type rejection, installed/unprobed model status and live-mode rejection without mutation. Luna passed the CLI HTTP smoke and Python compilation. Terra rebuilt and checked actual Windows queue -> ringing -> answer -> connected -> end -> idle with Local model: not configured; other model-status UI branches are covered by worker values/mappings but were not exercised natively. Packaged worker/schemas/packages match source; compiled runtime hashes are updated in candidate.json.
+
+A bounded NVIDIA Nemotron re-check follows this corrected candidate. The overall software remains the documented development preview with live voices, STT, approved rigs, runtime art editing, installer and OBS/endurance gates unfinished.

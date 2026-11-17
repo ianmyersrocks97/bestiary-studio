@@ -1,5 +1,5 @@
 {
-  "stage": "0.1 native silent rehearsal preview - lifecycle and transport recovery fixes",
+  "stage": "0.1 native silent rehearsal preview - reviewed lifecycle, readiness and catalog fixes",
   "branch": "main",
   "live_url": null,
   "exe": "D:\\Bestiary-Studio\\build\\BestiaryStudio.exe",
@@ -39,15 +39,15 @@
       "copied_match": true
     }
   ],
-  "worker_tests": 10,
+  "worker_tests": 16,
   "code_sha256": {
-    "UnityProject/Assets/Studio.cs": "ac12331ba0e8dc6fef3f6018a90c40131af19c63791001aaf3ed34371ce4b22b",
+    "UnityProject/Assets/Studio.cs": "aa3f500d1fbaeb1631bb0933adedf202d4e605c36717d5a32f5b83633659c5ed",
     "UnityProject/Assets/Editor/StudioBuilder.cs": "e0fb907061dce508624b4a8fae68654d38feb3f0f1fd1161b8bc12c4627a9dbf",
-    "worker/server.py": "498d6285ebc957ae196ec5515f29279c62b0a734c899deb533559032d663517d",
+    "worker/server.py": "c7e4df3c98e8005c5f4c95c5eee00be48afd556b6a40144406920bdb7d4fb3b5",
     "worker/importer.py": "8fc08aa52464f5ceaf5043fd22ce48819e4af7d973c850a32aa4594094bd1fc1"
   },
   "compiled_runtime_sha256": {
-    "BestiaryStudio_Data/Managed/Assembly-CSharp.dll": "1e2838028064bdccec3ed6a271c388957fb6601d7d8b6e6502e39d6f0c7e2b38",
+    "BestiaryStudio_Data/Managed/Assembly-CSharp.dll": "0e1fb50efe278444d869d1a55a4cb500fcb39acff5fb3707e117324aa66d74b7",
     "BestiaryStudio_Data/globalgamemanagers": "a8b1e06f40dc8119a6c3a230264e58307eb94c42adf8df1a3d83fd69abd29c26",
     "BestiaryStudio_Data/level0": "c6ccf9f8ad3c6aa63fe17605e0fe68913594aaa44f2fa5775894978022f65709",
     "BestiaryStudio_Data/resources.assets": "c5cb7f21d9d7fec4c8fe6bb6adf808b573ed1305083727bc5d64b2f6e9e2007d"

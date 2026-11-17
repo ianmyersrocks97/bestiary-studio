@@ -21,6 +21,8 @@ MAX_BODY = 64 * 1024
 MAX_REPLY = 8_000
 CUES = {"idle", "listen", "surprise", "laugh", "farewell", "present"}
 MOTIONS = {"walk", "stop"}
+ASSET_STATUSES = {"source_preview_only", "approved_rig"}
+VOICE_STATUSES = {"unconfigured", "configured_unverified", "verified"}
 
 
 def read_json(path: Path, limit: int = MAX_BODY) -> Any:
@@ -51,24 +53,44 @@ def safe_package_path(root: Path, value: str, max_length: int = 260) -> Path:
 
 def load_catalog(root: Path) -> list[dict[str, Any]]:
     doc = read_json(root / "packages" / "characters.json", 256 * 1024)
-    if not isinstance(doc, dict) or doc.get("schema_version") != 1 or doc.get("package_type") != "character_catalog":
+    if not isinstance(doc, dict) or type(doc.get("schema_version")) is not int or doc.get("schema_version") != 1 or doc.get("package_type") != "character_catalog":
         raise ValueError("invalid_catalog")
     entries = doc.get("characters")
     if not isinstance(entries, list) or len(entries) > 100:
         raise ValueError("invalid_catalog")
     ids: set[str] = set()
     result = []
-    required = {"character_id", "name", "aliases", "source_sheet_id", "roster_position", "source_preview_path", "persona"}
+    required = {"character_id", "name", "aliases", "source_sheet_id", "roster_position", "source_preview_path", "persona", "asset_status", "voice_status", "approved_rig"}
     for item in entries:
         if not isinstance(item, dict) or not required.issubset(item):
             raise ValueError("invalid_character")
-        cid = str(uuid.UUID(item["character_id"]))
-        if cid in ids or len(item["name"]) > 100 or len(item["persona"]) > 1200 or not 20 <= len(item["persona"]) <= 1200:
+        try:
+            cid = str(uuid.UUID(item["character_id"])) if isinstance(item["character_id"], str) else ""
+        except (ValueError, TypeError, AttributeError):
+            cid = ""
+        name = item["name"]
+        persona = item["persona"]
+        source_id = item["source_sheet_id"]
+        aliases = item["aliases"]
+        position = item["roster_position"]
+        preview = item["source_preview_path"]
+        asset_status = item["asset_status"]
+        voice_status = item["voice_status"]
+        approved_rig = item["approved_rig"]
+        if (not cid or cid in ids or not isinstance(name, str) or not name.strip() or len(name) > 100
+                or not isinstance(persona, str) or not 20 <= len(persona) <= 1200
+                or not isinstance(source_id, str) or not re.fullmatch(r"P-[0-9]{3}", source_id)
+                or not isinstance(aliases, list) or len(aliases) > 20
+                or any(not isinstance(alias, str) or not alias.strip() or len(alias) > 100 for alias in aliases)
+                or len({alias.casefold() for alias in aliases}) != len(aliases)
+                or (position is not None and (type(position) is not int or not 1 <= position <= 10000))
+                or not isinstance(preview, str) or not preview
+                or not isinstance(asset_status, str) or asset_status not in ASSET_STATUSES
+                or not isinstance(voice_status, str) or voice_status not in VOICE_STATUSES
+                or not isinstance(approved_rig, bool)
+                or approved_rig != (asset_status == "approved_rig")):
             raise ValueError("invalid_character")
         ids.add(cid)
-        if not isinstance(item["aliases"], list) or len(item["aliases"]) > 20:
-            raise ValueError("invalid_character")
-        preview = item["source_preview_path"]
         safe_package_path(root, preview)
         item["character_id"] = cid
         result.append(item)
@@ -118,7 +140,8 @@ class Ollama:
         self.ready = False
         self.installed = False
         self.models: list[str] = []
-        self.error = "not_configured"
+        self.status = "unconfigured"
+        self.error = "model_not_selected"
         if not model:
             return
         try:
@@ -129,9 +152,21 @@ class Ollama:
             self.installed = model in self.models
             # Listing proves installation only, not inference readiness.
             self.ready = False
+            self.status = "installed_unprobed" if self.installed else "selected_model_uninstalled"
             self.error = "inference_not_verified" if self.installed else "configured_model_not_installed"
         except Exception:
+            self.status = "service_unavailable"
             self.error = "ollama_unavailable"
+
+    def mark_inference_verified(self) -> None:
+        self.ready = True
+        self.status = "inference_verified"
+        self.error = ""
+
+    def mark_inference_failed(self) -> None:
+        self.ready = False
+        self.status = "inference_failed"
+        self.error = "inference_failed"
 
     def generate(self, persona: str, question: str, timeout: float = 18) -> str:
         # Preserve Ollama's existing residency setting. This worker never unloads
@@ -190,9 +225,10 @@ class Engine:
         return self.by_id.get(cid) if cid else None
 
     def director_state(self) -> dict[str, Any]:
-        c = self._char(self.active)
-        p = self._char(self.pending)
-        return {"protocol_version": VERSION, "mode": "director", "call_state": self.call_state, "active_character_id": self.active or "", "active_character_name": c["name"] if c else "", "pending_character_id": self.pending or "", "pending_character_name": p["name"] if p else "", "pending_attempt_id": self.pending_attempt_id, "queue_count": len(self.queue), "session_id": self.session, "call_id": self.call_id, "turn_id": self.turn, "sequence": self.sequence, "motion": self.motion, "reduced_motion": self.reduced, "dnd": self.dnd, "cooldown_seconds": self.cooldown, "last_error_code": self.last_error, "last_error_message": "" if not self.last_error else "Local operation failed; see Director diagnostics.", "rehearsal_mode": self.rehearsal, "heard_turn_count": self.store.count_heard(self.active) if self.active else 0, "reply_text": self.reply_text, "reply_status": self.reply_status, "reply_session_id": self.reply_session, "reply_turn_id": self.reply_turn, "reply_sequence": self.reply_sequence}
+        with self.lock:
+            c = self._char(self.active)
+            p = self._char(self.pending)
+            return {"protocol_version": VERSION, "mode": "director", "call_state": self.call_state, "active_character_id": self.active or "", "active_character_name": c["name"] if c else "", "pending_character_id": self.pending or "", "pending_character_name": p["name"] if p else "", "pending_attempt_id": self.pending_attempt_id, "queue_count": len(self.queue), "session_id": self.session, "call_id": self.call_id, "turn_id": self.turn, "sequence": self.sequence, "motion": self.motion, "reduced_motion": self.reduced, "dnd": self.dnd, "cooldown_seconds": self.cooldown, "last_error_code": self.last_error, "last_error_message": "" if not self.last_error else "Local operation failed; see Director diagnostics.", "rehearsal_mode": self.rehearsal, "heard_turn_count": self.store.count_heard(self.active) if self.active else 0, "reply_text": self.reply_text, "reply_status": self.reply_status, "reply_session_id": self.reply_session, "reply_turn_id": self.reply_turn, "reply_sequence": self.reply_sequence}
 
     def program_state(self) -> dict[str, Any]:
         c = self._char(self.active)
@@ -201,8 +237,15 @@ class Engine:
     def characters_dto(self) -> dict[str, Any]:
         items = []
         for c in self.characters:
-            items.append({"character_id": c["character_id"], "name": c["name"], "aliases_csv": ", ".join(c["aliases"]), "source_sheet_id": c["source_sheet_id"], "roster_position": c["roster_position"] or 0, "source_preview_path": c["source_preview_path"], "asset_status": c["asset_status"], "voice_status": c["voice_status"], "call_ready": False})
+            items.append({"character_id": c["character_id"], "name": c["name"], "aliases_csv": ", ".join(c["aliases"]), "source_sheet_id": c["source_sheet_id"], "roster_position": c["roster_position"] or 0, "source_preview_path": c["source_preview_path"], "asset_status": c["asset_status"], "voice_status": c["voice_status"], "call_ready": self._live_call_ready(c["character_id"])})
         return {"schema_version": VERSION, "count": len(items), "characters": items}
+
+    def _live_call_ready(self, character_id: str) -> bool:
+        character = self.by_id.get(character_id)
+        if not character:
+            return False
+        # Rig approval and voice verification are separate requirements.
+        return bool(self.ready_mic and self.ready_voice and self.ollama.ready and character["approved_rig"] and character["voice_status"] == "verified")
 
     def _invalidate(self, state: str = "idle") -> tuple[str, str]:
         old_call = self.call_id
@@ -253,6 +296,7 @@ class Engine:
                     raise LookupError("unknown_character")
             if cmd == "queue":
                 if not cid: raise ValueError("character_required")
+                if not self.rehearsal and not self._live_call_ready(cid): raise RuntimeError("live_not_ready")
                 if cid == self.active or cid == self.pending or cid in self.queue: pass
                 elif self.dnd: raise RuntimeError("do_not_disturb")
                 elif time.time() - self.last_ended.get(cid, 0) < self.cooldown: raise RuntimeError("cooldown")
@@ -264,6 +308,7 @@ class Engine:
                 if not self.pending or body.get("attempt_id") != self.pending_attempt_id: raise RuntimeError("stale_attempt")
                 if target != self.pending: raise RuntimeError("stale_attempt")
                 if not target or target not in self.queue and target != self.pending: raise RuntimeError("caller_not_queued")
+                if not self.rehearsal and not self._live_call_ready(target): raise RuntimeError("live_not_ready")
                 self.active = target; self.queue = [x for x in self.queue if x != target]
                 self._refresh_pending_state()
                 self.session = str(uuid.uuid4()); self.call_id = str(uuid.uuid4()); self.turn = 0; self.sequence = 0
@@ -318,6 +363,8 @@ class Engine:
                 self.expression = cue if cue in {"idle", "listen", "surprise", "laugh"} else self.expression
                 self.gesture = cue if cue in {"present", "farewell"} else ""
                 self.sequence += 1
+                if self.reply_status in {"ready", "failed"} and self.reply_session == self.session and self.reply_turn == self.turn:
+                    self.reply_sequence = self.sequence
             elif cmd == "submit_text":
                 self._identity(body)
                 text = body.get("text")
@@ -361,19 +408,43 @@ class Engine:
     def _generate(self, session: str, turn: int, seq: int, cid: str, persona: str, question: str) -> None:
         try:
             answer = self.ollama.generate(persona, question)
+            if hasattr(self.ollama, "mark_inference_verified"):
+                self.ollama.mark_inference_verified()
             with self.lock:
-                if session != self.session or turn != self.turn or seq != self.sequence or cid != self.active: return
-                self.reply_text = answer; self.reply_status = "ready"
+                if session != self.session or turn != self.turn or cid != self.active: return
+                self.reply_text = answer; self.reply_status = "ready"; self.reply_sequence = self.sequence
         except Exception as exc:
+            if hasattr(self.ollama, "mark_inference_failed"):
+                self.ollama.mark_inference_failed()
             with self.lock:
-                if session != self.session or turn != self.turn or seq != self.sequence or cid != self.active: return
-                self.reply_text = ""; self.reply_status = "failed"; self.last_error = "generation_failed"
+                if session != self.session or turn != self.turn or cid != self.active: return
+                self.reply_text = ""; self.reply_status = "failed"; self.reply_sequence = self.sequence; self.last_error = "generation_failed"
         finally:
             with self.lock:
                 self.generation_running = False
 
     def health(self, host: str, port: int) -> dict[str, Any]:
-        return {"protocol_version": VERSION, "ready": True, "mode": "silent_rehearsal" if self.rehearsal else "live_unready", "bound_host": host, "bound_port": port, "ollama_ready": False, "ollama_model_installed": self.ollama.installed, "ollama_model_count": len(self.ollama.models), "voice_ready": False, "transcription_ready": False, "fault_code": self.ollama.error if self.ollama.error else "voice_backend_unavailable", "fault_message": "Installed language model is not inference-verified; voice and transcription are unavailable."}
+        live_ready = bool(self.ready_mic and self.ready_voice and self.ollama.ready and any(self._live_call_ready(cid) for cid in self.by_id))
+        ready = self.rehearsal or live_ready
+        ollama_status = getattr(self.ollama, "status", "installed_unprobed" if self.ollama.installed else "unconfigured")
+        voice_status = "unavailable" if not self.ready_voice else "ready"
+        microphone_status = "unavailable" if not self.ready_mic else "ready"
+        if self.rehearsal:
+            fault_code = "silent_rehearsal_only"
+            fault_message = "Call state can be rehearsed silently; live voice is not ready."
+        elif ollama_status != "inference_verified":
+            fault_code = ollama_status
+            fault_message = "Local language-model inference is not verified; no startup inference or model loading was performed."
+        elif not self.ready_voice:
+            fault_code = "voice_unavailable"
+            fault_message = "No verified character voice backend is available."
+        elif not self.ready_mic:
+            fault_code = "microphone_unavailable"
+            fault_message = "No microphone readiness has been established."
+        else:
+            fault_code = "character_assets_unready"
+            fault_message = "No character has both an approved rig and verified voice."
+        return {"protocol_version": VERSION, "service_ready": True, "ready": ready, "live_ready": live_ready, "mode": "silent_rehearsal" if self.rehearsal else "live_ready" if live_ready else "live_unready", "bound_host": host, "bound_port": port, "ollama_status": ollama_status, "ollama_ready": self.ollama.ready, "ollama_model_installed": self.ollama.installed, "ollama_model_count": len(self.ollama.models), "voice_status": voice_status, "voice_ready": self.ready_voice, "microphone_status": microphone_status, "microphone_ready": self.ready_mic, "transcription_ready": False, "fault_code": fault_code, "fault_message": fault_message}
 
 
 class Server(ThreadingHTTPServer):

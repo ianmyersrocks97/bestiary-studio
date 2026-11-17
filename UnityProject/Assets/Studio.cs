@@ -9,7 +9,7 @@ using UnityEngine;
 using UnityEngine.Networking;
 using Debug = UnityEngine.Debug;
 
-[Serializable] public class Health { public bool ollama_ready; public bool voice_ready; public bool transcription_ready; public string fault_message; }
+[Serializable] public class Health { public bool ollama_ready; public bool ollama_model_installed; public string fault_code; public string ollama_status; public bool voice_ready; public bool transcription_ready; public string fault_message; }
 [Serializable] public class RuntimeInfo { public string base_url; public int port; }
 [Serializable] public class Character { public string id; public string character_id; public string name; public string source_sheet_id; }
 [Serializable] public class CastEnvelope { public Character[] characters; }
@@ -47,7 +47,7 @@ public class Studio : MonoBehaviour {
   var secretBytes=new byte[32]; using(var rng=System.Security.Cryptography.RandomNumberGenerator.Create()) rng.GetBytes(secretBytes); token=BitConverter.ToString(secretBytes).Replace("-","").ToLowerInvariant(); File.WriteAllText(Path.Combine(sessionDir,"token"),token);
   string workerPath=Path.Combine(Application.dataPath,"..","worker","server.py");
   string python=Path.GetFullPath(Path.Combine(Application.dataPath,"..","python","python.exe")); if(!File.Exists(python)) python=Environment.GetEnvironmentVariable("BESTIARY_PYTHON"); if(String.IsNullOrEmpty(python)) python=@"C:\Users\ianmy\AppData\Local\Programs\Python\Python311\python.exe";
-  status="Starting local worker?";
+  status="Starting local worker...";
   try { var p=new ProcessStartInfo(python,"\""+workerPath+"\" --rehearsal --port 0 --token-file \""+Path.Combine(sessionDir,"token")+"\" --runtime-info \""+info+"\""); p.UseShellExecute=false; p.CreateNoWindow=true; worker=Process.Start(p); }
   catch(Exception e){status="Worker could not start: "+e.Message; restarting=false; yield break;}
   yield return Attach(); restarting=false;
@@ -62,11 +62,11 @@ public class Studio : MonoBehaviour {
   if(program && !connected && candidateToken==token && candidateUrl==baseUrl) yield break;
   token=candidateToken; baseUrl=candidateUrl; int attachGeneration=++generation; bool ok=false;
   yield return Request("/v1/health",null,s=>{ok=true; if(!program)health=JsonUtility.FromJson<Health>(s);},attachGeneration);
-  if(ok && attachGeneration==generation){connected=true; status="Local worker connected ? silent rehearsal"; StartCoroutine(GetCast());}
+  if(ok && attachGeneration==generation){connected=true; status="Local worker connected - silent rehearsal"; StartCoroutine(GetCast());}
  }
  void Disconnect(string reason){
-  if(!connected && !program) status="Worker disconnected: "+reason+" ? Retry worker to restart safely.";
-  else if(!program) status="Worker disconnected: "+reason+" ? Retry worker to restart safely.";
+  if(!connected && !program) status="Worker disconnected: "+reason+". Retry worker to restart safely.";
+  else if(!program) status="Worker disconnected: "+reason+". Retry worker to restart safely.";
   connected=false; generation++; commands.Clear(); state=new State(); publicState=new State(); health=new Health(); Debug.Log("Bestiary transport disconnected; public scene cleared and motion stopped.");
   foreach(var source in FindObjectsByType<AudioSource>(FindObjectsSortMode.None)) source.Stop();
  }
@@ -92,7 +92,7 @@ public class Studio : MonoBehaviour {
  IEnumerator ReattachProgram(){restarting=true; yield return Attach(); restarting=false;}
  IEnumerator Poll(){pollInFlight=true; int g=generation, r=revision; yield return Request(program?"/v1/program":"/v1/state",null,s=>{if(r!=revision)return; try{if(program) publicState=JsonUtility.FromJson<State>(s);else state=JsonUtility.FromJson<State>(s);}catch(Exception e){Disconnect("invalid state response: "+e.Message);}},g); pollInFlight=false;}
  void Send(string action,string character=null,string text=null,string value=null){
-  if(!connected){status="Worker disconnected ? Retry worker to restart safely.";return;}
+  if(!connected){status="Worker disconnected. Retry worker to restart safely.";return;}
   if(commands.Count>=16){status="Command queue full; wait for the current operation.";return;}
   revision++; commands.Enqueue(new PendingCommand{action=action,character=character,text=text,value=value,session=state.session_id,attempt=state.pending_attempt_id});
  }
@@ -109,11 +109,23 @@ public class Studio : MonoBehaviour {
   if(String.IsNullOrEmpty(id)) id=null;
   var cmd=new Command{command=next.action,character_id=id,text=next.text,value=next.value,cue=next.text,attempt_id=next.attempt,session_id=state.session_id,turn_id=state.turn_id,sequence=state.sequence};
   string body=next.action=="set_reduced_motion"?JsonUtility.ToJson(new BoolCommand{command=next.action,value=next.value=="true"}):next.action=="set_motion"||next.action=="end"&&id==null?JsonUtility.ToJson(new BasicCommand{command=next.action,value=next.value}):JsonUtility.ToJson(cmd);
-  yield return Request("/v1/command",body,s=>{try{var result=JsonUtility.FromJson<StateEnvelope>(s);if(result==null||result.state==null)throw new Exception("missing command state");state=result.state;Debug.Log("Bestiary command acknowledged: "+next.action+" state="+state.call_state);status="Local worker connected ? silent rehearsal";if(next.action=="submit_text")transcript+="HOST: "+next.text+"\n";}catch(Exception e){Disconnect("invalid command response: "+e.Message);}},g);
+  yield return Request("/v1/command",body,s=>{try{var result=JsonUtility.FromJson<StateEnvelope>(s);if(result==null||result.state==null)throw new Exception("missing command state");state=result.state;Debug.Log("Bestiary command acknowledged: "+next.action+" state="+state.call_state);status="Local worker connected - silent rehearsal";if(next.action=="submit_text")transcript+="HOST: "+next.text+"\n";}catch(Exception e){Disconnect("invalid command response: "+e.Message);}},g);
   commandInFlight=false;
  }
  void OpenProgram(){ if(child!=null&&!child.HasExited) return; try { var p=new ProcessStartInfo(Application.dataPath+"/../BestiaryStudio.exe","--program --session \""+sessionDir+"\"");p.UseShellExecute=true;child=Process.Start(p);}catch(Exception e){status=e.Message;} }
  void OnApplicationQuit(){if(program)return; try {if(child!=null&&!child.HasExited)child.Kill();}catch{} try {if(worker!=null&&!worker.HasExited)worker.Kill();}catch{} try{if(directorMutex!=null)directorMutex.ReleaseMutex();}catch{} try{if(Directory.Exists(sessionDir))Directory.Delete(sessionDir,true);}catch{} }
+ string ModelStatus(){
+  if(!connected) return "worker disconnected";
+  switch(health.ollama_status){
+   case "unconfigured": return "not configured";
+   case "selected_model_uninstalled": return "selected model not installed";
+   case "service_unavailable": return "service unavailable";
+   case "installed_unprobed": return "installed; inference unverified";
+   case "inference_verified": return "inference verified";
+   case "inference_failed": return "inference failed";
+   default: return health.ollama_ready?"inference verified":health.ollama_model_installed?"installed; inference unverified":"unavailable or unverified";
+  }
+ }
  void Init(){if(styles)return;styles=true; label=new GUIStyle(GUI.skin.label){fontSize=18,normal={textColor=ink},wordWrap=true}; small=new GUIStyle(label){fontSize=14}; title=new GUIStyle(label){fontSize=28,fontStyle=FontStyle.Bold};button=new GUIStyle(GUI.skin.button){fontSize=16,fontStyle=FontStyle.Bold,wordWrap=true}; card=new GUIStyle(GUI.skin.box); field=new GUIStyle(GUI.skin.textField){fontSize=17};}
  void RectColor(Rect r,Color c){GUI.color=c;GUI.DrawTexture(r,white);GUI.color=Color.white;}
  void Text(Rect r,string s,GUIStyle style){GUI.Label(r,s??"",style);}
@@ -125,14 +137,14 @@ public class Studio : MonoBehaviour {
  void OnGUI(){Init(); if(program) DrawProgram();else DrawDirector();}
  void DrawDirector(){
   float sx=Screen.width/1400f, sy=Screen.height/900f;GUI.matrix=Matrix4x4.TRS(Vector3.zero,Quaternion.identity,new Vector3(sx,sy,1));
-  RectColor(new Rect(0,0,1400,900),cream);RectColor(new Rect(0,0,1400,76),ink);Text(new Rect(30,17,850,48),"THE POLITICAL BESTIARY   /   DIRECTOR",new GUIStyle(title){normal={textColor=cream}});if(Button(new Rect(1165,15,205,45),"OPEN PROGRAM  ?",yellow))OpenProgram();
+  RectColor(new Rect(0,0,1400,900),cream);RectColor(new Rect(0,0,1400,76),ink);Text(new Rect(30,17,850,48),"THE POLITICAL BESTIARY   /   DIRECTOR",new GUIStyle(title){normal={textColor=cream}});if(Button(new Rect(1165,15,205,45),"OPEN PROGRAM",yellow))OpenProgram();
   Text(new Rect(30,96,280,35),"CAST  /  "+cast.Length,title);Text(new Rect(30,133,280,40),"Select a caller to prepare",small);RectColor(new Rect(25,175,300,580),new Color(.94f,.90f,.84f));
   castScroll=GUI.BeginScrollView(new Rect(30,180,290,570),castScroll,new Rect(0,0,260,cast.Length*62));for(int i=0;i<cast.Length;i++){var c=cast[i];if(Button(new Rect(0,i*62,255,54),c.name,Id(c)==selected?yellow:Color.white))selected=Id(c);}GUI.EndScrollView();
   Text(new Rect(355,96,610,36),"CALL PREVIEW",title);Text(new Rect(355,132,600,25),"SOURCE ART PREVIEW  •  UNAPPROVED RIG",small);
   RectColor(new Rect(350,170,575,400),new Color(.83f,.77f,.91f));Artwork(new Rect(495,180,285,380),selected);
   Text(new Rect(355,585,570,30),DisplayName(selected),title);Text(new Rect(355,622,570,60),"Silent rehearsal • no enrolled voice or talking rig is claimed.",label);
   Text(new Rect(955,96,410,36),"PRIVATE CONTROL ROOM",title);Text(new Rect(955,137,285,50),status,small); if(!connected && !restarting && Button(new Rect(1245,135,120,38),"RETRY",yellow)) StartCoroutine(LaunchWorker());
-  RectColor(new Rect(950,185,420,160),Color.white);Text(new Rect(970,200,380,28),"READINESS",label);Text(new Rect(970,233,380,95),"Voice: "+(health.voice_ready?"ready":"not ready")+"  •  Transcription: "+(health.transcription_ready?"ready":"not ready")+"\nLocal model: "+(health.ollama_ready?"ready":"not configured")+"  •  Rig: awaiting approval\n"+(state.last_error_message??""),small);
+  RectColor(new Rect(950,185,420,160),Color.white);Text(new Rect(970,200,380,28),"READINESS",label);Text(new Rect(970,233,380,95),"Voice: "+(health.voice_ready?"ready":"not ready")+"  •  Transcription: "+(health.transcription_ready?"ready":"not ready")+"\nLocal model: "+ModelStatus()+"  •  Rig: awaiting approval\n"+(state.last_error_message??""),small);
   Text(new Rect(955,365,400,27),"CALL  /  "+(state.call_state??state.state??"starting")+(String.IsNullOrEmpty(state.pending_character_name)?"":"  •  QUEUED: "+state.pending_character_name),label);
   if(Button(new Rect(955,405,125,44),"QUEUE",yellow))Send("queue",selected);if(Button(new Rect(1090,405,125,44),"ANSWER",new Color(.72f,.86f,.70f)))Send("answer",state.pending_character_id);if(Button(new Rect(1225,405,140,44),"DECLINE",Color.white))Send("decline",state.pending_character_id);
   if(Button(new Rect(955,460,195,44),"END CALL",new Color(.92f,.68f,.66f)))Send("end");if(Button(new Rect(1160,460,205,44),state.motion=="walk"?"STOP WALK":"WALK",Color.white)){Send("set_motion",value:state.motion=="walk"?"stop":"walk");}
