@@ -37,8 +37,8 @@ class WorkerTests(unittest.TestCase):
     def cmd(self, command, **kw):
         return self.engine.command({"command": command, **kw})["state"]
     def connect(self):
-        self.cmd("queue", character_id=self.cid)
-        state = self.cmd("answer", character_id=self.cid)
+        queued = self.cmd("queue", character_id=self.cid)
+        state = self.cmd("answer", character_id=self.cid, attempt_id=queued["pending_attempt_id"])
         return state["session_id"]
 
     def test_catalog_and_safe_paths(self):
@@ -68,15 +68,67 @@ class WorkerTests(unittest.TestCase):
         self.assertEqual(self.engine.pending, self.cid)
         self.assertEqual(self.engine.queue, [self.cid])
         self.assertEqual(self.engine.call_state, "ringing")
-        session = self.cmd("answer", character_id=self.cid)["session_id"]
+        attempt_a = self.engine.pending_attempt_id
+        session = self.cmd("answer", character_id=self.cid, attempt_id=attempt_a)["session_id"]
         self.assertNotEqual(session, "")
         self.cmd("queue", character_id=other)
-        self.cmd("end")
+        self.cmd("end", character_id=self.cid, session_id=session)
         self.assertEqual(self.engine.session, "")
         with self.assertRaisesRegex(RuntimeError, "stale_session"):
             self.cmd("submit_text", session_id=session, character_id=self.cid, text="Are you there?")
         self.assertEqual(self.engine.pending, other)
         self.assertEqual(self.engine.call_state, "ringing")
+
+    def test_stale_end_cannot_end_replacement_session(self):
+        session_a = self.connect()
+        self.cmd("end", character_id=self.cid, session_id=session_a)
+        # A duplicate end is idempotent while A is still the last ended call.
+        self.cmd("end", character_id=self.cid, session_id=session_a)
+        second = self.engine.characters[1]["character_id"]
+        attempt_b = self.cmd("queue", character_id=second)["pending_attempt_id"]
+        session_b = self.cmd("answer", character_id=second, attempt_id=attempt_b)["session_id"]
+        with self.assertRaisesRegex(RuntimeError, "stale_session"):
+            self.cmd("end", character_id=self.cid, session_id=session_a)
+        self.assertEqual(self.engine.session, session_b)
+        self.assertEqual(self.engine.active, second)
+        self.assertEqual(self.engine.call_state, "connected")
+
+    def test_stale_pending_attempt_cannot_answer_or_decline_retry(self):
+        attempt_old = self.cmd("queue", character_id=self.cid)["pending_attempt_id"]
+        self.cmd("decline", character_id=self.cid, attempt_id=attempt_old)
+        attempt_new = self.cmd("queue", character_id=self.cid)["pending_attempt_id"]
+        self.assertNotEqual(attempt_old, attempt_new)
+        for command in ("answer", "decline"):
+            with self.assertRaisesRegex(RuntimeError, "stale_attempt"):
+                self.cmd(command, character_id=self.cid, attempt_id=attempt_old)
+        self.assertEqual(self.engine.pending, self.cid)
+        self.assertEqual(self.engine.pending_attempt_id, attempt_new)
+        self.assertEqual(self.engine.call_state, "ringing")
+
+    def test_generation_is_bounded_and_old_session_cannot_publish(self):
+        started = threading.Event(); release = threading.Event(); calls = []
+        def delayed(persona, question, timeout=18):
+            calls.append(question); started.set(); release.wait(2); return "late " + question
+        self.engine.ollama.generate = delayed
+        session = self.connect()
+        self.cmd("submit_text", session_id=session, character_id=self.cid, text="first")
+        self.assertTrue(started.wait(1))
+        state = self.engine.director_state()
+        with self.assertRaisesRegex(RuntimeError, "generation_busy"):
+            self.cmd("submit_text", session_id=session, character_id=self.cid, text="second")
+        self.assertEqual(len(calls), 1)
+        self.cmd("end", session_id=session, character_id=self.cid)
+        replacement = self.engine.characters[1]["character_id"]
+        attempt = self.cmd("queue", character_id=replacement)["pending_attempt_id"]
+        next_session = self.cmd("answer", character_id=replacement, attempt_id=attempt)["session_id"]
+        with self.assertRaisesRegex(RuntimeError, "generation_busy"):
+            self.cmd("submit_text", session_id=next_session, character_id=replacement, text="new session")
+        release.set()
+        for _ in range(100):
+            if not self.engine.generation_running: break
+            time.sleep(.01)
+        self.assertEqual(self.engine.reply_text, "")
+        self.assertEqual(self.engine.reply_status, "empty")
 
     def test_interruption_rejects_delayed_result(self):
         started = threading.Event(); release = threading.Event()

@@ -158,8 +158,11 @@ class Engine:
         self.queue: list[str] = []
         self.active: str | None = None
         self.pending: str | None = None
+        self.pending_attempt_id = ""
         self.call_state = "idle"
         self.session = ""
+        self.last_ended_session = ""
+        self.last_ended_character = ""
         self.call_id = ""
         self.turn = 0
         self.sequence = 0
@@ -181,6 +184,7 @@ class Engine:
         self.ready_mic = False
         self.closed = False
         self.last_error = ""
+        self.generation_running = False
 
     def _char(self, cid: str | None) -> dict[str, Any] | None:
         return self.by_id.get(cid) if cid else None
@@ -188,7 +192,7 @@ class Engine:
     def director_state(self) -> dict[str, Any]:
         c = self._char(self.active)
         p = self._char(self.pending)
-        return {"protocol_version": VERSION, "mode": "director", "call_state": self.call_state, "active_character_id": self.active or "", "active_character_name": c["name"] if c else "", "pending_character_id": self.pending or "", "pending_character_name": p["name"] if p else "", "queue_count": len(self.queue), "session_id": self.session, "call_id": self.call_id, "turn_id": self.turn, "sequence": self.sequence, "motion": self.motion, "reduced_motion": self.reduced, "dnd": self.dnd, "cooldown_seconds": self.cooldown, "last_error_code": self.last_error, "last_error_message": "" if not self.last_error else "Local operation failed; see Director diagnostics.", "rehearsal_mode": self.rehearsal, "heard_turn_count": self.store.count_heard(self.active) if self.active else 0, "reply_text": self.reply_text, "reply_status": self.reply_status, "reply_session_id": self.reply_session, "reply_turn_id": self.reply_turn, "reply_sequence": self.reply_sequence}
+        return {"protocol_version": VERSION, "mode": "director", "call_state": self.call_state, "active_character_id": self.active or "", "active_character_name": c["name"] if c else "", "pending_character_id": self.pending or "", "pending_character_name": p["name"] if p else "", "pending_attempt_id": self.pending_attempt_id, "queue_count": len(self.queue), "session_id": self.session, "call_id": self.call_id, "turn_id": self.turn, "sequence": self.sequence, "motion": self.motion, "reduced_motion": self.reduced, "dnd": self.dnd, "cooldown_seconds": self.cooldown, "last_error_code": self.last_error, "last_error_message": "" if not self.last_error else "Local operation failed; see Director diagnostics.", "rehearsal_mode": self.rehearsal, "heard_turn_count": self.store.count_heard(self.active) if self.active else 0, "reply_text": self.reply_text, "reply_status": self.reply_status, "reply_session_id": self.reply_session, "reply_turn_id": self.reply_turn, "reply_sequence": self.reply_sequence}
 
     def program_state(self) -> dict[str, Any]:
         c = self._char(self.active)
@@ -204,6 +208,8 @@ class Engine:
         old_call = self.call_id
         old_char = self.active
         # Invalidate identity first; delayed generation observes a mismatch.
+        self.last_ended_session = self.session
+        self.last_ended_character = old_char or ""
         self.session = ""
         self.turn += 1
         self.sequence += 1
@@ -222,7 +228,10 @@ class Engine:
         return old_call, old_char or ""
 
     def _refresh_pending_state(self) -> None:
-        self.pending = self.queue[0] if self.queue else None
+        new_pending = self.queue[0] if self.queue else None
+        if new_pending != self.pending:
+            self.pending_attempt_id = str(uuid.uuid4()) if new_pending else ""
+        self.pending = new_pending
         if self.active:
             self.call_state = "connected"
         elif self.rehearsal and self.pending:
@@ -252,18 +261,34 @@ class Engine:
             elif cmd == "answer":
                 if self.active: raise RuntimeError("caller_already_active")
                 target = cid or self.pending
+                if not self.pending or body.get("attempt_id") != self.pending_attempt_id: raise RuntimeError("stale_attempt")
+                if target != self.pending: raise RuntimeError("stale_attempt")
                 if not target or target not in self.queue and target != self.pending: raise RuntimeError("caller_not_queued")
                 self.active = target; self.queue = [x for x in self.queue if x != target]
-                self.pending = self.queue[0] if self.queue else None
+                self._refresh_pending_state()
                 self.session = str(uuid.uuid4()); self.call_id = str(uuid.uuid4()); self.turn = 0; self.sequence = 0
                 self.call_state = "connected"; self.reply_status = "empty"; self.reply_text = ""
                 self.store.db.execute("INSERT INTO calls(call_id,character_id,started_at) VALUES(?,?,?)", (self.call_id,target,time.time())); self.store.db.commit()
             elif cmd == "decline":
                 target = cid or self.pending
-                if target:
-                    self.queue = [x for x in self.queue if x != target]
-                    self._refresh_pending_state()
-            elif cmd in {"end", "shutdown"}:
+                if not self.pending or body.get("attempt_id") != self.pending_attempt_id or target != self.pending: raise RuntimeError("stale_attempt")
+                self.queue = [x for x in self.queue if x != target]
+                self._refresh_pending_state()
+            elif cmd == "end":
+                supplied_session = body.get("session_id")
+                supplied_character = cid
+                if self.active:
+                    if supplied_session != self.session or supplied_character != self.active: raise RuntimeError("stale_session")
+                elif supplied_session and supplied_session == self.last_ended_session and supplied_character == self.last_ended_character:
+                    return {"state": self.director_state()}
+                else:
+                    raise RuntimeError("stale_session")
+                call, ended = self._invalidate()
+                if call:
+                    with self.store.lock:
+                        self.store.db.execute("UPDATE calls SET ended_at=? WHERE call_id=?", (time.time(), call)); self.store.db.commit()
+                    self.last_ended[ended] = time.time()
+            elif cmd == "shutdown":
                 call, ended = self._invalidate()
                 if call:
                     with self.store.lock:
@@ -298,10 +323,12 @@ class Engine:
                 text = body.get("text")
                 if not isinstance(text, str) or not text.strip() or len(text) > 4000: raise ValueError("invalid_text")
                 if not self.ollama.installed: raise RuntimeError("ollama_model_not_installed")
+                if self.generation_running: raise RuntimeError("generation_busy")
                 self.turn += 1; self.sequence += 1
                 session, turn, seq, char_id = self.session, self.turn, self.sequence, self.active
                 self.reply_text = ""; self.reply_status = "generating"; self.reply_session = session; self.reply_turn = turn; self.reply_sequence = seq
                 persona = self.by_id[char_id]["persona"]
+                self.generation_running = True
                 threading.Thread(target=self._generate, args=(session, turn, seq, char_id, persona, text.strip()), daemon=True).start()
             elif cmd == "interrupt":
                 self._identity(body, require_turn=True)
@@ -341,6 +368,9 @@ class Engine:
             with self.lock:
                 if session != self.session or turn != self.turn or seq != self.sequence or cid != self.active: return
                 self.reply_text = ""; self.reply_status = "failed"; self.last_error = "generation_failed"
+        finally:
+            with self.lock:
+                self.generation_running = False
 
     def health(self, host: str, port: int) -> dict[str, Any]:
         return {"protocol_version": VERSION, "ready": True, "mode": "silent_rehearsal" if self.rehearsal else "live_unready", "bound_host": host, "bound_port": port, "ollama_ready": False, "ollama_model_installed": self.ollama.installed, "ollama_model_count": len(self.ollama.models), "voice_ready": False, "transcription_ready": False, "fault_code": self.ollama.error if self.ollama.error else "voice_backend_unavailable", "fault_message": "Installed language model is not inference-verified; voice and transcription are unavailable."}

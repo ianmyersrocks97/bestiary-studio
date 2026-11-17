@@ -36,8 +36,8 @@ def main():
             health = request(runtime["base_url"] + "/v1/health", token)
             cast = request(runtime["base_url"] + "/v1/characters", token)
             cid = cast["characters"][0]["character_id"]
-            request(runtime["base_url"] + "/v1/command", token, "POST", {"command": "queue", "character_id": cid})
-            state = request(runtime["base_url"] + "/v1/command", token, "POST", {"command": "answer", "character_id": cid})["state"]
+            queued = request(runtime["base_url"] + "/v1/command", token, "POST", {"command": "queue", "character_id": cid})["state"]
+            state = request(runtime["base_url"] + "/v1/command", token, "POST", {"command": "answer", "character_id": cid, "attempt_id": queued["pending_attempt_id"]})["state"]
             program = request(runtime["base_url"] + "/v1/program", token)
             assert runtime["host"] == "127.0.0.1" and runtime["port"] > 0
             assert health["mode"] == "silent_rehearsal" and health["voice_ready"] is False

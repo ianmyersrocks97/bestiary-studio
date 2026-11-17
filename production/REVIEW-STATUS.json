@@ -1,0 +1,44 @@
+{
+  "candidate_commit": "a1659ac92792b5821e92461aa59928683aafe700",
+  "initial_nemotron_review": "incomplete: read source and stopped mid-analysis; no verdict or findings delivered",
+  "review_approval": false,
+  "next": "Fresh integrated verdict on corrected candidate with available NVIDIA Nemotron Ultra reasoning-off variant; no completed approval yet",
+  "implementation_models": [
+    "gpt-6.1-terra",
+    "gpt-6-luna"
+  ],
+  "parent_role": "production oversight only",
+  "routing": "Ruflo consulted; explicit user model choices preserved. Prior high-effort run ended mid-analysis; same model split into bounded scopes, no provider substitution.",
+  "desktop_nemotron_review": "incomplete: corrected mistaken contract path, read source, no final verdict delivered",
+  "confirmed_defects": [
+    {
+      "id": "desktop-transport",
+      "scenario": "Program keeps last publicState and connected stays true after request failure",
+      "owner": "Terra",
+      "state": "fixed and regression checked in development preview"
+    },
+    {
+      "id": "desktop-ordering",
+      "scenario": "Polling overlaps; command state responses discarded, so old snapshots can overwrite current state",
+      "owner": "Terra",
+      "state": "fixed and regression checked in development preview"
+    },
+    {
+      "id": "worker-stale-end",
+      "scenario": "Observed temp Engine: old call A end was accepted and invalidated replacement call B",
+      "owner": "Luna",
+      "state": "fixed and regression checked in development preview"
+    },
+    {
+      "id": "worker-capacity",
+      "scenario": "submit_text creates a new daemon generation thread per request without a job bound",
+      "owner": "Luna",
+      "state": "fixed and regression checked in development preview"
+    }
+  ],
+  "review_runtime_diagnosis": "Two Super runs ended inside reasoning with no final content; consistent with NVIDIA documented max_tokens behavior. No final approval inferred. Will use an available non-reasoning Nemotron variant for final integrated verdict.",
+  "nvidia_documentation": "https://docs.nvidia.com/nim/large-language-models/2.1.5/get-started/advanced/get-started-nemotron-3.5-super-vl.html",
+  "worker_nemotron_review": "incomplete: source read but no final verdict; superseded by corrected candidate",
+  "final_reviewer_model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+  "final_reviewer_variant": "none"
+}

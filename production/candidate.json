@@ -1,5 +1,5 @@
 {
-  "stage": "0.1 native silent rehearsal preview",
+  "stage": "0.1 native silent rehearsal preview - lifecycle and transport recovery fixes",
   "branch": "main",
   "live_url": null,
   "exe": "D:\\Bestiary-Studio\\build\\BestiaryStudio.exe",
@@ -39,10 +39,11 @@
       "copied_match": true
     }
   ],
+  "worker_tests": 10,
   "code_sha256": {
-    "UnityProject/Assets/Studio.cs": "f62fbb4f206797da640d7c7f90b7370576d0d2d49e52eb4d835f2904a3a4a697",
+    "UnityProject/Assets/Studio.cs": "ac12331ba0e8dc6fef3f6018a90c40131af19c63791001aaf3ed34371ce4b22b",
     "UnityProject/Assets/Editor/StudioBuilder.cs": "e0fb907061dce508624b4a8fae68654d38feb3f0f1fd1161b8bc12c4627a9dbf",
-    "worker/server.py": "b1e95a24f8637ca06f03e09feb6878428e8b9e2fbc37b32eb0d06a752d716db3",
+    "worker/server.py": "498d6285ebc957ae196ec5515f29279c62b0a734c899deb533559032d663517d",
     "worker/importer.py": "8fc08aa52464f5ceaf5043fd22ce48819e4af7d973c850a32aa4594094bd1fc1"
   }
 }

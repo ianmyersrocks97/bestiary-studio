@@ -19,3 +19,13 @@ Native helper limitation: when Program covered Director, a Director screenshot s
 Not tested/complete: real microphone capture, live STT, configured Ollama inference, voice enrollment or synthesis, caller audio/lip sync, approved layered rigs, runtime art editor, autonomous caller rules, OBS capture, offline provisioning, installer, latency/frame-rate targets, 20-30 minute endurance/recovery rehearsal. No prerecorded or generated voice was substituted.
 
 Independent NVIDIA Nemotron review is the next gate; its result must be recorded separately. Source and packaging hashes are in production/candidate.json.
+
+## Lifecycle and recovery correction pass
+
+Parent reproduced a stale end from old session A terminating replacement session B in an isolated Engine. Luna corrected session identity checks, added a per-attempt ID for answer/decline, and bounded generation to one active request with explicit generation_busy rejection. The parent reran all ten worker tests successfully after these changes (1.344 seconds); Luna also passed the launched HTTP smoke.
+
+Terra corrected public-state clearing on transport failure, added explicit worker Retry, serialized command requests, applied command acknowledgment state immediately, and prevented old poll responses from overwriting newer state. Command intent keeps its original call/attempt identity.
+
+Terra's native player regression connected Prompt Emperor and enabled walking, then stopped only its owned worker PID 49252. Program visibly cleared the caller to stationary scenery. Director showed disconnected and Retry. Retry started fresh worker PID 52236; the existing Program reattached and showed a newly accepted Market Capture with no stale Prompt Emperor. End, queue Venture Vulture, answer, two consecutive cue acknowledgments, and end passed. The parent then inspected the final Director window: eight source characters, idle call state, explicit silent rehearsal and unready voice/transcription/model/rig.
+
+These checks cover the development preview and controlled worker recovery. They do not establish exhaustive packet reordering, audio cancellation timing, real voices, OBS capture or release readiness.
