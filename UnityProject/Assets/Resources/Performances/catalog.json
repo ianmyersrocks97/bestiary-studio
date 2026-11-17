@@ -1,0 +1,446 @@
+{
+  "schema_version": 1,
+  "package_type": "performance_catalog",
+  "source_notes": [
+    "Character bodies use reviewed v1 transparent cutouts from the unchanged production sheets. Per-character cutout prompts and generation provenance are preserved in clean_cutout and production/cutout-provenance.json.",
+    "Clean-cutout canvas registration differs from legacy sheet crops, so legacy expression and mouth resources are disabled.",
+    "No canonical character quotations were present in the public package, design PDF, or targeted public studio cast materials. quotes arrays are empty; rehearsal_lines are original and explicitly labeled.",
+    "Scene art is copied/cropped from local Downloads and is not character-specific canon."
+  ],
+  "characters": [
+    {
+      "character_id": "37341642-7467-515a-8395-aa5db12dbf0f",
+      "name": "Chancellor Spreadsheet",
+      "source_sheet_id": "P-068",
+      "source_expression_labels": [
+        "neutral",
+        "smug",
+        "anger",
+        "surprise",
+        "calculating",
+        "triumphant"
+      ],
+      "source_sheet": "reference/sheets/P-068-Chancellor-Spreadsheet.png",
+      "source_provenance": "Original P-068 character production sheet; imported from local Bestiary-Studio/reference/sheets/P-068-Chancellor-Spreadsheet.png.",
+      "asset_status": "source_preview_only",
+      "approved_rig": false,
+      "body_resource": "Performances/Cutouts/v1/p068",
+      "expressions": [],
+      "clean_cutout": {
+        "resource": "Performances/Cutouts/v1/p068",
+        "version": "v1",
+        "width": 1277,
+        "height": 1232,
+        "alpha_transparency_verified": true,
+        "operation": "background-extraction",
+        "tool": "Built-in imagegen, transparent_background=true",
+        "source_sheet": "reference/sheets/P-068-Chancellor-Spreadsheet.png",
+        "source_output": "C:\\Users\\ianmy\\.codex\\generated_images\\01a1e838-aa8c-7cd2-b0af-95ba07d6da10\\exec-c8135da9-9668-40e7-a9d7-38da779a0324.png",
+        "prompt": "Use case: background-extraction. Edit target: supplied original character production sheet. Extract ONLY the large full-body Chancellor Spreadsheet illustration at the far LEFT as one crisp standalone transparent PNG cutout. Keep the spreadsheet grid face and green bar chart, blond swooped hair, purple arms and boots, white gloves, raised pointing finger and calculator. Preserve the original illustration's design, pose, proportions, black outlines, colors, expression and attached props exactly. Include the entire character and props, with small transparent margins; nothing cut off. Remove ALL sheet paper, warm yellow oval backplate behind the body, sheet headings, text labels, grids, smaller figures and unattached decorative marks. Keep every interior cream/white/light colored character fill opaque. No new background, no shadow, no painted checkerboard, no redesign, no added anatomy, no extra characters. Use genuine alpha transparency around the complete character and in the gaps between limbs/props. This is faithful background removal for an existing 2D animation character, not a new illustration.",
+        "provenance_file": "production/cutout-provenance.json"
+      },
+      "quotes": [],
+      "rehearsal_lines": [
+        {
+          "text": "Bright blue bubbles burst beside the crooked clock.",
+          "source": "Temporary generic rehearsal line; shared across cast, not character canon."
+        },
+        {
+          "text": "Six slippery silver snakes shuffled through the quiet square.",
+          "source": "Temporary generic rehearsal line; shared across cast, not character canon."
+        },
+        {
+          "text": "Please pack five purple boxes with fresh velvet ribbons.",
+          "source": "Temporary generic rehearsal line; shared across cast, not character canon."
+        },
+        {
+          "text": "Quick, joyful zebras zigzag past the buzzing fountain.",
+          "source": "Temporary generic rehearsal line; shared across cast, not character canon."
+        }
+      ]
+    },
+    {
+      "character_id": "98ebcc71-2163-5fc0-878f-1d33cfa74074",
+      "name": "Budget Banshee",
+      "source_sheet_id": "P-071",
+      "source_expression_labels": [
+        "neutral",
+        "smug",
+        "anger",
+        "surprise",
+        "wailing",
+        "scheming"
+      ],
+      "source_sheet": "reference/sheets/P-071-Budget-Banshee.png",
+      "source_provenance": "Original P-071 character production sheet; imported from local Bestiary-Studio/reference/sheets/P-071-Budget-Banshee.png.",
+      "asset_status": "source_preview_only",
+      "approved_rig": false,
+      "body_resource": "Performances/Cutouts/v1/p071",
+      "expressions": [],
+      "clean_cutout": {
+        "resource": "Performances/Cutouts/v1/p071",
+        "version": "v1",
+        "width": 1278,
+        "height": 1230,
+        "alpha_transparency_verified": true,
+        "operation": "background-extraction",
+        "tool": "Built-in imagegen, transparent_background=true",
+        "source_sheet": "reference/sheets/P-071-Budget-Banshee.png",
+        "source_output": "C:\\Users\\ianmy\\.codex\\generated_images\\01a1e838-aa8c-7cd2-b0af-95ba07d6da10\\exec-25f43311-d5c1-486a-9cc2-15a092fb8803.png",
+        "prompt": "Use case: background-extraction. Edit target: supplied original character production sheet. Extract ONLY the large full-body Budget Banshee illustration at the far LEFT as one crisp standalone transparent PNG cutout. Preserve the lavender-white flowing ghost silhouette, dark screaming mouth, eyes, wispy hair, ghost hands and curled tapering tail. Keep the floating dollar bills as separate opaque props surrounded by transparency. Do not add legs. Preserve the original illustration's design, pose, proportions, black outlines, colors, expression and attached props exactly. Include the entire character and props, with small transparent margins; nothing cut off. Remove ALL sheet paper, warm yellow oval backplate behind the body, sheet headings, text labels, grids, smaller figures and unattached decorative marks except the props explicitly preserved. Keep every interior cream/white/light colored character fill opaque. No new background, no shadow, no painted checkerboard, no redesign, no added anatomy, no extra characters. Use genuine alpha transparency around the complete character and in the gaps between limbs/props. This is faithful background removal for an existing 2D animation character, not a new illustration.",
+        "provenance_file": "production/cutout-provenance.json"
+      },
+      "quotes": [],
+      "rehearsal_lines": [
+        {
+          "text": "Bright blue bubbles burst beside the crooked clock.",
+          "source": "Temporary generic rehearsal line; shared across cast, not character canon."
+        },
+        {
+          "text": "Six slippery silver snakes shuffled through the quiet square.",
+          "source": "Temporary generic rehearsal line; shared across cast, not character canon."
+        },
+        {
+          "text": "Please pack five purple boxes with fresh velvet ribbons.",
+          "source": "Temporary generic rehearsal line; shared across cast, not character canon."
+        },
+        {
+          "text": "Quick, joyful zebras zigzag past the buzzing fountain.",
+          "source": "Temporary generic rehearsal line; shared across cast, not character canon."
+        }
+      ]
+    },
+    {
+      "character_id": "5901db5d-f1a4-5477-a0cf-ff6850389884",
+      "name": "Crypto Christ",
+      "source_sheet_id": "P-073",
+      "source_expression_labels": [
+        "neutral",
+        "smug",
+        "anger",
+        "surprise",
+        "laugh",
+        "zealous"
+      ],
+      "source_sheet": "reference/sheets/P-073-Crypto-Christ.png",
+      "source_provenance": "Original P-073 character production sheet; imported from local Bestiary-Studio/reference/sheets/P-073-Crypto-Christ.png.",
+      "asset_status": "source_preview_only",
+      "approved_rig": false,
+      "body_resource": "Performances/Cutouts/v1/p073",
+      "expressions": [],
+      "clean_cutout": {
+        "resource": "Performances/Cutouts/v1/p073",
+        "version": "v1",
+        "width": 1201,
+        "height": 1309,
+        "alpha_transparency_verified": true,
+        "operation": "background-extraction",
+        "tool": "Built-in imagegen, transparent_background=true",
+        "source_sheet": "reference/sheets/P-073-Crypto-Christ.png",
+        "source_output": "C:\\Users\\ianmy\\.codex\\generated_images\\01a1e838-aa8c-7cd2-b0af-95ba07d6da10\\exec-7b535d57-d984-4b91-914b-878a1c96fc79.png",
+        "prompt": "Use case: background-extraction. Edit target: supplied original character production sheet. Extract ONLY the large full-body Crypto Christ illustration at the far LEFT as one crisp standalone transparent PNG cutout. Preserve the original curly brown hair and beard, cream robe, purple sash, raised pointing finger and hand holding the gray laptop with Bitcoin mark. Keep the gold Bitcoin coin halo above the head and its black rays as character props. Remove only the unrelated yellow/paper oval background, never the actual coin halo. Preserve the original illustration's design, pose, proportions, black outlines, colors, expression and attached props exactly. Include the entire character and props, with small transparent margins; nothing cut off. Remove ALL sheet paper, warm yellow oval backplate behind the body, sheet headings, text labels, grids, smaller figures and unattached decorative marks except the props explicitly preserved. Keep every interior cream/white/light colored character fill opaque. No new background, no shadow, no painted checkerboard, no redesign, no added anatomy, no extra characters. Use genuine alpha transparency around the complete character and in the gaps between limbs/props. This is faithful background removal for an existing 2D animation character, not a new illustration.",
+        "provenance_file": "production/cutout-provenance.json"
+      },
+      "quotes": [],
+      "rehearsal_lines": [
+        {
+          "text": "Bright blue bubbles burst beside the crooked clock.",
+          "source": "Temporary generic rehearsal line; shared across cast, not character canon."
+        },
+        {
+          "text": "Six slippery silver snakes shuffled through the quiet square.",
+          "source": "Temporary generic rehearsal line; shared across cast, not character canon."
+        },
+        {
+          "text": "Please pack five purple boxes with fresh velvet ribbons.",
+          "source": "Temporary generic rehearsal line; shared across cast, not character canon."
+        },
+        {
+          "text": "Quick, joyful zebras zigzag past the buzzing fountain.",
+          "source": "Temporary generic rehearsal line; shared across cast, not character canon."
+        }
+      ]
+    },
+    {
+      "character_id": "d7481656-4fbc-5a08-8e51-e46be83bc145",
+      "name": "NFT Necromancer",
+      "source_sheet_id": "P-074",
+      "source_expression_labels": [
+        "neutral",
+        "smug",
+        "anger",
+        "surprise",
+        "cackling",
+        "skeptical"
+      ],
+      "source_sheet": "reference/sheets/P-074-NFT-Necromancer.png",
+      "source_provenance": "Original P-074 character production sheet; imported from local Bestiary-Studio/reference/sheets/P-074-NFT-Necromancer.png.",
+      "asset_status": "source_preview_only",
+      "approved_rig": false,
+      "body_resource": "Performances/Cutouts/v1/p074",
+      "expressions": [],
+      "clean_cutout": {
+        "resource": "Performances/Cutouts/v1/p074",
+        "version": "v1",
+        "width": 1131,
+        "height": 1391,
+        "alpha_transparency_verified": true,
+        "operation": "background-extraction",
+        "tool": "Built-in imagegen, transparent_background=true",
+        "source_sheet": "reference/sheets/P-074-NFT-Necromancer.png",
+        "source_output": "C:\\Users\\ianmy\\.codex\\generated_images\\01a1e838-aa8c-7cd2-b0af-95ba07d6da10\\exec-faa78928-96ba-4466-88fc-df99bfbe9ac5.png",
+        "prompt": "Use case: background-extraction. Edit target: supplied original character production sheet. Extract ONLY the large full-body NFT Necromancer illustration at the far LEFT as one crisp standalone transparent PNG cutout. Preserve the angular purple hood and robes, pale rectangular face and eyes, gold/orange circuit embroidery, white hand and gold staff holding its pixel-art NFT portrait frame. Keep the small original floating purple square particles as separate opaque props. Preserve the original illustration's design, pose, proportions, black outlines, colors, expression and attached props exactly. Include the entire character and props, with small transparent margins; nothing cut off. Remove ALL sheet paper, warm yellow oval backplate behind the body, sheet headings, text labels, grids, smaller figures and unattached decorative marks except the props explicitly preserved. Keep every interior cream/white/light colored character fill opaque. No new background, no shadow, no painted checkerboard, no redesign, no added anatomy, no extra characters. Use genuine alpha transparency around the complete character and in the gaps between limbs/props. This is faithful background removal for an existing 2D animation character, not a new illustration.",
+        "provenance_file": "production/cutout-provenance.json"
+      },
+      "quotes": [],
+      "rehearsal_lines": [
+        {
+          "text": "Bright blue bubbles burst beside the crooked clock.",
+          "source": "Temporary generic rehearsal line; shared across cast, not character canon."
+        },
+        {
+          "text": "Six slippery silver snakes shuffled through the quiet square.",
+          "source": "Temporary generic rehearsal line; shared across cast, not character canon."
+        },
+        {
+          "text": "Please pack five purple boxes with fresh velvet ribbons.",
+          "source": "Temporary generic rehearsal line; shared across cast, not character canon."
+        },
+        {
+          "text": "Quick, joyful zebras zigzag past the buzzing fountain.",
+          "source": "Temporary generic rehearsal line; shared across cast, not character canon."
+        }
+      ]
+    },
+    {
+      "character_id": "0cb20a53-e6be-521e-b2b7-9609d30cc54f",
+      "name": "Subscription Vampire",
+      "source_sheet_id": "P-075",
+      "source_expression_labels": [
+        "neutral",
+        "smug",
+        "anger",
+        "surprise",
+        "hungry",
+        "delighted"
+      ],
+      "source_sheet": "reference/sheets/P-075-Subscription-Vampire.png",
+      "source_provenance": "Original P-075 character production sheet; imported from local Bestiary-Studio/reference/sheets/P-075-Subscription-Vampire.png.",
+      "asset_status": "source_preview_only",
+      "approved_rig": false,
+      "body_resource": "Performances/Cutouts/v1/p075",
+      "expressions": [],
+      "clean_cutout": {
+        "resource": "Performances/Cutouts/v1/p075",
+        "version": "v1",
+        "width": 1201,
+        "height": 1309,
+        "alpha_transparency_verified": true,
+        "operation": "background-extraction",
+        "tool": "Built-in imagegen, transparent_background=true",
+        "source_sheet": "reference/sheets/P-075-Subscription-Vampire.png",
+        "source_output": "C:\\Users\\ianmy\\.codex\\generated_images\\01a1e838-aa8c-7cd2-b0af-95ba07d6da10\\exec-9b9e0751-ec8c-49f0-97b7-4ad2671e5a16.png",
+        "prompt": "Use case: background-extraction. Edit target: supplied original character production sheet. Extract ONLY the large full-body Subscription Vampire illustration at the far LEFT as one crisp standalone transparent PNG cutout. Preserve the original pale angular vampire face, swept dark hair, pointed ears and fangs, purple cape with red lining, black body and shoes, yellow recurring-billing chest emblem, and hands holding the SUBSCRIBE tablet with its red play icon. Preserve that prop text as SUBSCRIBE. Preserve the original illustration's design, pose, proportions, black outlines, colors, expression and attached props exactly. Include the entire character and props, with small transparent margins; nothing cut off. Remove ALL sheet paper, warm yellow oval backplate behind the body, sheet headings, text labels, grids, smaller figures and unattached decorative marks except the props explicitly preserved. Keep every interior cream/white/light colored character fill opaque. No new background, no shadow, no painted checkerboard, no redesign, no added anatomy, no extra characters. Use genuine alpha transparency around the complete character and in the gaps between limbs/props. This is faithful background removal for an existing 2D animation character, not a new illustration.",
+        "provenance_file": "production/cutout-provenance.json"
+      },
+      "quotes": [],
+      "rehearsal_lines": [
+        {
+          "text": "Bright blue bubbles burst beside the crooked clock.",
+          "source": "Temporary generic rehearsal line; shared across cast, not character canon."
+        },
+        {
+          "text": "Six slippery silver snakes shuffled through the quiet square.",
+          "source": "Temporary generic rehearsal line; shared across cast, not character canon."
+        },
+        {
+          "text": "Please pack five purple boxes with fresh velvet ribbons.",
+          "source": "Temporary generic rehearsal line; shared across cast, not character canon."
+        },
+        {
+          "text": "Quick, joyful zebras zigzag past the buzzing fountain.",
+          "source": "Temporary generic rehearsal line; shared across cast, not character canon."
+        }
+      ]
+    },
+    {
+      "character_id": "2e338c80-dc80-5a0b-af52-44322324a870",
+      "name": "Venture Vulture",
+      "source_sheet_id": "P-076",
+      "source_expression_labels": [
+        "neutral",
+        "smug",
+        "anger",
+        "surprise",
+        "laugh",
+        "scheming"
+      ],
+      "source_sheet": "reference/sheets/P-076-Venture-Vulture.png",
+      "source_provenance": "Original P-076 character production sheet; imported from local Bestiary-Studio/reference/sheets/P-076-Venture-Vulture.png.",
+      "asset_status": "source_preview_only",
+      "approved_rig": false,
+      "body_resource": "Performances/Cutouts/v1/p076",
+      "expressions": [],
+      "clean_cutout": {
+        "resource": "Performances/Cutouts/v1/p076",
+        "version": "v1",
+        "width": 1159,
+        "height": 1358,
+        "alpha_transparency_verified": true,
+        "operation": "background-extraction",
+        "tool": "Built-in imagegen, transparent_background=true",
+        "source_sheet": "reference/sheets/P-076-Venture-Vulture.png",
+        "source_output": "C:\\Users\\ianmy\\.codex\\generated_images\\01a1e838-aa8c-7cd2-b0af-95ba07d6da10\\exec-3aa8c77b-c138-41d4-843e-83554cd892fd.png",
+        "prompt": "Use case: background-extraction. Edit target: supplied original character production sheet. Extract ONLY the large full-body Venture Vulture illustration at the far LEFT as one crisp standalone transparent PNG cutout. Keep the pink crest, cream long neck, hooked yellow beak, purple feather wings and purple suit, yellow feet, money bag and held green rising-chart easel. Preserve the original bird anatomy; do not add human legs. Preserve the original illustration's design, pose, proportions, black outlines, colors, expression and attached props exactly. Include the entire character and props, with small transparent margins; nothing cut off. Remove ALL sheet paper, warm yellow oval backplate behind the body, sheet headings, text labels, grids, smaller figures and unattached decorative marks. Keep every interior cream/white/light colored character fill opaque. No new background, no shadow, no painted checkerboard, no redesign, no added anatomy, no extra characters. Use genuine alpha transparency around the complete character and in the gaps between limbs/props. This is faithful background removal for an existing 2D animation character, not a new illustration.",
+        "provenance_file": "production/cutout-provenance.json"
+      },
+      "quotes": [],
+      "rehearsal_lines": [
+        {
+          "text": "Bright blue bubbles burst beside the crooked clock.",
+          "source": "Temporary generic rehearsal line; shared across cast, not character canon."
+        },
+        {
+          "text": "Six slippery silver snakes shuffled through the quiet square.",
+          "source": "Temporary generic rehearsal line; shared across cast, not character canon."
+        },
+        {
+          "text": "Please pack five purple boxes with fresh velvet ribbons.",
+          "source": "Temporary generic rehearsal line; shared across cast, not character canon."
+        },
+        {
+          "text": "Quick, joyful zebras zigzag past the buzzing fountain.",
+          "source": "Temporary generic rehearsal line; shared across cast, not character canon."
+        }
+      ]
+    },
+    {
+      "character_id": "0e0b82f8-8415-5e87-ad21-5e13f2cccd43",
+      "name": "Prompt Emperor",
+      "source_sheet_id": "P-079",
+      "source_expression_labels": [
+        "neutral",
+        "smug",
+        "anger",
+        "surprise",
+        "laugh",
+        "scheming"
+      ],
+      "source_sheet": "reference/sheets/P-079-Prompt-Emperor.png",
+      "source_provenance": "Original P-079 character production sheet; imported from local Bestiary-Studio/reference/sheets/P-079-Prompt-Emperor.png.",
+      "asset_status": "source_preview_only",
+      "approved_rig": false,
+      "body_resource": "Performances/Cutouts/v1/p079",
+      "expressions": [],
+      "clean_cutout": {
+        "resource": "Performances/Cutouts/v1/p079",
+        "version": "v1",
+        "width": 1147,
+        "height": 1371,
+        "alpha_transparency_verified": true,
+        "operation": "background-extraction",
+        "tool": "Built-in imagegen, transparent_background=true",
+        "source_sheet": "reference/sheets/P-079-Prompt-Emperor.png",
+        "source_output": "C:\\Users\\ianmy\\.codex\\generated_images\\01a1e838-aa8c-7cd2-b0af-95ba07d6da10\\exec-2b5fcea7-49e1-4c56-87aa-731f6e851d26.png",
+        "prompt": "Background extraction of only the far-left full-body Prompt Emperor, preserving its original design, crown, scepter, cape, boots and props; remove sheet paper and yellow oval; actual transparent alpha.",
+        "provenance_file": "production/cutout-provenance.json"
+      },
+      "quotes": [],
+      "rehearsal_lines": [
+        {
+          "text": "Bright blue bubbles burst beside the crooked clock.",
+          "source": "Temporary generic rehearsal line; shared across cast, not character canon."
+        },
+        {
+          "text": "Six slippery silver snakes shuffled through the quiet square.",
+          "source": "Temporary generic rehearsal line; shared across cast, not character canon."
+        },
+        {
+          "text": "Please pack five purple boxes with fresh velvet ribbons.",
+          "source": "Temporary generic rehearsal line; shared across cast, not character canon."
+        },
+        {
+          "text": "Quick, joyful zebras zigzag past the buzzing fountain.",
+          "source": "Temporary generic rehearsal line; shared across cast, not character canon."
+        }
+      ]
+    },
+    {
+      "character_id": "da33081b-34aa-574c-a776-ac98d277a5a9",
+      "name": "Market Capture",
+      "source_sheet_id": "P-080",
+      "source_expression_labels": [
+        "neutral",
+        "smug",
+        "anger",
+        "surprise",
+        "laugh",
+        "scheming"
+      ],
+      "source_sheet": "reference/sheets/P-080-Market-Capture.png",
+      "source_provenance": "Original P-080 character production sheet; imported from local Bestiary-Studio/reference/sheets/P-080-Market-Capture.png.",
+      "asset_status": "source_preview_only",
+      "approved_rig": false,
+      "body_resource": "Performances/Cutouts/v1/p080",
+      "expressions": [],
+      "clean_cutout": {
+        "resource": "Performances/Cutouts/v1/p080",
+        "version": "v1",
+        "width": 1205,
+        "height": 1305,
+        "alpha_transparency_verified": true,
+        "operation": "background-extraction",
+        "tool": "Built-in imagegen, transparent_background=true",
+        "source_sheet": "reference/sheets/P-080-Market-Capture.png",
+        "source_output": "C:\\Users\\ianmy\\.codex\\generated_images\\01a1e838-aa8c-7cd2-b0af-95ba07d6da10\\exec-a99be7bc-7334-4d7c-8674-7690e384ecf7.png",
+        "prompt": "Use case: background-extraction. Edit target: supplied original Market Capture character sheet. Extract ONLY the large full-body Market Capture illustration at the far LEFT as one clean standalone transparent PNG cutout. Preserve the geometric lavender chart/building body, purple hands, blue gridded globe, green/yellow/red bar towers, dark eyes, coral rising arrow across the torso and purple miniature skyline base with yellow windows. Preserve the original exact design, pose, proportions, colors, bold black outlines and expression. No legs or new human anatomy. Keep every bar, globe outline, arrow tip, hand and skyline base fully inside a little transparent margin. Remove ALL sheet paper, yellow oval backplate behind the body, decorative radiating black marks, headings, labels, lines, neighboring figures and diagrams. Keep interior white/light fills and the blue globe opaque. Genuine alpha transparency outside the complete character and inside gaps around the hands. No new backdrop, no drop shadow, no checkerboard painted into the image, no redesign, no new props. This is faithful background removal for the existing 2D character, not a new illustration.",
+        "provenance_file": "production/cutout-provenance.json"
+      },
+      "quotes": [],
+      "rehearsal_lines": [
+        {
+          "text": "Bright blue bubbles burst beside the crooked clock.",
+          "source": "Temporary generic rehearsal line; shared across cast, not character canon."
+        },
+        {
+          "text": "Six slippery silver snakes shuffled through the quiet square.",
+          "source": "Temporary generic rehearsal line; shared across cast, not character canon."
+        },
+        {
+          "text": "Please pack five purple boxes with fresh velvet ribbons.",
+          "source": "Temporary generic rehearsal line; shared across cast, not character canon."
+        },
+        {
+          "text": "Quick, joyful zebras zigzag past the buzzing fountain.",
+          "source": "Temporary generic rehearsal line; shared across cast, not character canon."
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "metal-skyline",
+      "scene_id": "metal-skyline",
+      "name": "Metal Skyline",
+      "description": "Iron towers and curved bridges rise above a silver city.",
+      "resource": "Performances/Scenes/metal-skyline",
+      "source": "Downloaded image board: C:\\Users\\ianmy\\Downloads\\Agent Image - A 916 vertical reference board titled ALIEN HOMEWORLD BIOMES in bold white sans-serif.png; cropped panel Metal Skyline from the Alien Homeworld Biomes board."
+    },
+    {
+      "id": "frost-biome",
+      "scene_id": "frost-biome",
+      "name": "Frost Biome",
+      "description": "Jagged blue ice spires catch the green light of an aurora.",
+      "resource": "Performances/Scenes/frost-biome",
+      "source": "Downloaded image board: C:\\Users\\ianmy\\Downloads\\Agent Image - A 916 vertical reference board titled ALIEN HOMEWORLD BIOMES in bold white sans-serif.png; cropped panel Frost Biome from the Alien Homeworld Biomes board."
+    },
+    {
+      "id": "classroom",
+      "scene_id": "classroom",
+      "name": "Striped Classroom",
+      "description": "Bright striped walls surround a chalkboard and wooden desks.",
+      "resource": "Performances/Scenes/classroom",
+      "source": "Downloaded landscape image: C:\\Users\\ianmy\\Downloads\\Agent Image - A bright surreal classroom interior_ walls painted in bold vertical stripes of red_ ye.png; copied whole with no content edits."
+    }
+  ]
+}

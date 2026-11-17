@@ -1,13 +1,32 @@
 {
-  "stage": "0.2 native production tools and opted-in voice rehearsal preview",
+  "stage": "0.3.0 clean-cutout continuous MOM voice rehearsal",
   "branch": "main",
   "live_url": null,
+  "generated_utc": "2026-11-17T07:48:02.316349+00:00",
   "exe": "D:\\Bestiary-Studio\\build\\BestiaryStudio.exe",
-  "exe_bytes": 667136,
   "exe_sha256": "8060790b33cf3ca520e289bf961094e2ed5473c7fad5d6148d8489e96055d27b",
+  "base_commit": "d0cf2de55077d3dc6ff0ba6f24ab5fcd164455db",
+  "worker_tests": 33,
+  "http_smoke_passed": true,
   "packaged_resource_checks": [
     {
+      "path": "worker/API_CONTRACT.md",
+      "copied_match": true
+    },
+    {
       "path": "worker/importer.py",
+      "copied_match": true
+    },
+    {
+      "path": "worker/mom_voice.py",
+      "copied_match": true
+    },
+    {
+      "path": "worker/mom_voice_host.py",
+      "copied_match": true
+    },
+    {
+      "path": "worker/performance.py",
       "copied_match": true
     },
     {
@@ -19,11 +38,19 @@
       "copied_match": true
     },
     {
+      "path": "worker/tests/test_show.py",
+      "copied_match": true
+    },
+    {
       "path": "worker/tests/test_worker.py",
       "copied_match": true
     },
     {
       "path": "packages/characters.json",
+      "copied_match": true
+    },
+    {
+      "path": "packages/performance.json",
       "copied_match": true
     },
     {
@@ -39,22 +66,140 @@
       "copied_match": true
     }
   ],
-  "worker_tests": 24,
+  "original_source_checks": [
+    {
+      "path": "reference/Bestiary-Studio-Character-Calls-Design.pdf",
+      "unchanged": true
+    },
+    {
+      "path": "reference/design-extracted.txt",
+      "unchanged": true
+    },
+    {
+      "path": "reference/sheets/P-068-Chancellor-Spreadsheet.png",
+      "unchanged": true
+    },
+    {
+      "path": "reference/sheets/P-071-Budget-Banshee.png",
+      "unchanged": true
+    },
+    {
+      "path": "reference/sheets/P-073-Crypto-Christ-pdf.png",
+      "unchanged": true
+    },
+    {
+      "path": "reference/sheets/P-073-Crypto-Christ.png",
+      "unchanged": true
+    },
+    {
+      "path": "reference/sheets/P-074-NFT-Necromancer.png",
+      "unchanged": true
+    },
+    {
+      "path": "reference/sheets/P-075-Subscription-Vampire.png",
+      "unchanged": true
+    },
+    {
+      "path": "reference/sheets/P-076-Venture-Vulture.png",
+      "unchanged": true
+    },
+    {
+      "path": "reference/sheets/P-079-Prompt-Emperor.png",
+      "unchanged": true
+    },
+    {
+      "path": "reference/sheets/P-080-Market-Capture.png",
+      "unchanged": true
+    }
+  ],
+  "cutout_checks": [
+    {
+      "character": "Chancellor Spreadsheet",
+      "resource": "Performances/Cutouts/v1/p068",
+      "sha256": "7381891b59567bac9085446b0038c773a5f26d413cc983aabb0c780c12855fa8",
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "export_and_zip_match": true
+    },
+    {
+      "character": "Budget Banshee",
+      "resource": "Performances/Cutouts/v1/p071",
+      "sha256": "a23a99f5fa8f368e6cc2456400e7234629e1f3e42fd4051d8614a2a6d611ed56",
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "export_and_zip_match": true
+    },
+    {
+      "character": "Crypto Christ",
+      "resource": "Performances/Cutouts/v1/p073",
+      "sha256": "80f96bc4653954ee595b51f4c29123bd138edde823764046b4e0ca691a56c657",
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "export_and_zip_match": true
+    },
+    {
+      "character": "NFT Necromancer",
+      "resource": "Performances/Cutouts/v1/p074",
+      "sha256": "2b40d9d55cb55a71afec904f99beecbebcd2de06be742b064e1119c03b9f8830",
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "export_and_zip_match": true
+    },
+    {
+      "character": "Subscription Vampire",
+      "resource": "Performances/Cutouts/v1/p075",
+      "sha256": "dedba0f561e5fb88ebdfc074444921d760c617e4fdf5b21c261b5ba79a7ede4e",
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "export_and_zip_match": true
+    },
+    {
+      "character": "Venture Vulture",
+      "resource": "Performances/Cutouts/v1/p076",
+      "sha256": "44e573eb13d3f22458b02e7da0de6d34e59c807a12f5a8ff468e2e499978558f",
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "export_and_zip_match": true
+    },
+    {
+      "character": "Prompt Emperor",
+      "resource": "Performances/Cutouts/v1/p079",
+      "sha256": "db1e69fb7e51d363995c8bdf732c9597fa794198c95c2f36e4cb205ee6dd33fc",
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "export_and_zip_match": true
+    },
+    {
+      "character": "Market Capture",
+      "resource": "Performances/Cutouts/v1/p080",
+      "sha256": "3bafe748e739cf8a3e22b996bd7adae0c98dd0013386ad3c7cdacf2251b91769",
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "export_and_zip_match": true
+    }
+  ],
+  "catalog_matches_native": true,
+  "resolved_resource_references": 19,
+  "unique_texture_resources": 11,
   "code_sha256": {
-    "UnityProject/Assets/Studio.cs": "61955927dec621152ad633cd90c53aace37a95b219ef91caa9ec2670cd0ead61",
-    "UnityProject/Assets/Editor/StudioBuilder.cs": "e0fb907061dce508624b4a8fae68654d38feb3f0f1fd1161b8bc12c4627a9dbf",
-    "worker/server.py": "ab1dedc870c429ed70b1320ec1d1fc573916f2e63df0ae8824d9c1bbe44c668d",
-    "worker/importer.py": "8fc08aa52464f5ceaf5043fd22ce48819e4af7d973c850a32aa4594094bd1fc1",
-    "UnityProject/Assets/StudioContinuation.cs": "556268919e64a4fcaf4904f16508b8f14f5237ca526bf432c96061f17dcaad9d"
+    "UnityProject/Assets/Studio.cs": "0fb34ce418a3c9ef230e81f9266c59512dac7b87ce673d181183aed691f2f0dc",
+    "UnityProject/Assets/StudioContinuation.cs": "bd8bc917447e0309f7a35ef5475047679f012c7ec7fb26c6cb3cede3dd63f022",
+    "UnityProject/Assets/StudioShow.cs": "ba09f35eff3089ef924c7160ebbb15440e676fa7aad64b7a414a74c63b417068",
+    "UnityProject/Assets/StudioHandsFree.cs": "2b07315f14252f2d1fa40439040bcf382e4f59e52cadedd41c41beaa5249c834",
+    "UnityProject/Assets/Editor/StudioBuilder.cs": "5c2f217bf232a6744d853f705a48e4ca0dbfa3b0a445602a1692ea0180345d9e",
+    "worker/server.py": "ba781ec53dcc50a3380b9e734b78e7b2be59d1c597eb8dc45bf06e8199d79ee4",
+    "worker/performance.py": "b91a1e8ae9b40e9e2e1f94f4db93a731901f3806b8662f3972f8055962166087",
+    "worker/mom_voice.py": "6984697eded1ec43009e3ec4be832110affec8eb5279cebad1fa73549540e9fd",
+    "worker/mom_voice_host.py": "018f797b68e594773831a6d510130fccd3fb534acc37b32c3d9a3b4a6bdc970f",
+    "packages/performance.json": "192bda5de4fce3e75e1efba727790dc95819c6e3f3367b00a4ad1275a01ca4d4"
   },
   "compiled_runtime_sha256": {
-    "BestiaryStudio_Data/Managed/Assembly-CSharp.dll": "0d7760a36998f92a4ed93320e2fc9296be860f335f9803c8eed112ca687bb5c2",
-    "BestiaryStudio_Data/globalgamemanagers": "a23adcda7116c7195a7928286a30e0bad0273f0a7ddb6ba4be44af03f52e328c",
-    "BestiaryStudio_Data/level0": "c6ccf9f8ad3c6aa63fe17605e0fe68913594aaa44f2fa5775894978022f65709",
-    "BestiaryStudio_Data/resources.assets": "c5cb7f21d9d7fec4c8fe6bb6adf808b573ed1305083727bc5d64b2f6e9e2007d"
+    "BestiaryStudio_Data/Managed/Assembly-CSharp.dll": "4f89db82e57481b3aaff69131cd533a06d54ecac9e8b1313f7c6b74c6a80808e",
+    "BestiaryStudio_Data/globalgamemanagers": "27e6d2db0de063c13421a1a0524113eacf6e8812ee71ab19646aef393af17f80",
+    "BestiaryStudio_Data/level0": "a92956b1761a37055358ae65500c525899a16b172e698a75b3b349f9d48b731b",
+    "BestiaryStudio_Data/resources.assets": "693a5dd8b59e91a59b3a97353ba5e87773a724f331ebd9ad2c20a26b643b02fb"
   },
-  "source_note": "Unity launcher exe may be unchanged across builds; compiled Assembly-CSharp.dll and data hashes identify the corrected application.",
-  "source_commit": "d0d6f8feda2f0ac5541ce87502f65d22902ce5fe",
   "release_approval": false,
-  "verification_report": "production/CONTINUATION-REPORT.md"
+  "verification_report": "production/SHOW-AND-CUTOUTS-REPORT.md",
+  "note": "The Unity launcher EXE can be unchanged; compiled Assembly-CSharp and resource hashes identify this build. Physical microphone, facial rig/lip sync, OBS and endurance acceptance remain open."
 }

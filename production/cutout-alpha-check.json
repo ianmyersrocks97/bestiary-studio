@@ -1,0 +1,138 @@
+[
+  {
+    "asset": "p068.png",
+    "size": [
+      1277,
+      1232
+    ],
+    "alpha_min": 0,
+    "alpha_max": 255,
+    "transparent_pixels": 758548,
+    "opaque_pixels": 1072,
+    "bbox": [
+      0,
+      16,
+      1247,
+      1232
+    ]
+  },
+  {
+    "asset": "p071.png",
+    "size": [
+      1278,
+      1230
+    ],
+    "alpha_min": 0,
+    "alpha_max": 255,
+    "transparent_pixels": 784191,
+    "opaque_pixels": 3027,
+    "bbox": [
+      0,
+      2,
+      1217,
+      1230
+    ]
+  },
+  {
+    "asset": "p073.png",
+    "size": [
+      1201,
+      1309
+    ],
+    "alpha_min": 0,
+    "alpha_max": 255,
+    "transparent_pixels": 841392,
+    "opaque_pixels": 2456,
+    "bbox": [
+      103,
+      45,
+      1129,
+      1275
+    ]
+  },
+  {
+    "asset": "p074.png",
+    "size": [
+      1131,
+      1391
+    ],
+    "alpha_min": 0,
+    "alpha_max": 255,
+    "transparent_pixels": 689341,
+    "opaque_pixels": 2554,
+    "bbox": [
+      0,
+      5,
+      1113,
+      1391
+    ]
+  },
+  {
+    "asset": "p075.png",
+    "size": [
+      1201,
+      1309
+    ],
+    "alpha_min": 0,
+    "alpha_max": 255,
+    "transparent_pixels": 737492,
+    "opaque_pixels": 2074,
+    "bbox": [
+      41,
+      7,
+      1061,
+      1291
+    ]
+  },
+  {
+    "asset": "p076.png",
+    "size": [
+      1159,
+      1358
+    ],
+    "alpha_min": 0,
+    "alpha_max": 255,
+    "transparent_pixels": 643002,
+    "opaque_pixels": 3880,
+    "bbox": [
+      38,
+      0,
+      1083,
+      1358
+    ]
+  },
+  {
+    "asset": "p079.png",
+    "size": [
+      1147,
+      1371
+    ],
+    "alpha_min": 0,
+    "alpha_max": 255,
+    "transparent_pixels": 570193,
+    "opaque_pixels": 2102,
+    "bbox": [
+      0,
+      6,
+      1131,
+      1355
+    ]
+  },
+  {
+    "asset": "p080.png",
+    "size": [
+      1205,
+      1305
+    ],
+    "alpha_min": 0,
+    "alpha_max": 255,
+    "transparent_pixels": 704490,
+    "opaque_pixels": 1622,
+    "bbox": [
+      0,
+      2,
+      1191,
+      1305
+    ]
+  }
+]

@@ -16,6 +16,9 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from typing import Any
 
+from performance import Performance
+from mom_voice import MomVoice
+
 VERSION = 1
 MAX_BODY = 64 * 1024
 MAX_REPLY = 8_000
@@ -336,6 +339,7 @@ class Engine:
             "whisper_model_path": self.store.get_setting("whisper_model_path", ""),
             "microphone_device": self.store.get_setting("microphone_device", ""),
             "voice_rehearsal_enabled": self.store.get_setting("voice_rehearsal_enabled", "false") == "true",
+            "voice_backend": self.store.get_setting("voice_backend", "voicebox"),
         }
         if not self.settings["whisper_model_path"]:
             discovered=FasterWhisper.discover_cached()
@@ -359,13 +363,24 @@ class Engine:
         self.audio_segment_id = ""
         self.audio_duration_ms = 0
 
+        self.mom_voice = MomVoice(data_dir / "voice")
+        self.performance = Performance(self, data_dir)
+
     def _load_profiles(self) -> None:
         with self.store.lock:
             rows=self.store.db.execute("SELECT character_id,profile_id FROM voice_profiles").fetchall()
         self.profile_ids={str(r[0]):str(r[1]) for r in rows}
 
+    def select_existing_model(self) -> None:
+        # An explicit Start Show adopts the sole installed model; startup remains inert.
+        if isinstance(self.ollama, Ollama) and not self.settings["ollama_model"]:
+            names = Ollama.discover(self.settings["ollama_url"])
+            if len(names) == 1:
+                self.configure("ollama_model", names[0])
+
     def configure(self, key: str, value: Any) -> None:
         if key not in self.settings: raise ValueError("invalid_setting")
+        if key == "voice_backend" and value not in {"voicebox", "mom_kokoro"}: raise ValueError("invalid_voice_backend")
         if key == "voice_rehearsal_enabled":
             if not isinstance(value,bool): raise ValueError("invalid_setting")
             self.settings[key]=value; self.store.set_setting(key,"true" if value else "false"); return
@@ -384,11 +399,13 @@ class Engine:
         with self.lock:
             c = self._char(self.active)
             p = self._char(self.pending)
-            return {"protocol_version": VERSION, "mode": "voice_rehearsal" if self.rehearsal and self.settings["voice_rehearsal_enabled"] else "silent_rehearsal" if self.rehearsal else "director", "call_state": self.call_state, "active_character_id": self.active or "", "active_character_name": c["name"] if c else "", "pending_character_id": self.pending or "", "pending_character_name": p["name"] if p else "", "pending_attempt_id": self.pending_attempt_id, "queue_count": len(self.queue), "session_id": self.session, "call_id": self.call_id, "turn_id": self.turn, "sequence": self.sequence, "motion": self.motion, "reduced_motion": self.reduced, "dnd": self.dnd, "cooldown_seconds": self.cooldown, "topic":self.topic,"call_reason":self.call_reason,"episode_brief":self.episode_brief,"last_error_code": self.last_error, "last_error_message": "" if not self.last_error else "Local operation failed; see Director diagnostics.", "rehearsal_mode": self.rehearsal, "voice_rehearsal_enabled": self.settings["voice_rehearsal_enabled"], "heard_turn_count": self.store.count_heard(self.active) if self.active else 0, "reply_text": self.reply_text, "reply_status": self.reply_status, "reply_session_id": self.reply_session, "reply_turn_id": self.reply_turn, "reply_sequence": self.reply_sequence}
+            return {**self.performance.state(), "protocol_version": VERSION, "mode": "voice_rehearsal" if self.rehearsal and self.settings["voice_rehearsal_enabled"] else "silent_rehearsal" if self.rehearsal else "director", "call_state": self.call_state, "active_character_id": self.active or "", "active_character_name": c["name"] if c else "", "pending_character_id": self.pending or "", "pending_character_name": p["name"] if p else "", "pending_attempt_id": self.pending_attempt_id, "queue_count": len(self.queue), "session_id": self.session, "call_id": self.call_id, "turn_id": self.turn, "sequence": self.sequence, "motion": self.motion, "reduced_motion": self.reduced, "dnd": self.dnd, "cooldown_seconds": self.cooldown, "topic":self.topic,"call_reason":self.call_reason,"episode_brief":self.episode_brief,"last_error_code": self.last_error, "last_error_message": "" if not self.last_error else "Local operation failed; see Director diagnostics.", "rehearsal_mode": self.rehearsal, "voice_rehearsal_enabled": self.settings["voice_rehearsal_enabled"], "heard_turn_count": self.store.count_heard(self.active) if self.active else 0, "reply_text": self.reply_text, "reply_status": self.reply_status, "reply_session_id": self.reply_session, "reply_turn_id": self.reply_turn, "reply_sequence": self.reply_sequence}
 
     def program_state(self) -> dict[str, Any]:
-        c = self._char(self.active)
-        return {"protocol_version": VERSION, "scene_id": "default-street", "call_state": self.call_state, "character_id": self.active or "", "character_name": c["name"] if c else "", "source_preview_path": c["source_preview_path"] if c else "", "motion": self.motion, "reduced_motion": self.reduced, "expression": self.expression, "gesture": self.gesture, "speech_text": "", "audio_segment_id": self.audio_segment_id, "audio_text": self.audio_text, "audio_duration_ms": self.audio_duration_ms, "word_timing_csv":"", "audio_sequence":self.audio_segments.get(self.audio_segment_id,{}).get("sequence",0), "speech_sequence": self.sequence if self.audio_segment_id else 0, "session_id": self.session, "turn_id": self.turn, "sequence": self.sequence, "rehearsal_mode": self.rehearsal, "voice_rehearsal_enabled":self.settings["voice_rehearsal_enabled"], "status_label": "VOICE REHEARSAL" if self.rehearsal and self.settings["voice_rehearsal_enabled"] else "SILENT REHEARSAL" if self.rehearsal else "VOICE NOT CONFIGURED"}
+        with self.lock:
+            c = self._char(self.active)
+            return {**{k:v for k,v in self.performance.state().items() if k not in {"quote_source"}}, "protocol_version": VERSION, "call_state": self.call_state, "character_id": self.active or "", "character_name": c["name"] if c else "", "source_preview_path": c["source_preview_path"] if c else "", "motion": self.motion, "reduced_motion": self.reduced, "expression": self.expression, "gesture": self.gesture, "speech_text": "", "audio_segment_id": self.audio_segment_id, "audio_text": self.audio_text, "audio_duration_ms": self.audio_duration_ms, "word_timing_csv":"", "audio_sequence":self.audio_segments.get(self.audio_segment_id,{}).get("sequence",0), "speech_sequence": self.sequence if self.audio_segment_id else 0, "session_id": self.session, "turn_id": self.turn, "sequence": self.sequence, "rehearsal_mode": self.rehearsal, "voice_rehearsal_enabled":self.settings["voice_rehearsal_enabled"], "status_label": "VOICE REHEARSAL" if self.rehearsal and self.settings["voice_rehearsal_enabled"] else "SILENT REHEARSAL" if self.rehearsal else "VOICE NOT CONFIGURED"}
+
 
     def characters_dto(self) -> dict[str, Any]:
         items = []
@@ -496,6 +513,7 @@ class Engine:
                     return {"state": self.director_state()}
                 else:
                     raise RuntimeError("stale_session")
+                self.performance.stop()
                 call, ended = self._invalidate()
                 if call:
                     with self.store.lock:
@@ -503,6 +521,7 @@ class Engine:
                     self.last_ended[ended] = time.time()
                     self.store.mark_cooldown(ended,self.last_ended[ended])
             elif cmd == "shutdown":
+                self.performance.stop()
                 call, ended = self._invalidate()
                 if call:
                     with self.store.lock:
@@ -551,7 +570,14 @@ class Engine:
                 text = body.get("text")
                 if not isinstance(text, str) or not text.strip() or len(text) > 4000: raise ValueError("invalid_text")
                 if not self.ollama.installed: raise RuntimeError("ollama_model_not_installed")
-                if self.generation_running: raise RuntimeError("generation_busy")
+                if self.generation_running:
+                    if not self.performance.enabled: raise RuntimeError("generation_busy")
+                    self.performance.cancel_turn()
+                    self.performance.host_input(text)
+                    self.performance.pending_host = (self.session, self.active, text.strip())
+                    self.reply_status = "waiting_for_cancel"
+                    return {"state": self.director_state()}
+                self.performance.host_input(text)
                 self.turn += 1; self.sequence += 1
                 self.audio_segments.clear(); self.audio_segment_id=""; self.audio_text=""; self.audio_duration_ms=0
                 session, turn, seq, char_id = self.session, self.turn, self.sequence, self.active
@@ -561,6 +587,10 @@ class Engine:
                 recent = self.store.history(char_id)[-12:]
                 context = "\n".join("Heard earlier: " + h["text"] for h in recent)
                 if context: persona += "\n\nRecent heard conversation:\n" + context
+                persona += "\nCurrent location: " + self.performance.scene.get("name", "")
+                persona += "\nLocation details: " + self.performance.scene.get("description", "")
+                persona += "\nActing emotion: " + self.expression + ". The host has just addressed you after a pause. React in character and answer their actual words."
+                if self.performance.quote: persona += "\nCharacter line for context: " + self.performance.quote
                 self.generation_running = True
                 threading.Thread(target=self._generate, args=(session, turn, seq, char_id, persona, text.strip()), daemon=True).start()
             elif cmd == "interrupt":
@@ -569,6 +599,7 @@ class Engine:
                 self.reply_text = ""; self.reply_status = "interrupted"; self.reply_turn = self.turn; self.reply_sequence = self.sequence
                 self.program_text = ""; self.program_playing = False
                 self.audio_segments.clear(); self.audio_segment_id=""; self.audio_text=""; self.audio_duration_ms=0
+                self.performance.next_at = time.monotonic() + self.performance.reaction_seconds
             elif cmd == "acknowledge_playback":
                 if body.get("session_id") != self.session or not self.active or body.get("character_id") != self.active or body.get("turn_id") != self.turn: raise RuntimeError("stale_turn")
                 tid, seq = body.get("turn_id"), body.get("sequence")
@@ -582,6 +613,7 @@ class Engine:
                 if not self.store.heard(self.call_id, self.active, tid, seq, heard): raise RuntimeError("duplicate_ack")
                 segment["acknowledged"]=True
                 self.reply_status = "heard"
+                self.performance.heard()
             else:
                 raise LookupError("unknown_command")
             return {"state": self.director_state()}
@@ -592,6 +624,15 @@ class Engine:
         if "character_id" in body and str(uuid.UUID(body["character_id"])) != self.active: raise RuntimeError("stale_character")
         if require_turn and (body.get("turn_id") != self.turn or body.get("sequence") != self.sequence): raise RuntimeError("stale_turn")
 
+    def publish_audio(self, session, turn, seq, cid, text, audio, duration) -> None:
+        if session != self.session or turn != self.turn or cid != self.active:
+            return
+        sid = secrets.token_urlsafe(24)
+        self.audio_segments[sid] = {"audio": audio, "session": session, "turn": turn, "sequence": seq, "character": cid, "acknowledged": False, "fetched": False, "created": time.monotonic()}
+        self.audio_segment_id = sid
+        self.audio_text = text
+        self.audio_duration_ms = duration
+
     def _generate(self, session: str, turn: int, seq: int, cid: str, persona: str, question: str) -> None:
         try:
             answer = self.ollama.generate(persona, question, timeout=18)
@@ -601,15 +642,19 @@ class Engine:
                 if session != self.session or turn != self.turn or cid != self.active: return
                 self.reply_text = answer; self.reply_status = "ready"; self.reply_sequence = self.sequence
             profile_id=self.profile_ids.get(cid, "")
-            if profile_id and self.settings["voice_rehearsal_enabled"]:
+            if self.settings["voice_rehearsal_enabled"] and (profile_id or self.settings["voice_backend"] == "mom_kokoro"):
                 try:
                     current=lambda: session==self.session and turn==self.turn and cid==self.active
-                    audio,duration=voicebox_audio(self.settings["voicebox_url"],profile_id,answer,is_current=current)
+                    if self.settings["voice_backend"] == "mom_kokoro":
+                        audio,duration=self.mom_voice.synthesize(answer, character_id=cid, emotion=self.expression, is_current=current)
+                    else:
+                        audio,duration=voicebox_audio(self.settings["voicebox_url"],profile_id,answer,is_current=current)
                     with self.lock:
                         if not current(): return
-                        sid=secrets.token_urlsafe(24)
-                        self.audio_segments[sid]={"audio":audio,"session":session,"turn":turn,"sequence":self.sequence,"character":cid,"acknowledged":False,"fetched":False,"created":time.monotonic()}
-                        self.audio_segment_id=sid; self.audio_text=answer; self.audio_duration_ms=duration
+                        self.publish_audio(session, turn, seq, cid, answer, audio, duration)
+                        self.ready_voice = True
+                        if self.performance.enabled:
+                            self.performance.playback_deadline = time.monotonic() + duration / 1000 + 30
                 except Exception:
                     with self.lock:
                         if session==self.session and turn==self.turn and cid==self.active: self.last_error="voice_generation_failed"
@@ -691,6 +736,12 @@ def make_handler(engine: Engine, token: str, host: str):
                     return self.send_audio(data)
                 elif path == "/v1/health": payload = engine.health(host, self.server.server_port)
                 elif path == "/v1/state": payload = engine.director_state()
+                elif path == "/v1/performance": payload = {**engine.performance.state(), "scenes": engine.performance.scenes}
+                elif path == "/v1/quotes":
+                    cid=self.headers.get("X-Character-Id", "")
+                    if cid not in engine.by_id: return self.send(404,{"error":"unknown_character"})
+                    quotes=json.loads(engine.store.get_setting("quotes:"+cid,"[]"))
+                    payload={"character_id":cid,"quotes_text":"\n".join(q["text"] for q in quotes),"source":quotes[0]["source"] if quotes else "Host supplied"}
                 elif path == "/v1/program": payload = engine.program_state()
                 elif path == "/v1/characters": payload = engine.characters_dto()
                 elif path == "/v1/settings": payload = {**engine.settings, "voice_profile_id": engine.profile_ids.get(self.headers.get("X-Character-Id", ""), "")}
@@ -726,6 +777,17 @@ def make_handler(engine: Engine, token: str, host: str):
                 body=json.loads(self.rfile.read(size))
                 if not isinstance(body,dict): raise ValueError()
                 path=self.path.split("?",1)[0]
+                if path=="/v1/performance":
+                    try: return self.send(200,engine.performance.configure(body))
+                    except RuntimeError as exc: return self.send(409,{"error":str(exc),"message":"Performance could not start. Check the MOM voice installation or current call."})
+                if path=="/v1/quotes":
+                    cid=body.get("character_id"); text=body.get("quotes_text",""); source=body.get("source", "Host supplied")
+                    if cid not in engine.by_id or not isinstance(text,str) or len(text)>12000 or not isinstance(source,str) or not source.strip() or len(source)>1000: raise ValueError()
+                    lines=[line.strip() for line in text.splitlines() if line.strip()]
+                    if len(lines)>50 or any(len(line)>500 for line in lines): raise ValueError()
+                    engine.store.set_setting("quotes:"+cid,json.dumps([{"text":line,"source":source.strip()} for line in lines],ensure_ascii=False))
+                    engine.performance.line_bags.pop(cid,None)
+                    return self.send(200,{"character_id":cid,"quotes_text":"\n".join(lines),"source":source.strip()})
                 if path=="/v1/settings":
                     for key,value in body.items():
                         if key not in engine.settings and key not in {"character_id","voice_profile_id"}: raise ValueError()
@@ -897,9 +959,23 @@ def main(argv: list[str] | None = None) -> int:
         server = Server(("127.0.0.1", args.port), make_handler(engine, token, "127.0.0.1"))
         port = server.server_port
         atomic_write(args.runtime_info, {"host":"127.0.0.1","port":port,"base_url":f"http://127.0.0.1:{port}","pid":os.getpid(),"protocol_version":VERSION})
+        stop_ticker = threading.Event()
+        def tick_performance():
+            while not stop_ticker.wait(.2):
+                try: engine.performance.tick()
+                except Exception:
+                    with engine.lock:
+                        engine.performance.enabled=False
+                        engine.last_error="performance_tick_failed"
+        threading.Thread(target=tick_performance,daemon=True).start()
         try: server.serve_forever(poll_interval=0.2)
         except KeyboardInterrupt: pass
-        finally: server.server_close(); engine.store.db.close()
+        finally:
+            stop_ticker.set()
+            engine.closed=True
+            engine.mom_voice.close()
+            server.server_close()
+            engine.store.db.close()
     except Exception as exc:
         print(f"bestiary-worker: startup failed ({type(exc).__name__})", file=sys.stderr)
         return 2

@@ -1,5 +1,7 @@
 # Acceptance gates and claim boundary
 
+Current candidate is **0.3.0**, a clean-cutout, continuous MOM-voice rehearsal build. All eight transparent characters are integrated and inspected in the native player. Shared temporary lines, location commentary, silence-driven emotions, shuffled callers, directed reactions and opt-in hands-free conversation are implemented. Thirty-three worker tests, a real native MOM playback run and restart/caller/location checks passed. See `SHOW-AND-CUTOUTS-REPORT.md` and `candidate.json` for the current evidence and remaining gates. The table below preserves the initial preview baseline; its outstanding items are not a current release approval.
+
 This is the first implementation pass, not a completed broadcast release. Source of requirements: reference/Bestiary-Studio-Character-Calls-Design.pdf, pages 2-11. Parent owns this production record; Terra/Luna own implementation.
 
 | Gate | Required evidence | Current boundary |

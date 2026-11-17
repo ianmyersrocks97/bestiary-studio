@@ -1,0 +1,1018 @@
+--- PAGE 1 ---
+IAN'S LOCAL SOFTWARE INVENTORY
+1
+STUDIO REFERENCE / 15 NOVEMBER 2026
+AI, generation
+and game design
+Your local software inventory
+A guide to the AI assistants, generation tools, creative applications and game-development software found on
+your PC. Each entry gives a short use summary, a readiness status, a local location, and a clickable repository
+or site link where one is confirmed.
+146 entries, plus 18 model groups and caches. The list includes standalone apps, plugins, runtimes, source projects and
+downloaded packages.
+How to read the status
+Running / Connected: observed live during the inventory. Installed: an executable, package, plugin or install registration was
+found. Built: a local build artifact exists.
+Prepared: runtime or dependencies exist; startup, models or integrations may still need work. Source / Downloaded / Installer /
+Archive / Package: setup is still required.
+Device package / Other platform: requires the named device or operating system. Assets: content rather than an app. Needs
+reinstall: the expected application executable is missing.
+No new application launches, generation runs, logins or license checks were performed. Readiness is based on local files,
+installation records and selected read-only process/API checks.
+Links come from local repository origins, toolbox acquisition records and official project references. Custom tools without a
+confirmed public page are labeled; one saved repository address is unavailable publicly.
+
+--- PAGE 2 ---
+AI, GENERATION AND GAME DESIGN
+Inventory snapshot: 15 November 2026
+IAN'S LOCAL SOFTWARE INVENTORY
+2
+Contents
+3
+AI apps and coding
+5
+Local AI models and memory
+6
+Images, video and 3D generation
+7
+Game engines, 3D and avatars
+9
+Audio, speech and music
+10
+Video editing and broadcast
+13
+Studio production tools
+15
+Development foundations
+17
+Other copied AI and creative tools
+20
+Additional source projects and references
+22
+Studio Toolbox downloaded 2026-11-14
+26
+Downloaded models and caches
+
+--- PAGE 3 ---
+AI, GENERATION AND GAME DESIGN
+Inventory snapshot: 15 November 2026
+IAN'S LOCAL SOFTWARE INVENTORY
+3
+AI apps and coding
+T3 Code (Beta) 0.1.9 [Running]
+Use it as your daily workspace for AI coding agents, project conversations, tools and coordinated work.
+Repository: https://github.com/pingdotgg/t3code
+Local: C:/Users/ianmy/AppData/Local/Programs/t3code/T3 Code (Beta).exe
+Process observed during inspection.
+ChatGPT Windows app [Installed]
+Use it for AI conversations, writing, research and connected creative tools.
+Official site: https://chatgpt.com/
+Local: C:/Program Files/WindowsApps/OpenAI.Codex_26.1111.2228.0_x64__2p2nqsd0c76g0
+Registered Start app is named ChatGPT. Account/service access was not tested.
+Claude Windows app [Installed]
+Use it for AI conversations, writing, analysis and assistance with creative or technical work.
+Official site: https://claude.ai/
+Local: C:/Program Files/WindowsApps/Claude_4.16336.0.0_x64__pzs8sxrjxfjjc
+Store package and Start app found; login not tested.
+Microsoft Copilot [Installed]
+Use it as a general AI assistant for questions, writing and everyday tasks.
+Official site: https://copilot.com/
+Local: C:/Program Files (x86)/Microsoft/Copilot/Application
+Installed registry entry; account access not checked.
+Cursor 3.19.13 [Installed]
+Use this AI code editor to build, inspect and modify game, app and website source code.
+Official site: https://cursor.com/
+Local: C:/Users/ianmy/AppData/Local/Programs/cursor/Cursor.exe
+Orca [Installed]
+Use it to run and compare coding agents, with separate worktrees for their changes.
+Repository: https://github.com/stablyai/orca
+Local: C:/Users/ianmy/AppData/Local/Programs/orca/Orca.exe
+Source also at D:/External Tools/orca.
+
+--- PAGE 4 ---
+AI, GENERATION AND GAME DESIGN
+Inventory snapshot: 15 November 2026
+IAN'S LOCAL SOFTWARE INVENTORY
+4
+Grok Bot 0.79.4 [Installed]
+Use this desktop application to interact with AI agents and their tools.
+Grok provider site: https://grok.com/
+Local: C:/Program Files/Grok Bot
+Registry and Start apps found.
+Claude Code CLI [Installed]
+Use this terminal agent to inspect projects, write code and run development tools.
+Official site: https://code.claude.com/docs/en/overview
+Local: C:/Users/ianmy/.local/bin/claude.exe
+Codex CLI 0.159.2 [Installed]
+Use this terminal agent for software implementation, debugging, reviews and automation.
+Repository: https://github.com/openai/codex
+Local: C:/Users/ianmy/AppData/Roaming/npm/codex.cmd
+OpenCode CLI 1.18.33 [Installed]
+Use this open-source coding agent with supported local or hosted AI providers.
+Repository: https://github.com/anomalyco/opencode
+Local: C:/Users/ianmy/AppData/Roaming/npm/opencode.cmd
+Source also at D:/Repos/opencode.
+Grok Build 1.0.5 [Installed]
+Use this command-line coding agent to work on source code and development tasks.
+Official site: https://grok.com/
+Local: C:/Users/ianmy/AppData/Local/Microsoft/WinGet/Packages/xAI.GrokBuild_Microsoft.Winget.Source_8wekyb3d8bbwe
+grok.exe resolved on PATH.
+Muse CLI 1.3.0-R3401.1 [Installed]
+Use this command-line AI application for agent-assisted work through its configured service.
+Official site: https://dev.meta.ai/docs/muse-code
+Local: C:/Users/ianmy/AppData/Local/Programs/muse/muse.cmd
+Launcher and muse-bin executable present; service not tested.
+DeepSeek Harness 0.1.1-rc.2 [Installed]
+Use it as an extensible developer-agent environment; this installed copy is a preview.
+Repository: https://github.com/deepseek-ai/deepseek-harness
+Local: C:/Users/ianmy/AppData/Roaming/npm/dsh.cmd
+Global package/shim found; preview software, startup not verified. Source copy in External Tools.
+
+--- PAGE 5 ---
+AI, GENERATION AND GAME DESIGN
+Inventory snapshot: 15 November 2026
+IAN'S LOCAL SOFTWARE INVENTORY
+5
+OmniRoute 3.8.50 [Installed]
+Use it as a gateway that connects AI clients to configured model providers.
+Repository: https://github.com/cheaper-inference/OmniRoute
+Local: C:/Users/ianmy/AppData/Roaming/npm/omniroute.cmd
+CLI present; provider credentials and current server not verified. Source copy in External Tools.
+REA 6.7.0 [Installed]
+Use its CLI and MCP tools to inspect and reverse engineer software artifacts.
+Repository: https://github.com/morluto/rea
+Local: C:/Users/ianmy/AppData/Roaming/npm/rea.cmd
+rea-agents.cmd also present.
+Herdr [Built]
+Use it to organize multiple coding-agent terminal sessions and return to them later.
+Repository: https://github.com/herdrdev/herdr
+Local: D:/External Tools/herdr-bin/herdr.exe
+Windows executable found; separate source copy at herdr.
+Local AI models and memory
+LM Studio 0.4.26+4 [Installed]
+Use it to load downloaded language or vision models and chat with them or serve a local API.
+Official site: https://lmstudio.ai/
+Local: C:/Users/ianmy/AppData/Local/Programs/LM Studio/LM Studio.exe
+Downloaded GGUF models are listed separately. localhost:1234 did not respond during inspection; app/model needs starting.
+Ollama 0.40.16 [Running]
+Use it to run and serve local language models through a command line or API.
+Official site: https://ollama.com/
+Local: C:/Users/ianmy/AppData/Local/Programs/Ollama/ollama.exe
+Live /api/tags returned myr5-hold-local:latest, approximately 5.6 GB.
+Obsidian 1.13.4 [Installed]
+Use it to browse and maintain linked studio notes, decisions, specifications and lessons.
+Official site: https://obsidian.md/
+Local: C:/Users/ianmy/OneDrive/Documents/Obsidian/Obsidian.exe
+Executable and Start-menu shortcut verified. Vault at D:/MIcroMillionaire; studio-brain works without the Obsidian UI being open.
+
+--- PAGE 6 ---
+AI, GENERATION AND GAME DESIGN
+Inventory snapshot: 15 November 2026
+IAN'S LOCAL SOFTWARE INVENTORY
+6
+Studio Brain [Running]
+Use it to let connected agents retrieve studio context and save durable, evidence-backed notes.
+Local/custom project; no confirmed public repository or official product page recorded.
+Local: D:/Tools/studio-brain/brain.py
+brain_context and brain_search successfully returned Ian's vault context in this T3 session.
+Ruflo [Connected]
+Use its connected tools for agent coordination, routing and shared memory pointers.
+Repository: https://github.com/ruvnet/ruflo
+Local: D:/.swarm
+MCP routing tools responded. Not a separate creative editor.
+Images, video and 3D generation
+ComfyUI [Prepared]
+Use node-based workflows to generate and process images and other supported media locally.
+Repository: https://github.com/Comfy-Org/ComfyUI
+Local: D:/External Tools/ComfyUI/main.py
+Python .venv exists. Checkpoints verified: juggernautXL.safetensors (6.8 GB) and sd_xl_base_1.0.safetensors (6.6 GB). Not launched in
+this audit.
+Wan2GP / WanGP [Prepared]
+Use it for local video, image and audio generation with compatible downloaded models.
+Repository: https://github.com/deepbeepmeep/WanGP
+Local: D:/External Tools/Wan2GP
+Python .venv exists. ckpts includes MiniMax H3 core (~20 GB), video/audio VAEs, latent upscaler, Qwen3-VL and pose/mask assets.
+Launch/render not tested.
+OpenH3-IR [Prepared]
+Use it to turn a video brief into a structured MiniMax H3 prompt; it does not generate video itself.
+Repository: https://github.com/ruashots/open-h3-ir
+Local: D:/Repos/open-h3-ir/h3.cmd
+Dedicated .venv exists. Launcher uses LM Studio localhost:1234, which was offline at inspection. This is a prompt compiler, not the video
+model.
+Modly 0.4.3 [Installed]
+Use this desktop app to generate 3D meshes from images with supported local AI models.
+Repository: https://github.com/lightningpixel/modly
+Local: C:/Users/ianmy/AppData/Local/Programs/Modly/Modly.exe
+Embedded Python, API and built-in extensions present. D:/Modly/models was empty; per-model download/setup may still be needed.
+Source at D:/Repos/modly.
+
+--- PAGE 7 ---
+AI, GENERATION AND GAME DESIGN
+Inventory snapshot: 15 November 2026
+IAN'S LOCAL SOFTWARE INVENTORY
+7
+TripoSR [Prepared]
+Use it to reconstruct a 3D object from a single input image once its model setup is complete.
+Repository: https://github.com/VAST-AI-Research/TripoSR
+Local: D:/External Tools/TripoSR/run.py
+Dedicated .venv exists; primary model weights not confirmed. Requires weight/setup check before generation.
+4DAnyone [Prepared]
+Use it to reconstruct a moving subject or scene from monocular video into a 4D representation.
+Repository: https://github.com/ant-research/4DAnyone
+Local: D:/External Tools/4DAnyone
+Dedicated .venv and support tensors found; complete main pretrained model not verified.
+Calibri [Prepared]
+Use this research toolkit to calibrate diffusion-transformer models and study their generation behavior.
+Repository: https://github.com/v-gen-ai/Calibri
+Local: D:/External Tools/Calibri
+Dedicated .venv; usable research source, complete model weights not verified.
+rembg [Installed]
+Use it to remove image backgrounds locally with downloaded segmentation models.
+Repository: https://github.com/danielgatis/rembg
+Local: C:/Users/ianmy/AppData/Local/Programs/Python/Python311/Scripts/rembg.exe
+BRIA RMBG and U2Net ONNX model files verified under ~/.rembg/models.
+OpenMontage [Prepared]
+Use agent-driven pipelines to assemble and edit videos from a brief and media assets.
+Repository: https://github.com/OpenMontageInc/OpenMontage
+Local: D:/External Tools/OpenMontage
+Dedicated .venv and rendering scripts found. External provider/model configuration was not tested.
+Game engines, 3D and avatars
+Unity 6000.6.8f1 [Running]
+Use this Unity editor to build games, interactive 3D experiences and related projects.
+Official site: https://unity.com/
+Local: C:/Users/ianmy/Unity/Hub/Editor/6000.6.8f1/Editor/Unity.exe
+Multiple editor processes observed.
+
+--- PAGE 8 ---
+AI, GENERATION AND GAME DESIGN
+Inventory snapshot: 15 November 2026
+IAN'S LOCAL SOFTWARE INVENTORY
+8
+Unity 2022.3.62f3 [Installed]
+Use this older Unity LTS editor for projects that require its version and package compatibility.
+Official site: https://unity.com/
+Local: C:/Users/ianmy/Unity/Hub/Editor/2022.3.62f3/Editor/Unity.exe
+Unity Hub 3.22.6 [Running]
+Use it to manage installed Unity editors and open or organize Unity projects.
+Official site: https://unity.com/download
+Local: C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_3.22.6.65535_x64__2vrhnee42bhxm
+Package and running processes verified.
+Blender 4.5.10 [Installed]
+Use it to model, sculpt, rig, animate and render 3D assets for games and media.
+Official site: https://www.blender.org/
+Local: C:/Program Files/Blender Foundation/Blender 4.5/blender.exe
+OpenGame [Built]
+Use this agentic creation environment to develop games with coding-agent assistance.
+Repository: https://github.com/leigest519/OpenGame
+Local: D:/External Tools/OpenGame
+node_modules and dist present; npm opengame.cmd links here. AI provider setup/runtime not tested.
+Mesh Avatar Studio [Built]
+Use it to turn a single illustration into an editable, animated 2D mesh avatar.
+Repository: https://github.com/shinshin86/mesh-avatar-studio
+Local: D:/External Tools/mesh-avatar-studio
+node_modules and dist present; launch not tested.
+Tripo3D Blender Bridge [Downloaded]
+Use this add-on to connect Blender with Tripo's 3D generation workflow after installation.
+Official site: https://www.tripo3d.ai/blog/tripo-dcc-bridge-for-blender
+Local: C:/Users/ianmy/Downloads/Tripo3d_Blender_Bridge-latest (1)/Tripo3d_Blender_Bridge/__init__.py
+Extracted add-on and ZIPs found; installation/enabling in Blender not verified.
+CRT / Three.js scene code [Source]
+Use this small browser scene implementation as reusable Three.js/CRT-effect source code.
+Local/custom project; no confirmed public repository or official product page recorded.
+Local: D:/crt-engine/index.html
+Project code plus three.module.js; reusable source, not a full standalone engine.
+
+--- PAGE 9 ---
+AI, GENERATION AND GAME DESIGN
+Inventory snapshot: 15 November 2026
+IAN'S LOCAL SOFTWARE INVENTORY
+9
+Open3D Viewer [Installer]
+Use this viewer to inspect 3D content after installing the downloaded package.
+Official site: https://open3d.app/
+Local: D:/MovedFromC/Downloads/Open3D Viewer Installer.exe
+Bootstrap installer only; no installed viewer executable confirmed. Duplicate under C:/Studio Archive/Installers/From-D-Downloads.
+Audio, speech and music
+Voicebox 0.5.0 [Installed]
+Use this local AI voice studio for supported speech generation and voice-cloning workflows.
+Repository: https://github.com/jamiepine/voicebox
+Local: C:/Program Files/Voicebox/voicebox.exe
+voicebox-server.exe and voicebox-mcp.exe present; voice/model/backend availability not tested. Source copy also in External Tools.
+Audacity 3.7.8 [Installed]
+Use it to record, cut, clean up and edit audio for games, voices and videos.
+Official site: https://www.audacityteam.org/
+Local: C:/Program Files/Audacity/Audacity.exe
+Mixxx 2.5.6 [Installed]
+Use it for DJ mixing, playback and live audio performance.
+Official site: https://mixxx.org/
+Local: C:/Program Files/Mixxx/mixxx.exe
+eSpeak NG 1.51.0 [Installed]
+Use it to synthesize speech locally without a hosted voice service.
+Repository: https://github.com/espeak-ng/espeak-ng
+Local: C:/Program Files/eSpeak NG
+Installed registry entry.
+ReaPlugs [Installed]
+Use these effects in a compatible host to process and shape audio.
+Official site: https://www.reaper.fm/reaplugs/
+Local: C:/Program Files/VSTPlugins/ReaPlugs
+Host application required; 32-bit copy also under Program Files (x86).
+
+--- PAGE 10 ---
+AI, GENERATION AND GAME DESIGN
+Inventory snapshot: 15 November 2026
+IAN'S LOCAL SOFTWARE INVENTORY
+10
+our-tune VST3 [Installed]
+Use this custom audio plugin for pitch correction and related vocal processing in a compatible host.
+Local/custom project; no confirmed public repository or official product page recorded.
+Local: C:/Program Files/Common Files/VST3/our-tune.vst3/Contents/x86_64-win/our-tune.vst3
+Built VST3 plus standalone harness at D:/Repos/our-tune-plugin/plugin/dist/harness.exe. Separate OBS our-tune.dll verified under
+C:/ProgramData/obs-studio/plugins/our-tune/bin/64bit.
+OurTune Python/editor [Prepared]
+Use it for offline pitch correction, harmony generation and browser-based note editing.
+Local/custom project; no confirmed public repository or official product page recorded.
+Local: D:/Repos/our-tune/ourtune.py
+librosa, pyworld and soundfile installed in Python 3.11. Source also at our-tune-plugin.
+Simple Pitchshift [Installed]
+Use this audio effect to shift pitch in a compatible OBS or VST workflow.
+Repository: https://github.com/AllegroMoltoV/simple-pitchshift
+Local: C:/ProgramData/obs-studio/plugins/simple-pitchshift
+OBS plugin folder found; downloaded Windows VST DLL also under Downloads/simple-pitchshift-0.1.0-windows-x64.
+Faster Whisper 1.2.1 [Installed]
+Use it to transcribe recorded speech locally with a compatible Whisper model.
+Repository: https://github.com/SYSTRAN/faster-whisper
+Local: C:/Users/ianmy/AppData/Local/Programs/Python/Python311/Lib/site-packages/faster_whisper
+Package metadata present; several cached Whisper models found. No transcription run.
+Video editing and broadcast
+DaVinci Resolve 21 [Installed]
+Use it to edit videos, composite shots, grade color, work on audio and render finished media.
+Official site: https://www.blackmagicdesign.com/products/davinciresolve
+Local: C:/Program Files/Blackmagic Design/DaVinci Resolve/Resolve.exe
+Registry and executable verified. License/AI feature tier not retested.
+CapCut 9.2.0.3931 [Needs reinstall]
+Use it for video editing and effects after restoring the missing application installation.
+Official site: https://www.capcut.com/
+Local: D:/MovedFromC/Downloads/CapCut_7664320316893675534_installer.exe
+Old 9.2 registry/Start entries exist, but both versioned and shortcut-target CapCut.exe paths are missing. Only an installer/bootstrap was
+confirmed, including an archived duplicate.
+
+--- PAGE 11 ---
+AI, GENERATION AND GAME DESIGN
+Inventory snapshot: 15 November 2026
+IAN'S LOCAL SOFTWARE INVENTORY
+11
+OBS Studio 32.2.2 [Installed]
+Use it to assemble scenes, capture video, record performances and broadcast live.
+Official site: https://obsproject.com/
+Local: C:/Program Files/obs-studio/bin/64bit/obs64.exe
+Aitum Stream Suite 1.2.1 [Installed]
+Use this OBS extension for additional streaming and output controls.
+Official site: https://aitum.tv/
+Local: C:/Program Files/obs-studio/obs-plugins/64bit/aitum-stream-suite.dll
+OBS plugin, not standalone.
+Source Record 0.4.8 [Installed]
+Use this OBS plugin to record individual sources separately from the main program output.
+Repository: https://github.com/exeldro/obs-source-record
+Local: C:/Program Files/obs-studio/obs-plugins/64bit/source-record.dll
+Move Transition 3.2.1 [Installed]
+Use this OBS plugin to animate source movement and transitions between scenes.
+Repository: https://github.com/exeldro/obs-move-transition
+Local: C:/Program Files/obs-studio/obs-plugins/64bit/move-transition.dll
+Advanced Scene Switcher 1.35.1 [Installed]
+Use it to automate OBS scene changes and other actions with rules and macros.
+Repository: https://github.com/WarmUpTill/SceneSwitcher
+Local: C:/ProgramData/obs-studio/plugins/advanced-scene-switcher
+OBS LocalVocal [Installed]
+Use this OBS plugin for local speech recognition and live captions with a configured model.
+Repository: https://github.com/royshil/obs-localvocal
+Local: C:/ProgramData/obs-studio/plugins/obs-localvocal
+Plugin folder found; selected speech model and operation not tested.
+LiveCaptionIt [Installed]
+Use this registered web app for live captioning through Edge when the service is available.
+Official site: https://livecaptionit.com/
+Local: C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe
+Registered Edge web app for https://livecaptionit.com/, rather than a standalone native executable. Website/login availability not tested.
+
+--- PAGE 12 ---
+AI, GENERATION AND GAME DESIGN
+Inventory snapshot: 15 November 2026
+IAN'S LOCAL SOFTWARE INVENTORY
+12
+TikTok LIVE Studio 1.32.0 [Installed]
+Use it to prepare scenes and broadcast live to TikTok.
+Official site: https://www.tiktok.com/studio/download
+Local: C:/Program Files/TikTok LIVE Studio
+SplitCam 10.9.2 [Installed]
+Use it to combine camera content and provide virtual-camera output to other applications.
+Official site: https://splitcam.com/
+Local: C:/Program Files/SplitCam
+Elgato Stream Deck 7.6.1 [Installed]
+Use it to trigger creative-app actions and production controls from a configured control surface.
+Official site: https://www.elgato.com/us/en/p/stream-deck
+Local: C:/Program Files/Elgato
+Registry and directory found.
+Touch Portal 4.4.3 [Installed]
+Use it as a phone-based control surface for desktop apps and production workflows.
+Official site: https://www.touch-portal.com/
+Local: C:/Program Files (x86)/Touch Portal
+FFmpeg / ffprobe 9.0 [Installed]
+Use them to convert, encode, assemble and inspect audio/video files from scripts or the command line.
+Official site: https://ffmpeg.org/
+Local: C:/Users/ianmy/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe
+Both commands resolve on PATH.
+auto-editor 29.3.1 [Installed]
+Use it to automate basic media edits such as removing silent or inactive sections.
+Official site: https://auto-editor.com/
+Local: C:/Users/ianmy/AppData/Local/Programs/Python/Python312/Scripts/auto-editor.exe
+
+--- PAGE 13 ---
+AI, GENERATION AND GAME DESIGN
+Inventory snapshot: 15 November 2026
+IAN'S LOCAL SOFTWARE INVENTORY
+13
+Studio production tools
+MBS Clipping Workbench [Prepared]
+Use it to review recorded takes and select or prepare clips in your local production workflow.
+Local/custom project; no confirmed public repository or official product page recorded.
+Local: D:/MOM Rig/pipeline/Open Clipping Workbench.cmd
+Launcher points at released Start Workbench.ps1; no launch performed.
+Remotion / MBS Motion 4.0.512 [Prepared]
+Use React-based code to create motion graphics and render videos.
+Official site: https://www.remotion.dev/
+Local: D:/MOM Rig/remotion
+node_modules and package scripts studio/render verified.
+itsgiving / MOM Stamps [Prepared]
+Use webcam face and hand tracking to drive live meme overlays and virtual-camera output.
+Repository: https://github.com/gazijarin/itsgiving
+Local: D:/External Tools/itsgiving/Start-MOM-Stamps.cmd
+venv and model assets present. No camera opened; private character memories not accessed.
+MOM Channel Surf [Running]
+Use this local application to manage video-channel playback and production overlays.
+Local/custom project; no confirmed public repository or official product page recorded.
+Local: C:/Users/ianmy/Documents/Codex/Apps/MOM Channel Surf
+Bundled Python process observed; Open-MOM-Overlays.cmd and judge launchers present. No private brain state read.
+Gemini image generation script [Source]
+Use this script to request image generation from a configured cloud API.
+Official site: https://aistudio.google.com/docs/image-generation
+Local: D:/MOM Rig/scripts/gemini_img.py
+Script exists. API access/billing was not tested; not a local generation engine.
+MiroFish / studio pressure-test fork [Prepared]
+Use it to run synthetic agent scenarios and explore workflow or audience-response hypotheses.
+Repository: https://github.com/666ghj/MiroFish
+Local: D:/Repos/MiroFish
+backend/.venv and frontend node_modules/dist verified; MiroFish-ours also has backend .venv. Full graph/report integrations not verified.
+
+--- PAGE 14 ---
+AI, GENERATION AND GAME DESIGN
+Inventory snapshot: 15 November 2026
+IAN'S LOCAL SOFTWARE INVENTORY
+14
+StarNet [Prepared]
+Use its visual station interface to organize AI agents and their work.
+Repository: https://github.com/androoAGI/starnet
+Local: D:/Repos/starnet
+node_modules present; hub launchers at D:/Repos/starnet-hub/start-starnet.cmd. Current launch not tested.
+Gentle-AI [Prepared]
+Use its frameworks and workflow resources to organize coding-agent work.
+Repository: https://github.com/Gentleman-Programming/gentle-ai
+Local: D:/Repos/gentle-ai
+node_modules present; no active runtime confirmed.
+Laya [Prepared]
+Use this local model to make typed routing or classification decisions for agent workflows.
+Repository: https://github.com/NandhaKishorM/laya
+Local: D:/envs/laya
+Repo at D:/Repos/laya; cached model present. localhost:8791 was offline; brain used its deterministic fallback.
+anydoc 0.2.4 [Installed]
+Use it to convert supported documents into text or Markdown for agent processing.
+Repository: https://github.com/firecrawl/anydoc
+Local: C:/Users/ianmy/AppData/Roaming/npm/anydoc.cmd
+Global launcher found; source also in External Tools.
+Code Review Graph [Prepared]
+Use it to build a structural code index that gives agents focused project context.
+Repository: https://github.com/Echelon-X/code-review-graph
+Local: D:/envs/code-review-graph
+Environment exists; source at D:/External Tools/code-review-graph. Package entrypoint/start not tested.
+Soup [Prepared]
+Use it to configure LLM fine-tuning and post-training jobs when the training environment is prepared.
+Repository: https://github.com/MakazhanAlpamys/Soup
+Local: D:/envs/soup-p02
+Also D:/envs/soup-p02-gpu; source D:/External Tools/Soup. Environment presence does not establish a working GPU training run.
+
+--- PAGE 15 ---
+AI, GENERATION AND GAME DESIGN
+Inventory snapshot: 15 November 2026
+IAN'S LOCAL SOFTWARE INVENTORY
+15
+Development foundations
+Python 3.11.9 and 3.12.10 [Installed]
+Use these interpreters to run the AI, media and automation scripts in your tool collection.
+Official site: https://www.python.org/
+Local: C:/Users/ianmy/AppData/Local/Programs/Python
+Both interpreters and package metadata inspected.
+Node.js 24.19.0 [Installed]
+Use this JavaScript runtime to run web, game-development and agent tools.
+Official site: https://nodejs.org/en
+Local: C:/Program Files/nodejs/node.exe
+Bun 1.4.0 [Installed]
+Use it to run JavaScript/TypeScript tools and manage their packages.
+Official site: https://bun.sh/
+Local: C:/Users/ianmy/AppData/Local/Microsoft/WinGet/Packages/Oven-sh.Bun_Microsoft.Winget.Source_8wekyb3d8bbwe
+uv 0.12.2 [Installed]
+Use it to create Python environments and install or run Python packages.
+Repository: https://github.com/astral-sh/uv
+Local: C:/Users/ianmy/AppData/Local/Microsoft/WinGet/Packages/astral-sh.uv_Microsoft.Winget.Source_8wekyb3d8bbwe
+Docker Desktop 4.95.0 [Installed]
+Use it to run containerized development tools and AI services.
+Official site: https://www.docker.com/products/docker-desktop/
+Local: C:/Program Files/Docker/Docker
+Daemon/container readiness not checked.
+Flutter SDK [Installed]
+Use it to build cross-platform application interfaces and related interactive experiences.
+Repository: https://github.com/flutter/flutter
+Official site: https://flutter.dev/
+Local: D:/dev/flutter/bin/flutter.bat
+
+--- PAGE 16 ---
+AI, GENERATION AND GAME DESIGN
+Inventory snapshot: 15 November 2026
+IAN'S LOCAL SOFTWARE INVENTORY
+16
+Visual Studio Build Tools 2022 [Installed]
+Use this compiler toolchain to build native Windows software and dependencies.
+Official site: https://visualstudio.microsoft.com/downloads/
+Local: C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools
+Build tools confirmed; full Visual Studio IDE not assumed.
+MSYS2 / Clang / MinGW [Installed]
+Use these Unix-style Windows tools and compilers to build native projects.
+Official site: https://www.msys2.org/
+Local: D:/External Tools/colibri-msys2
+Compiler/runtime binaries present.
+Rustup / Rust toolchain [Installed]
+Use it to manage Rust compilers and build native tools or audio plugins.
+Official site: https://rustup.rs/
+Local: C:/Users/ianmy/.cargo
+Rustup registry entry and built Rust audio plugin found.
+Go 1.26.7 [Installed]
+Use it to build Go-based command-line tools and services.
+Official site: https://go.dev/
+Local: C:/Program Files/Go
+Git and GitHub CLI [Installed]
+Use them to manage source history and work with remote GitHub repositories.
+Official site: https://git-scm.com/
+Local: C:/Program Files/Git
+GitHub CLI also installed at C:/Program Files/GitHub CLI.
+Tesseract OCR 5.4.0 [Installed]
+Use it to extract text from images and scans locally.
+Repository: https://github.com/tesseract-ocr/tesseract
+Local: C:/Program Files/Tesseract-OCR
+Registry/install dir verified; duplicate installer at External Tools/colibri-tesseract.
+
+--- PAGE 17 ---
+AI, GENERATION AND GAME DESIGN
+Inventory snapshot: 15 November 2026
+IAN'S LOCAL SOFTWARE INVENTORY
+17
+Other copied AI and creative tools
+TRELLIS2 / StableProjectorz v22 [Archive]
+Use this downloaded package for a 3D-generation setup after extraction and configuration.
+Repository: https://github.com/IgorAherne/TRELLIS.2-stableprojectorz
+Local: D:/External Tools/TRELLIS2/trellis2-stableprojectorz_v22.zip
+ZIP only; not extracted.
+Fast-SAM-3D-Body [Source]
+Use it to recover human body meshes from visual input after completing its model setup.
+Repository: https://github.com/yangtiming/Fast-SAM-3D-Body
+Local: D:/External Tools/Fast-SAM-3D-Body
+Some research checkpoint files exist, but main checkpoints/environment not confirmed.
+SimFoundry [Source]
+Use it to generate simulation scenes for policy training and evaluation.
+Repository: https://github.com/NVlabs/SimFoundry
+Local: D:/External Tools/SimFoundry
+Source and install script; no prepared runtime confirmed.
+Strata [Source]
+Use this source project to explore local-model inference and game-code generation workflows.
+Repository: https://github.com/Niko1221/Strata
+Local: D:/External Tools/Strata
+START-HERE.bat and SETUP.bat present; compiled runtime/model not confirmed.
+Flutter Scene [Source]
+Use this source package to add 3D scene rendering to Flutter applications.
+Repository: https://github.com/bdero/flutter_scene
+Local: D:/External Tools/flutter_scene
+Source package and .dart_tool found; no standalone app or full runtime verified.
+Showtime [Source]
+Use this source/plugin project to let coding agents direct local video production.
+Repository: https://github.com/FavioVazquez/showtime
+Local: D:/External Tools/showtime
+Source/plugin project; setup/integrations required.
+
+--- PAGE 18 ---
+AI, GENERATION AND GAME DESIGN
+Inventory snapshot: 15 November 2026
+IAN'S LOCAL SOFTWARE INVENTORY
+18
+OpenStudio [Source]
+Use this source project to build an agent-facing broadcast studio.
+Repository: https://github.com/msitarzewski/openstudio
+Local: D:/External Tools/openstudio
+Server/source and scripts; dependencies/build not confirmed.
+DeepCamera [Source]
+Use its vision tooling for camera analysis, detection and related AI workflows.
+Repository: https://github.com/SharpAI/DeepCamera
+Local: D:/External Tools/DeepCamera
+Source only; not a verified running camera app.
+Agency Agents [Source]
+Use these specialist persona instructions as starting points for design, engineering and game-development agents.
+Repository: https://github.com/msitarzewski/agency-agents
+Local: D:/External Tools/agency-agents
+Instruction library; usable as references, not a standalone program.
+Agency Agents App [Source]
+Use this source project to build an interface for browsing and installing specialist agent personas.
+Repository: https://github.com/msitarzewski/agency-agents-app
+Local: D:/External Tools/agency-agents-app
+Source only; built desktop executable not confirmed.
+Agent Room [Source]
+Use this source project to build a control plane for supervising AI workers.
+Repository: https://github.com/msitarzewski/agent-room
+Local: D:/External Tools/agent-room
+Source only; running server not confirmed.
+Airship [Source]
+Use this source editor to explore visual code editing integrated with coding agents.
+Repository: https://github.com/0xnyn/airship
+Local: D:/External Tools/airship
+airship.cmd exists; dependencies/build not verified.
+Artifact Server [Source]
+Use it to build services for versioning, reviewing, publishing and sharing agent-created artifacts.
+Repository: https://github.com/plannotator/artifact-server
+Local: D:/External Tools/artifact-server
+Server/source project; no running service confirmed.
+
+--- PAGE 19 ---
+AI, GENERATION AND GAME DESIGN
+Inventory snapshot: 15 November 2026
+IAN'S LOCAL SOFTWARE INVENTORY
+19
+Claude Hermes [Source]
+Use this assistant framework for configured scheduling, voice and messaging integrations.
+Repository: https://github.com/sypsyp97/claude-hermes
+Local: D:/External Tools/claude-hermes
+Source present; no daemon/configuration tested.
+GitReverse [Source]
+Use it to turn a code repository into a natural-language description or coding prompt.
+Repository: https://github.com/filiksyos/gitreverse
+Local: D:/External Tools/gitreverse
+Source only; separate D:/Tools/gitreverse-local also exists.
+Graphify [Source]
+Use it to map project material into a knowledge graph for more focused retrieval.
+Repository: https://github.com/Graphify-Labs/graphify
+Local: D:/External Tools/graphify
+Source project; installed environment/entrypoint not confirmed.
+God's Eye View [Prepared]
+Use this interactive 3D globe to explore public feeds and supported AI voice controls.
+Repository: https://github.com/bilawalsidhu/gods-eye-view
+Local: D:/External Tools/gods-eye-view
+node_modules exists; service keys/feed availability not tested.
+SimStudio / Sim [Source]
+Use this source workspace to build and manage visual AI-agent workflows.
+Repository: https://github.com/simstudioai/sim
+Local: D:/External Tools/simstudio
+Source project; no Windows desktop app or running deployment verified.
+Sovereign Agent Mesh [Source]
+Use this infrastructure project to build networks of agents, tools and model services.
+Repository: https://github.com/google/agentmesh
+Local: D:/External Tools/sovereign-agent-mesh
+Source, Dockerfiles and installation script; no active deployment verified.
+Colibri P02B [Source]
+Use this inference-engine source to explore model execution across storage and memory tiers.
+Repository: https://github.com/JustVugg/colibri
+Local: D:/External Tools/colibri-p02b
+Source and toolchain present; specific compiled inference build not confirmed.
+
+--- PAGE 20 ---
+AI, GENERATION AND GAME DESIGN
+Inventory snapshot: 15 November 2026
+IAN'S LOCAL SOFTWARE INVENTORY
+20
+Claude of Tanks / Scene Studio [Source]
+Use this tank-game source and its scene tools as reusable game-development material.
+Repository: https://github.com/Kevin-Liu-01/Claude-of-Tanks
+Local: D:/External Tools/Claude-of-Tanks
+Reusable game and scene code; no installed independent editor verified.
+ClipsAI [Source]
+Use this source toolkit to develop automated video clipping and repurposing workflows.
+Repository: https://github.com/ClipsAI/clipsai
+Local: D:/External Tools/social-sources/clipsai
+Source copy; runtime/setup not checked.
+OpenShorts [Source]
+Use this copied source as a starting point for short-form video tooling.
+Repository: https://github.com/mutonby/openshorts
+Local: D:/External Tools/social-sources/openshorts
+Source copy; runtime/setup not checked.
+Chat Downloader [Source]
+Use it to extract supported chat content for analysis or production workflows.
+Repository: https://github.com/xenova/chat-downloader
+Local: D:/External Tools/social-sources/chat-downloader
+Source copy; runtime/setup not checked.
+SetFit [Source]
+Use this toolkit to develop text classifiers with efficient fine-tuning workflows.
+Repository: https://github.com/huggingface/setfit
+Local: D:/External Tools/social-sources/setfit
+Source copy; environment not confirmed.
+Additional source projects and references
+3DCodeVerse [Source]
+Use this research ecosystem to generate, execute and evaluate editable 3D content as code.
+Repository: https://github.com/gaoypeng/3dcodeverse
+Local: D:/Repos/3dcodeverse
+Source; corpus/model/runtime completeness not verified.
+
+--- PAGE 21 ---
+AI, GENERATION AND GAME DESIGN
+Inventory snapshot: 15 November 2026
+IAN'S LOCAL SOFTWARE INVENTORY
+21
+WorldSculpt [Source]
+Use it to reconstruct compositional, object-level 3D scene meshes from grounded visual input.
+Repository: https://github.com/AlayaLab/WorldSculpt
+Local: D:/Repos/WorldSculpt
+Source; requires additional model/dependency setup.
+Kiln [Source]
+Use this AI workbench source for prompts, evaluations, RAG, synthetic data and fine-tuning workflows.
+Repository: https://github.com/Kiln-AI/Kiln
+Local: D:/Repos/Kiln
+Source repo found; installed desktop app not found.
+DeerFlow 2 [Source]
+Use this agent harness to organize research and other multi-step tasks with tools and skills.
+Repository: https://github.com/bytedance/deer-flow
+Local: D:/Repos/deer-flow
+Source repo; no prepared top-level runtime found.
+Edge0 [Source]
+Use this framework source to explore SSD-offloaded mixture-of-experts model inference.
+Repository: https://github.com/Edge0-AI/Edge0
+Local: D:/Repos/Edge0
+Source repo; platform runtime/model not verified.
+Mellow [Source]
+Use this source project to build a voice- and screen-aware desktop AI companion.
+Repository: https://github.com/Tarun-032/Mellow
+Local: D:/Repos/Mellow
+Source repo; installed companion executable not found.
+OpenDots [Source]
+Use this self-hosted template to build persistent AI coworkers with configured services.
+Repository: https://github.com/CopilotKit/OpenDots
+Local: D:/Repos/OpenDots
+Source template; infrastructure and Intelligence service setup required.
+ClearCam [Source]
+Use it to add AI detection, tracking, summaries and search to compatible camera workflows.
+Repository: https://github.com/roryclear/clearcam
+Local: D:/Repos/clearcam
+Source; local README flags Windows ffmpeg support work.
+
+--- PAGE 22 ---
+AI, GENERATION AND GAME DESIGN
+Inventory snapshot: 15 November 2026
+IAN'S LOCAL SOFTWARE INVENTORY
+22
+Antidoom [Source]
+Use it to create preference data and train adapters aimed at reducing model repetition loops.
+Repository: https://github.com/Liquid4All/antidoom
+Local: D:/Repos/antidoom
+Source and local trained GGUF variant found; training runtime not verified.
+Awesome AI Games catalog [Source]
+Use this source-backed catalog to find game examples, inspect implementations and gather inspiration.
+Saved repository address: https://github.com/AgentsLoop/awesome-gpt-astra-games
+This repository address returned 404; it may be private, removed or renamed.
+Local: D:/Repos/awesome-gpt-astra-games
+Reference catalog; each game's build dependencies differ.
+Ghost Trail [Built]
+Use this existing mobile WebAR demo as a reference for checkpoint-based interactive stories.
+Studio demo (may require sign-in): https://ghost-trail-studio.weedylily9.chatgpt.site/
+Local: D:/Repos/ghost-trail
+node_modules and dist exist; project/demo rather than reusable editor.
+Tester Army e2e [Source]
+Use this toolkit to verify browser/mobile journeys and build project regression checks.
+Repository: https://github.com/e2e-inc/e2e
+Local: D:/Repos/tester-army-e2e
+Source/toolkit and installed skill references; per-project runtime not tested.
+Studio Toolbox downloaded 2026-11-14
+Estella Editor 0.105.0 [Installer]
+Use this agent-operated 2D/3D engine and editor to prototype games after installation.
+Repository: https://github.com/esengine/estella
+Local: C:/Users/ianmy/Downloads/Studio-Toolbox-2026-11-14/releases/esengine--estella/Estella-Editor-Setup-0.105.0.exe
+Windows installer plus native Windows/Android/iOS bundles; toolbox README explicitly says installers were not run.
+OpenFilm [Installer]
+Use this AI-assisted video editor and agent workflow after installing its Windows application.
+Repository: https://github.com/openfilm/openfilm
+Local: C:/Users/ianmy/Downloads/Studio-Toolbox-2026-11-14/releases/openfilm--openfilm/OpenFilm-Setup-x64.exe
+Windows installer available; installation not performed.
+
+--- PAGE 23 ---
+AI, GENERATION AND GAME DESIGN
+Inventory snapshot: 15 November 2026
+IAN'S LOCAL SOFTWARE INVENTORY
+23
+Klad [Source]
+Use this painting/animation editor source for layered artwork, timelines and agent-driven drawing tools.
+Repository: https://github.com/klad-app/klad
+Local: C:/Users/ianmy/Downloads/Studio-Toolbox-2026-11-14/repos/klad-app--klad/source
+Source; no local ready editor binary verified.
+3DViz Pro Max [Source]
+Use this agent workflow source to turn scene prompts into explorable 3D environments.
+Repository: https://github.com/viettranx/3dviz-pro-max
+Local: C:/Users/ianmy/Downloads/Studio-Toolbox-2026-11-14/repos/viettranx--3dviz-pro-max/source
+Skill/plugin source not installed into agent configuration.
+Line Art Animation [Source]
+Use this skill and TypeScript library to create animated SVG line-art scenes.
+Repository: https://github.com/JDhruv14/line-art-animation
+Local: C:/Users/ianmy/Downloads/Studio-Toolbox-2026-11-14/repos/JDhruv14--line-art-animation/source
+Claude skill and TypeScript source; skill not installed.
+Papercut Explainer [Source]
+Use its agent skills and Remotion library to create paper-cut-style explainer reels.
+Repository: https://github.com/0xS4N4TG/papercut-explainer
+Local: C:/Users/ianmy/Downloads/Studio-Toolbox-2026-11-14/repos/0xS4N4TG--papercut-explainer/source
+Source and skill/library only.
+Reshot [Source]
+Use it to extract depth, skeleton and line guidance from video for AI choreography or camera matching.
+Repository: https://github.com/maosika-ai/reshot
+Local: C:/Users/ianmy/Downloads/Studio-Toolbox-2026-11-14/repos/maosika-ai--reshot/source
+Source; models/runtime not prepared here.
+InstantHMR [Source]
+Use it to recover human 3D pose, shape and mesh data from images or video.
+Repository: https://github.com/Naturalpad-studio/InstantHMR
+Local: C:/Users/ianmy/Downloads/Studio-Toolbox-2026-11-14/repos/Naturalpad-studio--InstantHMR/source
+Four selected ONNX graphs and model card/license downloaded separately under models/InstantHMR-medium-commercial; runtime not
+installed.
+SceneMosaic [Source]
+Use this research source to explore agent-generated, simulation-ready 3D scenes and layouts.
+Repository: https://github.com/rxjfighting/SceneMosaic
+Local: C:/Users/ianmy/Downloads/Studio-Toolbox-2026-11-14/repos/rxjfighting--SceneMosaic/source
+Research source; dependencies/models not prepared.
+
+--- PAGE 24 ---
+AI, GENERATION AND GAME DESIGN
+Inventory snapshot: 15 November 2026
+IAN'S LOCAL SOFTWARE INVENTORY
+24
+Sand3D [Source]
+Use its Python library to generate procedural Blender geometry from structured, agent-friendly programs.
+Repository: https://github.com/Sandflow-ai/sand3d
+Local: C:/Users/ianmy/Downloads/Studio-Toolbox-2026-11-14/repos/Sandflow-ai--sand3d/source
+Python library/source; integrate with Blender.
+Diorama [Source]
+Use this playbook and code kit to build Three.js dioramas with agent assistance.
+Repository: https://github.com/sloemo01/diorama
+Local: C:/Users/ianmy/Downloads/Studio-Toolbox-2026-11-14/repos/sloemo01--diorama/source
+Agent skill/code kit.
+Polyfork Catalog [Assets]
+Use this catalog to find low-poly game assets; selected starter meshes are downloaded locally.
+Repository: https://github.com/lucas-martinic/polyfork-catalog
+Local: C:/Users/ianmy/Downloads/Studio-Toolbox-2026-11-14/repos/lucas-martinic--polyfork-catalog/source
+Catalog source plus eight selected credited starter meshes; not all catalog models verified downloaded.
+Jolt Physics [Source]
+Use this C++ library to add rigid-body physics and collision handling to games or VR projects.
+Repository: https://github.com/jrouwe/JoltPhysics
+Local: C:/Users/ianmy/Downloads/Studio-Toolbox-2026-11-14/repos/jrouwe--JoltPhysics/source
+Library/source, not standalone game editor.
+Character Player [Source]
+Use this web component source for 2.5D character playback, lip sync and face tracking.
+Repository: https://github.com/livliv-dev/player
+Local: C:/Users/ianmy/Downloads/Studio-Toolbox-2026-11-14/repos/livliv-dev--player/source
+JavaScript/source component.
+Pi Agent Computer Use 0.1.5 [Package]
+Use this extension package to give a configured Pi agent Windows and browser controls.
+Repository: https://github.com/alexshpunt/pi-agent-computer-use
+Local: C:/Users/ianmy/Downloads/Studio-Toolbox-2026-11-14/releases/alexshpunt--pi-agent-computer-use/pi-agent-computer-
+use-0.1.5.tgz
+Source plus npm tarball; extension not installed.
+Cogit [Source]
+Use this source tool to track the intent and history behind agent-written code.
+Repository: https://github.com/erensrtky/cogit
+Local: C:/Users/ianmy/Downloads/Studio-Toolbox-2026-11-14/repos/erensrtky--cogit/source
+Source only.
+
+--- PAGE 25 ---
+AI, GENERATION AND GAME DESIGN
+Inventory snapshot: 15 November 2026
+IAN'S LOCAL SOFTWARE INVENTORY
+25
+Ralph [Source]
+Use these scripts to run a repeated coding-agent loop over a defined task list.
+Repository: https://github.com/snarktank/ralph
+Local: C:/Users/ianmy/Downloads/Studio-Toolbox-2026-11-14/repos/snarktank--ralph/source
+Source/scripts; not configured here.
+Isowind [Archive]
+Use this mod package to explore top-down/isometric co-op play with compatible OpenMW/Morrowind files.
+Repository: https://github.com/pw-tf/isowind
+Local: C:/Users/ianmy/Downloads/Studio-Toolbox-2026-11-14/releases/pw-tf--isowind/Isowind.zip
+Mod package, not a standalone game engine; base game/OpenMW requirements not checked.
+Mario64MR [Device package]
+Use this Android package for a mixed-reality Mario 64 experience on a compatible Meta Quest setup.
+Repository: https://github.com/lucas-martinic/mario64mr
+Local: C:/Users/ianmy/Downloads/Studio-Toolbox-2026-11-14/releases/lucas-martinic--mario64mr/Mario64MR.apk
+Quest APK; headset/install/base-game requirements not checked.
+BO2 Mac [Other platform]
+Use this source to build a macOS port on Apple Silicon with the required user-owned game files.
+Repository: https://github.com/adrbn/bo2-mac
+Local: C:/Users/ianmy/Downloads/Studio-Toolbox-2026-11-14/repos/adrbn--bo2-mac/source
+Needs a Mac and user-owned game files; no Windows launcher.
+GPU Unlock [Other platform]
+Use this Linux-specific source to explore supported GeForce tensor-core performance changes.
+Repository: https://github.com/Zagitta/gpu-unlock
+Local: C:/Users/ianmy/Downloads/Studio-Toolbox-2026-11-14/repos/Zagitta--gpu-unlock/source
+Linux/kernel-specific source; not a Windows app.
+StreamTube / SmartTube Phone [Device package]
+Use this Android package to watch video; it is a viewing utility rather than a creation tool.
+Repository: https://github.com/shreyas-bangera/smarttube-phone
+Local: C:/Users/ianmy/Downloads/Studio-Toolbox-2026-11-14/releases/shreyas-bangera--smarttube-phone/StreamTube-universa
+l.apk
+Included for bundle completeness; viewing utility, not a generation/design tool.
+
+--- PAGE 26 ---
+AI, GENERATION AND GAME DESIGN
+Inventory snapshot: 15 November 2026
+IAN'S LOCAL SOFTWARE INVENTORY
+26
+Downloaded models and caches
+These support the applications above and are not separate desktop programs. A cache folder alone does not
+establish a complete, loadable model; the note for each records what was checked.
+gpt-oss-20b
+GGUF weight file verified; LM Studio server offline at inspection.
+Model page: https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF
+Local: D:/LMStudio/models/lmstudio-community/gpt-oss-20b-GGUF
+Qwen3.5-9B
+GGUF and vision projector files verified.
+Model page: https://huggingface.co/lmstudio-community/Qwen3.5-9B-GGUF
+Local: D:/LMStudio/models/lmstudio-community/Qwen3.5-9B-GGUF
+Qwen3.6-35B-A3B
+GGUF and vision projector files verified.
+Model page: https://huggingface.co/lmstudio-community/Qwen3.6-35B-A3B-GGUF
+Local: D:/LMStudio/models/lmstudio-community/Qwen3.6-35B-A3B-GGUF
+Qwen3.8-27B
+GGUF and vision projector files verified.
+Model page: https://huggingface.co/lmstudio-community/Qwen3.8-27B-GGUF
+Local: D:/LMStudio/models/lmstudio-community/Qwen3.8-27B-GGUF
+Devstral Small 2 24B Instruct 2512
+GGUF and vision projector files verified.
+Model page: https://huggingface.co/lmstudio-community/Devstral-Small-2-24B-Instruct-2512-GGUF
+Local: D:/LMStudio/models/lmstudio-community/Devstral-Small-2-24B-Instruct-2512-GGUF
+Muse Glimmer 30B
+GGUF and projector files verified. Filename indicates roughly 17 GB; fitting/performance not tested.
+Model page: https://huggingface.co/lmstudio-community/Muse-Glimmer-30B-GGUF
+Local: D:/LMStudio/models/lmstudio-community/Muse-Glimmer-30B-GGUF
+Ornith 1.0 9B
+GGUF weight file verified.
+Model page: https://huggingface.co/ornith-ai/Ornith-1.0-9B-GGUF
+Local: D:/LMStudio/models/ornith-ai/Ornith-1.0-9B-GGUF
+
+--- PAGE 27 ---
+AI, GENERATION AND GAME DESIGN
+Inventory snapshot: 15 November 2026
+IAN'S LOCAL SOFTWARE INVENTORY
+27
+Qwen3.5 9B Antidoom run9
+Q4_K_M GGUF weight file verified.
+Local trained model; a public model page was not confirmed.
+Local: D:/LMStudio/models/jiguack/qwen35-9b-antidoom
+myr5-hold-local:latest
+Listed by live Ollama /api/tags; approximately 5.6 GB. No inference requested.
+Local: D:/Ollama/models
+SDXL base 1.0 and Juggernaut XL
+Both full-size .safetensors checkpoint files verified.
+Local: D:/External Tools/ComfyUI/models/checkpoints
+MiniMax H3
+~20 GB core model plus video/audio VAEs and latent upscaler files verified. No generation test performed.
+Local: D:/External Tools/Wan2GP/ckpts
+Qwen3-VL-32B and video support models
+Quantized ~25 GB vision-language weight file and separate pose/mask/depth/flow weights found in ckpts;
+performance not tested.
+Local: D:/External Tools/Wan2GP/ckpts/Qwen3-VL-32B-Instruct
+Wan 2.2 TI2V 5B Diffusers
+Text encoder shards, transformer shards and VAE files verified in snapshots. Full loading/integrity not retested.
+Model page: https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B-Diffusers
+Local: D:/hf-cache/hub/models--Wan-AI--Wan2.2-TI2V-5B-Diffusers
+BRIA RMBG / U2Net
+Background removal ONNX weights verified; a separate RMBG checkpoint exists under D:/MOM Rig/models.
+Local: C:/Users/ianmy/.rembg/models
+Whisper / Faster Whisper
+Cache folders for whisper-large-v3-turbo and Faster Whisper base/base.en/small/small.en/medium.en present;
+completeness of every cache not checked.
+Local: D:/hf-cache/hub
+
+--- PAGE 28 ---
+AI, GENERATION AND GAME DESIGN
+Inventory snapshot: 15 November 2026
+IAN'S LOCAL SOFTWARE INVENTORY
+28
+Kokoro 82M
+Cache present; runnable TTS frontend/model completeness not verified.
+Model page: https://huggingface.co/hexgrad/Kokoro-82M
+Local: D:/hf-cache/hub/models--hexgrad--Kokoro-82M
+InstantHMR medium
+Four selected ONNX graphs and license/model card downloaded; not an installed motion-capture app.
+Local: C:/Users/ianmy/Downloads/Studio-Toolbox-2026-11-14/models/InstantHMR-medium-commercial
+Colibri P02F / OLMoE research model stores
+colibri-p02f, olmoe-source-p02f and olmoe-source-p02f2 directories observed; completeness and runnable engine
+not verified.
+Local: D:/models
+Scope and evidence
+Local Windows PC, C: and D:; installed-app registries and Start apps, portable executables, relevant tool/repository roots, user
+Downloads and moved downloads, Studio Toolbox 2026-11-14, selected creative runtimes and model caches.
+Duplicate installers and installed/source copies were combined where practical. Browsers, drivers, generic Windows components,
+generated media and private agent memories were excluded. This PDF uses the verified local inventory snapshot; it is not a new audit of
+cloud subscriptions or credit balances.

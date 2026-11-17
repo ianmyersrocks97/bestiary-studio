@@ -2,7 +2,7 @@
   "candidate_commit": "d0d6f8feda2f0ac5541ce87502f65d22902ce5fe",
   "initial_nemotron_review": "incomplete: read source and stopped mid-analysis; no verdict or findings delivered",
   "review_approval": false,
-  "next": "Original voice setup/audition, approved rigs and lip sync, continuous conversation, installer, OBS and endurance remain open.",
+  "next": "Physical microphone/headphone rehearsal, registered facial rigs and lip sync, original recordings, installer, OBS and endurance remain open.",
   "implementation_models": [
     "gpt-6.1-terra",
     "gpt-6-luna"
@@ -43,7 +43,7 @@
   "final_reviewer_variant": "none",
   "reviewer_verdict_received": true,
   "verdict_disposition": "Report saved verbatim; disproved findings documented with source evidence; three independently reproduced defects corrected.",
-  "tests": 24,
+  "tests": 33,
   "reviewed_commit": "ea9c511788cd9423ef0c30d48f6dd8bfc4c74aa6",
   "review_scope": "Silent rehearsal development preview and corrected behaviors only",
   "release_approval": false,
@@ -55,5 +55,8 @@
     "functional_qa": "passed; actual native playback, interruption, saves/restart, STT and installed Voicebox enrollment; see CONTINUATION-REPORT.md",
     "external_review": "not performed for this continuation; earlier Nemotron verdict applies to reviewed_commit only",
     "next": "Original voice setup/audition, approved rigs and lip sync, continuous conversation, installer, OBS and endurance remain open."
-  }
+  },
+  "current_candidate_stage": "0.3.0",
+  "current_candidate_report": "production/SHOW-AND-CUTOUTS-REPORT.md",
+  "current_candidate_review": "Internal worker/native review findings fixed; prior external review does not certify 0.3.0."
 }
