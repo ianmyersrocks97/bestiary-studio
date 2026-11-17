@@ -1,8 +1,8 @@
 {
   "candidate_commit": "a1659ac92792b5821e92461aa59928683aafe700",
   "initial_nemotron_review": "incomplete: read source and stopped mid-analysis; no verdict or findings delivered",
-  "review_approval": false,
-  "next": "Bounded Nemotron re-check of corrected source and documented objections",
+  "review_approval": true,
+  "next": "Full product gates remain open in ACCEPTANCE.md: real microphone/STT, voices/playback/lip sync, approved rigs/runtime art editor, installer and OBS/endurance.",
   "implementation_models": [
     "gpt-6.1-terra",
     "gpt-6-luna"
@@ -43,5 +43,10 @@
   "final_reviewer_variant": "none",
   "reviewer_verdict_received": true,
   "verdict_disposition": "Report saved verbatim; disproved findings documented with source evidence; three independently reproduced defects corrected.",
-  "tests": 16
+  "tests": 16,
+  "reviewed_commit": "ea9c511788cd9423ef0c30d48f6dd8bfc4c74aa6",
+  "review_scope": "Silent rehearsal development preview and corrected behaviors only",
+  "release_approval": false,
+  "final_recheck": "No findings; no actionable defect remains in reviewed scope",
+  "final_artifact_checks": "16 of 16 hashes matched"
 }

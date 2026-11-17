@@ -39,3 +39,7 @@ Focused repros confirmed and Luna fixed: a reaction cue discarding a pending rep
 Parent reran sixteen worker tests successfully (1.757 seconds), including success/failure after cues, stale sessions/attempts, busy generation, catalog contradiction/type rejection, installed/unprobed model status and live-mode rejection without mutation. Luna passed the CLI HTTP smoke and Python compilation. Terra rebuilt and checked actual Windows queue -> ringing -> answer -> connected -> end -> idle with Local model: not configured; other model-status UI branches are covered by worker values/mappings but were not exercised natively. Packaged worker/schemas/packages match source; compiled runtime hashes are updated in candidate.json.
 
 A bounded NVIDIA Nemotron re-check follows this corrected candidate. The overall software remains the documented development preview with live voices, STT, approved rigs, runtime art editing, installer and OBS/endurance gates unfinished.
+
+## Preview review closed
+
+NVIDIA Nemotron Ultra re-checked source ea9c511788cd9423ef0c30d48f6dd8bfc4c74aa6 and returned No findings for the scoped fixes. The verdict is retained in NEMOTRON-RECHECK.md. Final artifact audit matched all sixteen source, compiled runtime and packaged-resource hashes. The first development preview is reviewed; the full product gates above remain open.

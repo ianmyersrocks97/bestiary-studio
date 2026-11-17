@@ -24,3 +24,5 @@ Routing: Ruflo gave a default coder suggestion and a Haiku heuristic; Ian's expl
 
 
 All three confirmed repros are corrected with sixteen passing tests. Native readiness rebuild/call lifecycle passed. A fresh bounded Nemotron re-check is pending; no completed release approval is implied.
+
+Final re-check: NVIDIA Nemotron returned No findings for candidate ea9c511788cd9423ef0c30d48f6dd8bfc4c74aa6. All verified first-preview findings are closed; this does not approve the unfinished full release. See NEMOTRON-RECHECK.md.
