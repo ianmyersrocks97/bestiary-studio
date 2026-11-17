@@ -1,0 +1,579 @@
+PAGE 1
+THE POLITICAL BESTIARY  /  CHARACTER CALLS
+Bestiary Studio
+A standalone Windows program for live, conversational character calls.
+Your characters call into the show, appear in a handheld video-call frame, move
+through painted environments, and answer you in their own voices.
+Product promise: open one app, choose or arm a caller, accept the call, and interview the character
+naturally. The app owns the cast, voice setup, call controls, animation and clean broadcast output.
+Venture Vulture
+Market Capture
+Prompt Emperor
+Crypto Christ
+Scope: FaceTime-style calls inside your local desktop and streaming setup. One active caller in the first
+complete release; the other characters can queue incoming calls. [U1-U3]
+Delivery status: this is the software design and implementation specification. No finished Windows executable, rigged
+character pack, cloned voice, or real-time performance result is claimed.
+BESTIARY STUDIO  /  DESIGN SPECIFICATION  /  16 NOV 2026
+01
+
+
+PAGE 2
+THE POLITICAL BESTIARY  /  CHARACTER CALLS
+The call experience
+A simple public-facing call window, with production controls kept in a separate Director window.
+BESTIARY STUDIO / DIRECTOR
+CAST
+Venture Vulture
+Market Capture
+Prompt Emperor
+Crypto Christ
+CALL PREVIEW
+Shoulders-up character
+Painted route behind caller
+Optional local self-view
+PRIVATE CONTROLS
+Topic + call reason
+Walk / stop
+Cue reaction
+Mic + caller levels
+Queue call
+Answer
+End call
+Open output
+Interface wireframe. The live Program window contains the caller, environment and intended call graphics. This drawing is a
+layout specification, not a running application.
+From launch to an interview
+1. Prepare. The app checks the microphone, selected voice, language model and character package. It
+warms the required models and shows a clear Ready state.
+2. Receive a call. An incoming-call panel shows the character, portrait and caller location. A ringtone
+plays once per call attempt. Answer, decline and mute are always available.
+3. Talk naturally. The character hears the selected microphone, responds to the actual question, looks
+attentive during pauses, and can stop speaking when interrupted. Their walking and expressions continue
+while the answer is being prepared.
+4. Direct privately. Change the topic, ask for a shorter answer, stop movement or cue a reaction from
+Director. Public output never displays private instructions, transcripts or backend diagnostics.
+5. End cleanly. Hang-up immediately invalidates pending speech and closes the call. The app saves the
+conversation that was actually heard and returns the character to the queue.
+Incoming calls during the show
+Arm callers for a segment, set an eligible cast and cooldown, and choose whether calls follow your
+rundown or react to topic matches in your speech. A character can propose a reason to call; the Director
+enforces timing, one pending caller, and your do-not-disturb setting. Voice and scene preload before
+ringing. The caller speaks after you accept.
+BESTIARY STUDIO  /  DESIGN SPECIFICATION  /  16 NOV 2026
+02
+
+
+PAGE 3
+THE POLITICAL BESTIARY  /  CHARACTER CALLS
+One installed product
+Use the software already documented on your Windows PC; package the missing application around it.
+Director + supervisor
+Owns calls and microphone
+Program renderer
+Owns caller audio + picture
+OBS capture
+Broadcasts the clean output
+Local conversation worker
+Faster Whisper / Ollama adapter / Voicebox adapter
+Character packages
+Art, voice refs, persona, rig
+Component
+Evidence in your inventory [U1]
+Application role
+Unity 6000.6.8f1
+Running at inventory time
+C# desktop UI, character scene and audio
+playback
+Ollama 0.40.16
+Running; local model listed, inference
+untested
+Generate dialogue through a local adapter
+Faster Whisper 1.2.1
+Installed; model caches present,
+transcription untested
+Local transcription inside the managed
+worker
+Voicebox 0.5.0
+Installed; voice backend and models
+untested
+Record/profile original character voices;
+synthesize replies
+OBS Studio 32.2.2
+Installed
+Capture Program picture and caller audio
+rembg + Tesseract
+Installed
+Assist masking and panel/name extraction
+during import
+The November 15 inventory is evidence of installed files and selected running processes, not a new end-to-end test.
+Voice-model readiness, GPU capacity and live latency must be measured. [U1]
+Packaging: deliver BestiaryStudio.exe, its Unity runtime/data, a private worker environment and model
+setup in one installer. Reuse existing compatible model files where possible. After first-run provisioning,
+the intended call loop operates offline. Unity supports native Windows builds. [S1]
+Two windows: start the same packaged player in Director and Program roles. Only Director owns the
+microphone and inference; only Program plays the caller. This avoids assuming Unity multi-display creates
+arbitrary extra desktop windows. [S2]
+BESTIARY STUDIO  /  DESIGN SPECIFICATION  /  16 NOV 2026
+03
+
+
+PAGE 4
+THE POLITICAL BESTIARY  /  CHARACTER CALLS
+From sheet to reusable caller
+The sheet is a production reference. The app must turn it into approved, layered performance assets.
+Stage
+In-app behavior
+1. Identify
+Store the original; propose name, views, palette and panel bounds. Review uncertain text and
+distinguish the character from labels and props.
+2. Isolate
+Choose one three-quarter calling view; mask the background and separate head, body, eyes,
+mouth and appendages. Provide crop, erase/restore and draw-order controls.
+3. Repair
+Create clean face plates and missing overlap areas. Use source artwork or assisted generation
+followed by review; never assume a flat sheet contains hidden anatomy.
+4. Rig
+Apply a bird, geometric body, monitor robot or robed humanoid template. Confirm pivots,
+attachments, face mask and a small set of supported views.
+5. Audition
+Preview blink, mouth closure, listening, gesture, walk/glide, interruption and farewell. Reject
+visible seams, floating mouth parts and incorrect overlaps.
+6. Save
+Write a versioned character package with transparent parts, rig manifest, clips, persona, voice
+profile and source provenance.
+Unity's Sprite/2D Animation tools support runtime rendering, but their editor import/skinning interfaces
+are authoring tools. The shipped drop-in workflow needs its own runtime UI and loader. Start with
+transform-driven cutout parts and mouth swaps; add weighted meshes only where needed. [S3]
+Preserve identity despite mismatched numbering
+Character
+Printed sheet ID
+PDF roster
+Venture Vulture
+P-076
+88
+Market Capture
+P-080
+80: Mr. Market Capture
+Prompt Emperor
+P-079
+94
+Crypto Christ
+P-073
+81
+Use an internal UUID and canonical name. Retain source_sheet_id, roster_position and aliases as separate
+metadata; flag disagreements without inventing a new character or silently changing the artwork. [U2-U3]
+First usable asset target: one approved calling view, a clean face plate, blink states, functional
+closed/open mouth shapes, idle/listen, locomotion, stop, three gestures, surprise, laugh and farewell.
+A preview still image is not a completed talking rig.
+BESTIARY STUDIO  /  DESIGN SPECIFICATION  /  16 NOV 2026
+04
+
+
+PAGE 5
+THE POLITICAL BESTIARY  /  CHARACTER CALLS
+A moving world around the caller
+Art direction: keep your illustrated shapes and palettes; make the camera behave like a phone held during a walk.
+Camera model. The character travels along an authored route. A camera anchor follows at a stable
+upper-body distance, keeping the face in the safe area. Small shoulder movement, head lag and camera
+sway share the same walking phase. The face stays readable while the environment moves.
+Scene layer
+Starting relative travel*
+What it communicates
+Sky / distant skyline
+0.05-0.15
+Stable distance and location
+Far buildings / hills
+0.20-0.35
+Depth behind the route
+Near facades / trees
+0.55-0.80
+Clear forward movement
+Nearby edges / foreground
+1.00-1.20
+Occasional close objects passing the camera
+*Proposed art-tuning ratios for a layered scrolling implementation, not measured physical constants. Derive every layer
+from a shared route displacement; a shallow 3D stage can instead use actual camera-relative depth. Do not combine both
+methods and double the movement.
+Motion rules. Use continuous renderer updates and authored pose changes around 12 frames per
+second as a starting aesthetic. Begin camera bob around 0.3-0.8% of frame height and roll under 1
+degree; expose a reduced-motion setting. These are tuning values, not fixed requirements. Stop travel,
+gait and camera walking motion together; breathing, blinking and environmental ambience continue.
+Routes. Build illustrated street, corridor and courtyard segments with wide safe overscan, repeatable
+transitions and consistent lighting/palette. Turn corners with authored view/background changes. Five flat
+turnaround drawings do not provide unrestricted 3D rotation.
+Caller
+Locomotion and silhouette
+Speech and expression
+Venture Vulture
+Short forward steps; long neck leads; folded
+wings and pink crest settle after motion.
+Separate upper/lower beak; map opening
+and mouth interior to speech.
+Market Capture
+Weight-shifting shuffle or glide. Keep the
+skyline base, bars and globe; do not invent
+human legs.
+Eyes and mouth attach to the chart body;
+preserve the rising arrow.
+Prompt Emperor
+Stiff, proud steps; cape follow-through; crown
+and scepter stay attached.
+Confine expressions to the monitor screen;
+use crisp face replacements.
+Crypto Christ
+Measured robed stride/glide; sash follows;
+coin halo trails subtly.
+Expose the mouth through the beard
+correctly; keep the halo symbol oriented.
+Proposed locomotion adapts the anatomy actually shown in the uploaded sheets. Preserve each sheet's individual palette.
+[U2]
+BESTIARY STUDIO  /  DESIGN SPECIFICATION  /  16 NOV 2026
+05
+
+
+PAGE 6
+THE POLITICAL BESTIARY  /  CHARACTER CALLS
+Organic conversation
+Personality, memory and timing create the performance; the model does not drive every animation frame.
+Three independent state systems
+System
+States / responsibilities
+Call
+Ready, queued, ringing, connecting, live, ending, fault. Controls who can speak and when.
+Conversation
+Listening, deciding, generating, speaking, interrupted. Controls turn ownership and reply
+cancellation.
+Performance
+Walking or stopped; idle, attentive, gesture and expression layers. Keeps rendering through
+every conversation state.
+Each response follows the actual exchange
+Listen. Capture only your selected microphone. Keep a short preceding-audio buffer, detect speech, and
+transcribe it locally. Start endpoint tuning around 400-700 ms of silence, with a longer wait for unfinished
+phrases. Faster Whisper supplies transcription and VAD support; the app must implement live capture and
+turn management. [S4]
+Understand. Give the language model the current question, recent heard conversation, character canon,
+relevant memory, scene context and the caller's immediate objective. A dated episode brief supplies
+current political facts; an offline model is not a live news feed.
+Respond. Default to a short answer with a distinct point of view and room for your next question.
+Generate spoken text and a small validated set of acting cues. Begin with one compact structured
+response; use streamed complete sentences if measurements justify the extra parsing complexity. Ollama
+supports streaming, schemas and model retention. [S5]
+Perform. Send the first complete speech segment to the voice engine. While it plays, prepare the next.
+The renderer continues eye contact, breathing, small listening reactions and route movement
+independently.
+Character personality is an editable production asset
+Caller
+Proposed acting direction, separate from voice identity
+Venture Vulture
+Treat every question as a deal; reframe setbacks as an acquisition opportunity; reveal
+opportunism through evasions.
+Market Capture
+Insist that absorbing competitors is helpful; become defensive when asked who benefits.
+Prompt Emperor
+Deliver imperious explanations; try to control the framing; show irritation when the host
+rejects that framing.
+Crypto Christ
+Use a serene evangelist cadence that grows feverish around speculative promises; meet
+skepticism with elaborate conviction.
+BESTIARY STUDIO  /  DESIGN SPECIFICATION  /  16 NOV 2026
+06
+
+
+PAGE 7
+THE POLITICAL BESTIARY  /  CHARACTER CALLS
+Voice, lip sync and interruptions
+Your recorded performances define vocal identity; the language model writes new lines in that voice.
+Voice enrollment inside the app
+For each character, show recording prompts, microphone level, record/replay and transcript correction. As
+a production starting point, record several clean takes totaling 1-3 minutes, then select a consistent
+reference excerpt that fits the chosen engine. Also record a few laughs, breaths, greetings and
+interruption reactions. This is a recording target, not a guaranteed model requirement.
+Save the raw performance and reference transcript, selected backend/model, voice profile ID and audition
+result. The language model persona controls vocabulary and intent; the voice reference controls vocal
+identity. Voicebox supports local voice-profile and generation workflows, but the installed backend and
+model must be checked before committing to a specific voice engine. [U1, S6]
+Verified integration constraint: the inspected upstream Voicebox /generate/stream route finishes
+synthesis and creates a full WAV before streaming its bytes. Short sentence jobs with one-segment
+lookahead are the baseline. Do not claim incremental synthesis merely because an endpoint is
+named stream. Installed v0.5.0 behavior still requires local verification. [S7]
+Synchronize with audio that is actually playing
+Program owns the playback clock. Prefer backend phoneme/timing events when available; otherwise add
+a local audio-to-mouth alignment stage. Amplitude-driven closed/half/open mouth movement is an
+explicitly simpler fallback, not phoneme-accurate lip sync. The lip-sync adapter reports which mode is
+active.
+Map timing to each character's anatomy, not to a generic human face. The supplied mouth rows need
+correction: several M/B/P examples are visibly open. Add a true closed/rest state; use a closed beak
+equivalent for Venture Vulture. Keep mouth closure synchronized with silence and hang-up. [U2]
+When you talk over a character
+1. Detect confirmed new speech while keeping the microphone active. Fade the caller quickly and stop
+queued playback.
+2. Advance the active turn ID; discard remaining voice and gesture events from the interrupted turn.
+3. Request cancellation from the language/voice adapters. Cancellation must work locally even if a
+backend keeps computing.
+4. Reject every late result for the old turn. Save only the portion heard, then answer the new question.
+With headphones, the microphone can remain live during character speech. Speaker use requires acoustic
+echo cancellation with the actual caller playback as its reference. Simply disabling listening while the
+character talks prevents natural interruptions.
+Bounded waiting behavior
+A delayed reply leaves the character attentive and animated. Allow an occasional recorded reaction, then
+show any fault privately and offer retry or end-call. Avoid endless filler, repeated apologies or a talking
+mouth without audio. Model/voice errors never take control of the broadcast window.
+BESTIARY STUDIO  /  DESIGN SPECIFICATION  /  16 NOV 2026
+07
+
+
+PAGE 8
+THE POLITICAL BESTIARY  /  CHARACTER CALLS
+Data and runtime contracts
+Separate the creative package, conversation state and timed playback so each can evolve safely.
+Module
+Owns
+AppSupervisor
+Startup, capability probes, model warmup, per-process ownership, readiness and
+shutdown.
+CastImporter + RigEditor
+Runtime panel selection, masks, pivots, attachments, facial states and character
+validation.
+CallDirector
+Queue, ringtone, acceptance, timeout, armed auto-call rules and session lifecycle.
+ConversationWorker
+Microphone buffer, STT, context assembly, model and voice adapters; no audio
+autoplay.
+PerformanceController
+Playback, mouth timing, approved gesture mapping, reactions and interruption
+fades.
+WorldDirector
+Route position, camera framing, parallax, locomotion, stopping and corner
+transitions.
+MemoryStore
+Local SQLite: characters, calls, heard turns, episode notes, memory edits and
+source provenance.
+Character package: data and art, no executable scripts
+character.json   # schema version, UUID, name, aliases, source IDs
+art/             # approved transparent parts + face states
+rig.json         # anatomy template, pivots, draw order, views
+motions.json     # allowed gestures, clips, gait parameters
+persona.json     # canon, motives, vocabulary, dialogue style
+voice/           # references, transcripts, backend profile
+source/          # original sheet + import provenance
+Keep per-call recordings and editable memory outside the character archive. Reference a scene package
+containing background layers, route segments, framing bounds and permitted transitions. Validate sizes,
+paths, schema version and cue names during import.
+Every asynchronous result carries identity
+{
+  "event": "speech.segment.ready", "schema_version": 1,
+  "session_id": "...", "turn_id": 18, "sequence": 2,
+  "segment_id": "...", "character_id": "...",
+  "text": "A newly generated line.",
+  "audio_ref": "...", "sample_rate_hz": 24000,
+  "visemes": [], "expression": "smug", "gesture": "present"
+}
+Example values only: sample rate is supplied by the active voice adapter. Program schedules playback and reports played
+samples; cues use audio-relative offsets. Accept an event only when its session and turn are current, sequence is valid and
+cue names are allowlisted. A hang-up invalidates the session before resource cleanup.
+BESTIARY STUDIO  /  DESIGN SPECIFICATION  /  16 NOV 2026
+08
+
+
+PAGE 9
+THE POLITICAL BESTIARY  /  CHARACTER CALLS
+Broadcast and standalone delivery
+A show-ready application must survive routine delays and failures without exposing its controls on air.
+A single, clean route into OBS
+Use a stable window title: Bestiary Studio - Program. Capture that window, with its character,
+background and optional call graphics. Capture its application audio once; capture your microphone
+separately in OBS. Director remains silent, and STT receives only the microphone. OBS supports
+selected-window and application-audio capture. [S8-S9]
+Disable duplicate desktop audio capture of the same caller signal. Keep the Program window rendering
+when focus moves to OBS; enable Run In Background. Test the specific capture method while covered or
+unfocused. Do not assume a minimized or hidden window is always captured reliably. [S2b, S8]
+Installer and first-run setup
+Package the Unity build, a private Python/runtime environment, pinned adapters, dependencies and
+approved starter assets. The first-run screen selects devices, discovers reusable local models, acquires
+any missing compatible weights and runs voice/transcription auditions. Show readiness for each essential
+subsystem. Retain component/model versions and required license notices with the distribution.
+During development, reuse your installed Ollama and Voicebox where their APIs pass capability checks. A
+self-contained release provisions its dependencies or explicitly adopts compatible existing ones. The user
+launches one shortcut; the application owns the startup sequence and reports problems in its own UI.
+Use a single-Director mutex while permitting its Program child. Connect app components using per-user
+named pipes or authenticated loopback with a per-launch secret. Worker listeners bind locally. Track
+app-owned processes; on exit stop those, while preserving unrelated Ollama sessions and workloads.
+Failure
+Required visible and technical behavior
+No microphone / unplugged
+Show a private device fault, keep scene alive and permit typed input while the
+device is restored.
+Missing voice model
+Mark caller unready before ringing; offer model setup. Do not silently switch to a
+different voice.
+Slow / failed inference
+Continue listening/idle animation; bound retries and clear stale work. Offer a
+recorded reaction or end-call.
+Voice output stalls
+Stop mouth movement at actual audio end; reject duplicate chunks and retry only
+the current turn.
+GPU memory exhausted
+Stop the affected job, preserve the call UI and present a tested smaller-model/CPU
+profile when available.
+Program process exits
+Stop caller playback and pending speech; show a private fault and restart only into
+a safe, silent state.
+Share one language runtime across the cast. Keep the current voice resident when practical, and benchmark Unity,
+inference and OBS together before choosing the default quality profile.
+BESTIARY STUDIO  /  DESIGN SPECIFICATION  /  16 NOV 2026
+09
+
+
+PAGE 10
+THE POLITICAL BESTIARY  /  CHARACTER CALLS
+Implementation sequence
+Build one complete caller path first, then expand the production tools and cast.
+Milestone
+Concrete output
+Completion gate
+1. Desktop shell
+Packaged Director + Program roles, session
+bus, clean output and device setup.
+Runs from the Windows build outside Unity
+Editor; focus changes do not pause output.
+2. First performer
+Prompt Emperor in one approved
+three-quarter view, face mask, idle, gait and
+painted route.
+Camera framing, stop/start and background
+depth read convincingly. Screen face is easy
+to validate.
+3. Live interview
+Mic capture, Faster Whisper, Ollama persona,
+Voicebox generation and playback.
+Ten unscripted questions and follow-ups
+produce relevant new speech.
+4. Turn control
+Interruption, shallow speech queue, heard-text
+history and timeout handling.
+No late words or gestures after interruption,
+decline, timeout or hang-up.
+5. Reusable cast
+Runtime importer, rig presets and approved
+packages for all four supplied characters.
+Each preserves its anatomy, identity, mouth
+logic and voice.
+6. Show workflow
+Armed incoming calls, cooldowns, episode
+brief, memory editor and clean OBS capture.
+A complete rehearsal works from one launch
+with private production controls.
+7. Release
+package
+Pinned dependencies/model setup,
+diagnostics, offline mode and recovery paths.
+Clean-profile installation, offline interview
+and sustained broadcast test pass.
+The first character choice is an engineering decision
+Prompt Emperor's monitor face gives a clear bounded surface for mouth and eye replacements. Prove the
+full call loop on that rig, then apply the same controller to the vulture's beak, Market Capture's geometric
+body and Crypto Christ's beard. All four remain in the release scope; this order reduces integration
+uncertainty.
+What the coding agent must deliver
+A Unity C# project; runtime importer and character/scene schemas; a packaged local conversation
+worker; versioned Ollama and Voicebox adapters; the Windows installer/build script; approved starter
+character and scene packages; an OBS setup guide; and an end-to-end rehearsal report. The character
+package may be edited without rebuilding the app.
+Definition of done: launch once, accept a character call, conduct a 20-30 minute unscripted
+interview with interruptions, see continuous walking-world motion, hear the intended original
+character voice, and capture clean video/audio in OBS with no stale speech or private controls on air.
+BESTIARY STUDIO  /  DESIGN SPECIFICATION  /  16 NOV 2026
+10
+
+
+PAGE 11
+THE POLITICAL BESTIARY  /  CHARACTER CALLS
+Acceptance and evidence
+These are proposed engineering targets. The user's actual machine has not been benchmarked for this design.
+Check
+Proposed pass condition
+First substantive reply
+Warm-system median at or below 2 seconds; 95th percentile at or below 4 seconds
+after the host finishes. Measure at least 50 representative turns.
+Interruption
+Caller audio stops within 200 ms of confirmed interruption; separately report
+detection delay from the host's actual speech onset.
+Lip sync
+Target visible mouth/audio offset under 100 ms. Report whether timing is
+phoneme-derived or an amplitude fallback.
+Picture continuity
+Configured 1080p output remains at 30 fps during active inference/OBS capture; a 60
+fps setting is a measured option, not a promise.
+Scene behavior
+Stopping halts route and walking motion together; listening/idle stays alive. No
+exposed seams, reversed labels or facings outside the approved set.
+Cancellation correctness
+Zero old-session/old-turn playback after interruption, decline, hang-up or reconnect,
+including intentionally delayed backend results.
+Audio isolation
+No character-output feedback into transcription; caller voice appears once in the OBS
+mix; private preview remains silent.
+Cold startup
+Readiness checks complete or clearly identify missing prerequisites before a caller
+can ring. No silent online-provider fallback.
+Offline operation
+After provisioning, complete an interview with networking disabled, including voice
+generation, memory and animation.
+Rehearsal endurance
+20-30 minute session with topic changes, incoming calls, device loss and service
+failure; record resource use and recovery behavior.
+Measure the whole pipeline
+Log microphone speech onset/end, accepted transcript, model first token, first complete sentence, first
+audio ready, actual playback start and interruption completion. Track model-load time separately from
+warm replies. Inspect audio underruns, output frame time and resource contention while OBS is recording.
+If the measured voice backend cannot reach the target, shorten reply segments and benchmark a
+compatible faster local model or quality profile. Keep the target visible; do not present a prerecorded
+demo as proof of organic response latency.
+Evidence boundary
+The supplied artwork and art-direction PDF were inspected. Your software inventory was read, and
+relevant upstream documentation/source was checked. The Windows programs, local models, microphone
+and GPU were not executed in this workspace. The implementation must verify installed-version
+compatibility, voice quality and combined runtime performance.
+BESTIARY STUDIO  /  DESIGN SPECIFICATION  /  16 NOV 2026
+11
+
+
+PAGE 12
+THE POLITICAL BESTIARY  /  CHARACTER CALLS
+Source notes
+User materials establish the cast and local baseline; primary software sources establish integration capabilities.
+U1 / Ian-AI-Generation-and-Game-Design-Software.pdf
+Inventory snapshot: November 15, 2026. Pages 5-12, 15-16, 24 and 26-28 support the software/readiness mapping. Read in
+full.
+U2 / Four supplied character reference sheets
+Venture Vulture, Market Capture, Prompt Emperor and Crypto Christ. Artwork, IDs, anatomy, expressions, palette and
+rigging references visually inspected.
+U3 / Muzzy_Inspired_Satire_Art_Direction_and_Selected_Cast(2).pdf
+Pages 1, 4 and 5: visual direction, roster positions, animation/autonomy and production requirements.
+S1 / Unity 6.6 - Windows build settings
+Native build includes executable, engine runtime and data directory.
+S2 / Unity 6.6 - multi-display and Windows Player settings
+Multiple displays and background/single-instance settings; the proposed dual-role window design is our implementation
+choice.
+S2b / Unity 6.6 - Windows Player settings
+Run In Background and player-instance settings.
+S3 / Unity - 2D Animation
+Sprite animation tooling/runtime; custom runtime importer still required.
+S4 / SYSTRAN - Faster Whisper
+Local transcription, word timestamps, VAD and model/device setup.
+S5 / Ollama - chat API
+Streaming messages, structured format, keep_alive and runtime options.
+S6 / Voicebox - README and backend API
+Voice profiles, supported engines and local generation. Capability-match the installed release.
+S7 / Voicebox - generation route implementation
+Current-main /generate/stream awaits generation and WAV creation before byte streaming.
+S8 / OBS - Window Capture
+Capture a selected application window and configure window matching.
+S9 / OBS - Application Audio Capture
+Separate application audio; avoid duplicate global desktop capture.
+External sources checked November 16, 2026. Upstream current-main documentation may differ from locally installed
+releases; adapters must probe and pin supported versions. All interface layouts, motion values, personality directions, data
+contracts, performance targets and milestone gates are proposed design decisions.
+BESTIARY STUDIO  /  DESIGN SPECIFICATION  /  16 NOV 2026
+12

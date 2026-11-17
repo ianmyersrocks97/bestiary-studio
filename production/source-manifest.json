@@ -1,0 +1,61 @@
+{
+  "source": "Ian supplied attachments and four embedded page-1 sheets",
+  "canonical_characters": 8,
+  "files": [
+    {
+      "path": "reference/Bestiary-Studio-Character-Calls-Design.pdf",
+      "bytes": 16121682,
+      "sha256": "64f0cfc72105472c92135678b8b6a43296de24006bfe8bc274e90990f47a3e20"
+    },
+    {
+      "path": "reference/design-extracted.txt",
+      "bytes": 28805,
+      "sha256": "f13de91b6daeedde4d210e5e75da08f5ab60abe067d63aa616590a1e59b23fa3"
+    },
+    {
+      "path": "reference/sheets/P-068-Chancellor-Spreadsheet.png",
+      "bytes": 2531841,
+      "sha256": "5cdcaba409dd735e0fd98abaef48f650130ddb266c3e6f29808261f6079173c7"
+    },
+    {
+      "path": "reference/sheets/P-071-Budget-Banshee.png",
+      "bytes": 2594749,
+      "sha256": "073c61c938a3a47ceeac8a64ec987f49c33ea8939c313da6dcd7c08617626128"
+    },
+    {
+      "path": "reference/sheets/P-073-Crypto-Christ-pdf.png",
+      "bytes": 3294558,
+      "sha256": "d5c82b0fc62bfc4d2ddcea461cbac4f5102dc95813759a82aa61c52bd153e331"
+    },
+    {
+      "path": "reference/sheets/P-073-Crypto-Christ.png",
+      "bytes": 2731379,
+      "sha256": "86d2360b66deed198ba71449936b0ac06117b548b0710f46195436dbfbb8f403"
+    },
+    {
+      "path": "reference/sheets/P-074-NFT-Necromancer.png",
+      "bytes": 2471360,
+      "sha256": "dccb847767fbf03394aea6e14b528e773ac02027a32c8361e509f10011110d87"
+    },
+    {
+      "path": "reference/sheets/P-075-Subscription-Vampire.png",
+      "bytes": 2489001,
+      "sha256": "1fc202f9510f3be22df156f5fb0f223e9d2d4a0aac41eb0af395e0d9b553bd70"
+    },
+    {
+      "path": "reference/sheets/P-076-Venture-Vulture.png",
+      "bytes": 3186735,
+      "sha256": "7453a96f28fea4e5070926d2d86cbf4a9537e85d86dbd537ed6b85f32a88b5c6"
+    },
+    {
+      "path": "reference/sheets/P-079-Prompt-Emperor.png",
+      "bytes": 3178042,
+      "sha256": "041c7b8061978b422db8d2a119ebf5338c49801c87d9099479be2943607a6ea2"
+    },
+    {
+      "path": "reference/sheets/P-080-Market-Capture.png",
+      "bytes": 3160402,
+      "sha256": "015dcb398360b07739ac00ffe7cabde1d42de1351c50e12490aa92d4cbb3034f"
+    }
+  ]
+}

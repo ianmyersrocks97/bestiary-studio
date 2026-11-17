@@ -1,0 +1,48 @@
+{
+  "stage": "0.1 native silent rehearsal preview",
+  "branch": "main",
+  "live_url": null,
+  "exe": "D:\\Bestiary-Studio\\build\\BestiaryStudio.exe",
+  "exe_bytes": 667136,
+  "exe_sha256": "8060790b33cf3ca520e289bf961094e2ed5473c7fad5d6148d8489e96055d27b",
+  "packaged_resource_checks": [
+    {
+      "path": "worker/importer.py",
+      "copied_match": true
+    },
+    {
+      "path": "worker/server.py",
+      "copied_match": true
+    },
+    {
+      "path": "worker/tests/smoke_http.py",
+      "copied_match": true
+    },
+    {
+      "path": "worker/tests/test_worker.py",
+      "copied_match": true
+    },
+    {
+      "path": "packages/characters.json",
+      "copied_match": true
+    },
+    {
+      "path": "packages/scenes.json",
+      "copied_match": true
+    },
+    {
+      "path": "schemas/character-catalog.schema.json",
+      "copied_match": true
+    },
+    {
+      "path": "schemas/scene-catalog.schema.json",
+      "copied_match": true
+    }
+  ],
+  "code_sha256": {
+    "UnityProject/Assets/Studio.cs": "f62fbb4f206797da640d7c7f90b7370576d0d2d49e52eb4d835f2904a3a4a697",
+    "UnityProject/Assets/Editor/StudioBuilder.cs": "e0fb907061dce508624b4a8fae68654d38feb3f0f1fd1161b8bc12c4627a9dbf",
+    "worker/server.py": "b1e95a24f8637ca06f03e09feb6878428e8b9e2fbc37b32eb0d06a752d716db3",
+    "worker/importer.py": "8fc08aa52464f5ceaf5043fd22ce48819e4af7d973c850a32aa4594094bd1fc1"
+  }
+}

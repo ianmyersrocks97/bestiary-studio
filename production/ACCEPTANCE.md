@@ -1,0 +1,19 @@
+# Acceptance gates and claim boundary
+
+This is the first implementation pass, not a completed broadcast release. Source of requirements: reference/Bestiary-Studio-Character-Calls-Design.pdf, pages 2-11. Parent owns this production record; Terra/Luna own implementation.
+
+| Gate | Required evidence | Current boundary |
+| --- | --- | --- |
+| 1 Desktop shell | Native built exe, separate Director/Program, local auth bus, one active/pending caller, focus continuity | Native rehearsal preview built and click-tested; authenticated bus and safe call lifecycle observed; full device setup still outstanding |
+| 2 First performer | Approved Prompt Emperor calling view/clean face/true closed mouth, rig idle/gait/stop and convincing moving route | Source art available; previews remain unapproved |
+| 3 Live interview | Selected mic + local STT + actual contextual Ollama responses + enrolled Voicebox identity; ten unscripted questions | Live audio not implemented/verified; no fallback voice |
+| 4 Turn control | Delayed result rejection and actual audio cancellation; heard-only history | Session/turn delayed-result tests pass; acoustic timing unmeasured |
+| 5 Reusable cast | Runtime crop/mask/restore/rig/audition/save; valid data-only character/scene packages | Eight-character catalog/schema and archive validation tests pass; source previews are not rigs |
+| 6 Show workflow | Armed incoming calls, DND/cooldown, episode brief, editable memory, clean OBS rehearsal | Queue and private/public separation first; OBS and auto-call rehearsal outstanding |
+| 7 Release | Pinned private runtime/model setup, installer, clean-profile/offline/recovery/endurance checks | Development build first; no installer or finished release claim |
+
+Eight canonical source characters: Venture Vulture (P-076), Market Capture (P-080), Prompt Emperor (P-079), Crypto Christ (P-073), Chancellor Spreadsheet (P-068), Budget Banshee (P-071), NFT Necromancer (P-074), Subscription Vampire (P-075). Crypto Christ source PDF and PNG are the same character. Roster positions are separate from printed sheet IDs.
+
+Review roles: Terra implements native app; Luna implements worker/packages; NVIDIA Nemotron independently reviews the integrated artifact. Parent assesses evidence and routes defects back to the coders. No parent implementation code.
+
+Acceptance targets must be measured, never inferred from code: warm 50-turn latency median <=2s / p95 <=4s; interruption audio stop <=200ms after confirmed speech; lip sync <100ms reported with actual mode; 1080p30 under inference+OBS; 20-30 minute unscripted offline endurance and recovery test. These remain unverified until the full audio/render pipeline exists.

@@ -1,0 +1,10 @@
+/[Bb]uild/
+/UnityProject/Library/
+/UnityProject/Temp/
+/UnityProject/Logs/
+/UnityProject/obj/
+/UnityProject/UserSettings/
+/build-unity.log
+
+__pycache__/
+*.py[cod]
