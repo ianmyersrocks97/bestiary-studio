@@ -2,7 +2,7 @@
  "schema": "dogs.photo_manifest.v1",
  "identity_id": "swag_sniffer",
  "display_name": "Swag Sniffer",
- "count": 85,
+ "count": 86,
  "plan_listed_not_uploaded": [
   7423,
   7436,
@@ -1028,6 +1028,18 @@
    "file": "source-private/originals/7558.jpg",
    "sha256": "707984ae4de5db9f38d974fa568a811be8df6d34f67493d151e73d7292c4c471",
    "bytes": 355444,
+   "width": 1128,
+   "height": 2000,
+   "identity_id": "swag_sniffer",
+   "occlusion": "",
+   "review_status": "identity_verified"
+  },
+  {
+   "upload_label": "7514.jpg",
+   "batch": 3,
+   "file": "source-private/originals/7514.jpg",
+   "sha256": "561f3b2a57404ce734b18e49818938125c7e64cf3e949e815467def24a857d52",
+   "bytes": 291934,
    "width": 1128,
    "height": 2000,
    "identity_id": "swag_sniffer",

@@ -1,6 +1,6 @@
 {
  "schema": "dogs.uploads.v1",
- "count": 137,
+ "count": 138,
  "byte_identical_groups": [],
  "photos": [
   {
@@ -711,6 +711,15 @@
    "file": "source-private/originals/7512.jpg",
    "sha256": "600dfdd6e543d51994224d786b319661356d8e9f202f416f2ab314e10fcd88ce",
    "bytes": 298100,
+   "width": 1128,
+   "height": 2000
+  },
+  {
+   "upload_label": "7514.jpg",
+   "batch": 3,
+   "file": "source-private/originals/7514.jpg",
+   "sha256": "561f3b2a57404ce734b18e49818938125c7e64cf3e949e815467def24a857d52",
+   "bytes": 291934,
    "width": 1128,
    "height": 2000
   },

@@ -1,9 +1,12 @@
 """Register both dogs through the real Bestiary worker routes on an ISOLATED data dir (dogs/work/data).
-python -I dogs/tools/register.py   -> dogs/manifests/characters.json
+python -I dogs/tools/register.py [--fresh]  -> dogs/manifests/characters.json
+Registers the v2 (real-pixel) sheets from dogs/work/sheets (build them first with mouths.py).
+--fresh wipes the isolated data dir (C:/dogs-work/data) first; make sure no worker is running on it.
 Never touches %LOCALAPPDATA%/BestiaryStudio: the worker is started with --data-dir dogs/work/data and the art root is
 pointed at dogs/work/data/assets via /v1/art/configure before anything is written."""
 import json
 import secrets
+import shutil
 import subprocess
 import sys
 import time
@@ -91,9 +94,19 @@ def register(api, ident):
 
 
 def main():
+    for i in IDS:
+        assert json.loads((DOGS / "config" / f"{i}.face.json").read_text(encoding="utf-8")).get("version") == 3, f"{i}: face.json is not v3"
+    if "--fresh" in sys.argv:
+        shutil.rmtree(DATA, ignore_errors=False) if DATA.exists() else None
+        print("wiped", DATA)
     api, proc = connect()
     api.call("/v1/art/configure", {"asset_dir": str(DATA / "assets")})
-    out = [register(api, i) for i in IDS]
+    try:
+        out = [register(api, i) for i in IDS]
+    except BaseException:
+        if proc:
+            proc.terminate()  # never leave the isolated worker running after a failed registration
+        raise
     runtime = api.call("/v1/art/runtime")
     by_art = {c["artifact_id"]: c for c in runtime["characters"]}
     for rec in out:

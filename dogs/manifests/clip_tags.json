@@ -1,0 +1,699 @@
+{
+ "173427071_01": {
+  "tags": [
+   "reaction",
+   "human_body_in_frame",
+   "green_screen"
+  ],
+  "note": "lying dog, owner in frame"
+ },
+ "173427071_02": {
+  "tags": [
+   "reaction",
+   "human_body_in_frame",
+   "green_screen"
+  ],
+  "note": "lying dog, owner in frame"
+ },
+ "173427071_03": {
+  "tags": [
+   "idle",
+   "green_screen"
+  ],
+  "note": "dog lying slumped"
+ },
+ "173427071_04": {
+  "tags": [
+   "gesture",
+   "hands_only",
+   "green_screen",
+   "usable_anchor"
+  ],
+  "note": "dog upright facing camera, reads paper, turns"
+ },
+ "173427071_05": {
+  "tags": [
+   "idle",
+   "green_screen"
+  ],
+  "note": "dog lying"
+ },
+ "173427071_06": {
+  "tags": [
+   "gesture",
+   "hands_only",
+   "green_screen",
+   "usable_anchor"
+  ],
+  "note": "leaning on desk, face clear, hands on desk"
+ },
+ "173427071_07": {
+  "tags": [
+   "gesture",
+   "hands_only",
+   "green_screen"
+  ],
+  "note": "dog low, paper flick"
+ },
+ "173427071_08": {
+  "tags": [
+   "gesture",
+   "hands_only",
+   "green_screen"
+  ],
+  "note": "paper flick, dog low"
+ },
+ "173427071_09": {
+  "tags": [
+   "gesture",
+   "hands_only",
+   "green_screen"
+  ],
+  "note": "dog drops head"
+ },
+ "173427071_10": {
+  "tags": [
+   "gesture",
+   "hands_only",
+   "green_screen"
+  ],
+  "note": "second dog (basset) peeks in"
+ },
+ "183506636_01": {
+  "tags": [
+   "reaction",
+   "human_body_in_frame",
+   "green_screen"
+  ],
+  "note": "dog upright but owner head behind"
+ },
+ "183506636_02": {
+  "tags": [
+   "gesture",
+   "reaction",
+   "hands_only",
+   "green_screen"
+  ],
+  "note": "paper flying across dog face"
+ },
+ "183506636_03": {
+  "tags": [
+   "reaction",
+   "hands_only",
+   "green_screen"
+  ],
+  "note": "paper over face"
+ },
+ "183506636_04": {
+  "tags": [
+   "reaction",
+   "hands_only",
+   "green_screen",
+   "usable_anchor"
+  ],
+  "note": "head up facing camera, paper flicks"
+ },
+ "183506636_05": {
+  "tags": [
+   "reaction",
+   "hands_only",
+   "green_screen"
+  ],
+  "note": "dog lying, tongue out"
+ },
+ "183506636_06": {
+  "tags": [
+   "reaction",
+   "hands_only",
+   "green_screen"
+  ],
+  "note": "dog lying"
+ },
+ "183506636_07": {
+  "tags": [
+   "idle",
+   "green_screen"
+  ],
+  "note": "dog gone, empty desk + robe: reject"
+ },
+ "185054441_01": {
+  "tags": [
+   "gesture",
+   "hands_only",
+   "green_screen"
+  ],
+  "note": "owner arm pulling jacket over dog"
+ },
+ "185054441_02": {
+  "tags": [
+   "gesture",
+   "human_body_in_frame",
+   "green_screen"
+  ],
+  "note": "owner face behind dog at end"
+ },
+ "185054441_03": {
+  "tags": [
+   "gesture",
+   "hands_only",
+   "green_screen"
+  ],
+  "note": "paper covers face"
+ },
+ "185054441_04": {
+  "tags": [
+   "idle",
+   "hands_only",
+   "green_screen",
+   "usable_anchor"
+  ],
+  "note": "seated facing camera, hands on desk"
+ },
+ "185054441_05": {
+  "tags": [
+   "gesture",
+   "hands_only",
+   "green_screen"
+  ],
+  "note": "paper covers face mid-clip"
+ },
+ "185054441_06": {
+  "tags": [
+   "gesture",
+   "hands_only",
+   "green_screen",
+   "motion_blur",
+   "usable_anchor"
+  ],
+  "note": "head bob; brief blur"
+ },
+ "185054441_07": {
+  "tags": [
+   "idle",
+   "hands_only",
+   "green_screen",
+   "usable_anchor"
+  ],
+  "note": "seated facing camera, calm"
+ },
+ "185054441_08": {
+  "tags": [
+   "gesture",
+   "hands_only",
+   "green_screen"
+  ],
+  "note": "dog turns away/lies down"
+ },
+ "190637556_01": {
+  "tags": [
+   "gesture",
+   "human_body_in_frame",
+   "green_screen"
+  ],
+  "note": "owner lying across desk"
+ },
+ "190637556_02": {
+  "tags": [
+   "reaction",
+   "human_body_in_frame",
+   "green_screen",
+   "motion_blur"
+  ],
+  "note": "owner tossing jacket, arm in frame"
+ },
+ "190637556_03": {
+  "tags": [
+   "gesture",
+   "hands_only",
+   "green_screen",
+   "usable_anchor"
+  ],
+  "note": "seated, hand on mug, paper"
+ },
+ "190637556_04": {
+  "tags": [
+   "gesture",
+   "hands_only",
+   "green_screen",
+   "motion_blur"
+  ],
+  "note": "jacket thrown in first second, then ok"
+ },
+ "190637556_05": {
+  "tags": [
+   "gesture",
+   "hands_only",
+   "green_screen"
+  ],
+  "note": "paper covers face"
+ },
+ "190637556_06": {
+  "tags": [
+   "gesture",
+   "hands_only",
+   "green_screen",
+   "usable_anchor"
+  ],
+  "note": "thumbs-up gesture"
+ },
+ "190637556_07": {
+  "tags": [
+   "gesture",
+   "hands_only",
+   "green_screen",
+   "usable_anchor"
+  ],
+  "note": "both hands waving"
+ },
+ "190637556_08": {
+  "tags": [
+   "reaction",
+   "human_body_in_frame",
+   "green_screen",
+   "motion_blur"
+  ],
+  "note": "owner head + jacket at end"
+ },
+ "191910187_01": {
+  "tags": [
+   "reaction",
+   "human_body_in_frame",
+   "green_screen",
+   "motion_blur"
+  ],
+  "note": "owner pulling robe off dog"
+ },
+ "191910187_02": {
+  "tags": [
+   "gesture",
+   "hands_only",
+   "green_screen",
+   "usable_anchor"
+  ],
+  "note": "seated, reading paper"
+ },
+ "191910187_03": {
+  "tags": [
+   "reaction",
+   "hands_only",
+   "green_screen"
+  ],
+  "note": "paper partly covers face"
+ },
+ "191910187_04": {
+  "tags": [
+   "gesture",
+   "hands_only",
+   "green_screen",
+   "usable_anchor"
+  ],
+  "note": "hands gesturing, face clear"
+ },
+ "191910187_05": {
+  "tags": [
+   "gesture",
+   "hands_only",
+   "green_screen",
+   "usable_anchor"
+  ],
+  "note": "hand wave, paper flick"
+ },
+ "191910187_06": {
+  "tags": [
+   "gesture",
+   "hands_only",
+   "green_screen",
+   "usable_anchor"
+  ],
+  "note": "lifts mug"
+ },
+ "191910187_07": {
+  "tags": [
+   "gesture",
+   "hands_only",
+   "green_screen",
+   "usable_anchor"
+  ],
+  "note": "mug and paper"
+ },
+ "191910187_08": {
+  "tags": [
+   "reaction",
+   "hands_only",
+   "green_screen",
+   "motion_blur"
+  ],
+  "note": "robe flung over dog"
+ },
+ "191910187_09": {
+  "tags": [
+   "gesture",
+   "hands_only",
+   "green_screen"
+  ],
+  "note": "head down on desk"
+ },
+ "191910187_10": {
+  "tags": [
+   "reaction",
+   "human_body_in_frame",
+   "green_screen"
+  ],
+  "note": "owner bent over in frame"
+ },
+ "203213817_01": {
+  "tags": [
+   "idle",
+   "usable_anchor"
+  ],
+  "note": "seated facing camera, trucker cap, lamp changes colour"
+ },
+ "203213817_02": {
+  "tags": [
+   "idle"
+  ],
+  "note": "head turned away/down"
+ },
+ "203213817_03": {
+  "tags": [
+   "gesture"
+  ],
+  "note": "dog close, turned away"
+ },
+ "203213817_04": {
+  "tags": [
+   "idle"
+  ],
+  "note": "head resting on desk"
+ },
+ "203213817_05": {
+  "tags": [
+   "idle",
+   "upside_down",
+   "reflection"
+  ],
+  "note": "camera aimed down, rotated 180; dog reflection"
+ },
+ "203213817_06": {
+  "tags": [
+   "idle",
+   "upside_down",
+   "reflection"
+  ],
+  "note": "same, almost empty"
+ },
+ "203213817_07": {
+  "tags": [
+   "reaction",
+   "upside_down",
+   "reflection",
+   "hands_only"
+  ],
+  "note": "reflection, hands + cart toy"
+ },
+ "203213817_08": {
+  "tags": [
+   "reaction",
+   "upside_down",
+   "reflection",
+   "hands_only"
+  ],
+  "note": "hands lay cards, dog reflection"
+ },
+ "203213817_09": {
+  "tags": [
+   "reaction",
+   "upside_down",
+   "reflection",
+   "hands_only"
+  ],
+  "note": "hands + cards, dog reflection"
+ },
+ "203213817_10": {
+  "tags": [
+   "idle",
+   "upside_down",
+   "reflection",
+   "hands_only"
+  ],
+  "note": "hands + cards"
+ },
+ "203213817_11": {
+  "tags": [
+   "gesture",
+   "upside_down",
+   "reflection",
+   "hands_only"
+  ],
+  "note": "hands with cart toy, dog reflection"
+ },
+ "204641455_01": {
+  "tags": [
+   "idle"
+  ],
+  "note": "profile, sweater, no cap; looking right"
+ },
+ "204641455_02": {
+  "tags": [
+   "idle",
+   "human_body_in_frame"
+  ],
+  "note": "Brooklyn cap, facing camera, owner torso/arm at right"
+ },
+ "204641455_03": {
+  "tags": [
+   "gesture"
+  ],
+  "note": "extreme close-up head down"
+ },
+ "204641455_04": {
+  "tags": [
+   "reaction",
+   "upside_down",
+   "reflection"
+  ],
+  "note": "dog in glass reflection, rotated 180"
+ },
+ "204641455_05": {
+  "tags": [
+   "idle",
+   "upside_down",
+   "reflection"
+  ],
+  "note": "faint reflection"
+ },
+ "204641455_06": {
+  "tags": [
+   "reaction",
+   "upside_down",
+   "reflection"
+  ],
+  "note": "dog head in reflection"
+ },
+ "204641455_07": {
+  "tags": [
+   "idle",
+   "upside_down",
+   "reflection"
+  ],
+  "note": "trophy and Ouija only"
+ },
+ "204641455_08": {
+  "tags": [
+   "reaction",
+   "upside_down",
+   "reflection",
+   "hands_only"
+  ],
+  "note": "hands + trophy"
+ },
+ "204641455_09": {
+  "tags": [
+   "idle",
+   "upside_down",
+   "reflection",
+   "hands_only"
+  ],
+  "note": "hands + trophy"
+ },
+ "204641455_10": {
+  "tags": [
+   "reaction",
+   "upside_down",
+   "reflection",
+   "hands_only"
+  ],
+  "note": "hands + trophy"
+ },
+ "204641455_11": {
+  "tags": [
+   "reaction",
+   "upside_down",
+   "reflection",
+   "hands_only"
+  ],
+  "note": "hands deal cards"
+ },
+ "204641455_12": {
+  "tags": [
+   "idle",
+   "upside_down",
+   "reflection",
+   "hands_only"
+  ],
+  "note": "cards + trophy"
+ },
+ "205437203_01": {
+  "tags": [
+   "idle",
+   "human_body_in_frame"
+  ],
+  "note": "owner torso + arm placing cap"
+ },
+ "205437203_02": {
+  "tags": [
+   "idle",
+   "human_body_in_frame"
+  ],
+  "note": "owner torso + arm placing cap"
+ },
+ "205437203_03": {
+  "tags": [
+   "idle",
+   "hands_only",
+   "usable_anchor"
+  ],
+  "note": "white cap, dark tweed, faces camera by end; hand at top-left"
+ },
+ "205632378_01": {
+  "tags": [
+   "idle",
+   "reflection"
+  ],
+  "note": "glass desk, faint reflection"
+ },
+ "205632378_02": {
+  "tags": [
+   "reaction",
+   "reflection",
+   "hands_only"
+  ],
+  "note": "dog reflection, mallet"
+ },
+ "205632378_03": {
+  "tags": [
+   "reaction",
+   "reflection",
+   "hands_only"
+  ],
+  "note": "hands + cards"
+ },
+ "205632378_04": {
+  "tags": [
+   "reaction",
+   "reflection",
+   "hands_only"
+  ],
+  "note": "hands, lime paper"
+ },
+ "205632378_05": {
+  "tags": [
+   "gesture",
+   "reflection",
+   "hands_only"
+  ],
+  "note": "lime paper, dog reflection edge"
+ },
+ "205632378_06": {
+  "tags": [
+   "idle",
+   "reflection"
+  ],
+  "note": "lime paper only"
+ },
+ "205632378_07": {
+  "tags": [
+   "idle",
+   "reflection"
+  ],
+  "note": "props only"
+ },
+ "205632378_08": {
+  "tags": [
+   "gesture",
+   "reflection"
+  ],
+  "note": "props, owner reflection"
+ },
+ "205632378_09": {
+  "tags": [
+   "idle",
+   "reflection"
+  ],
+  "note": "props only"
+ },
+ "205632378_10": {
+  "tags": [
+   "gesture",
+   "human_body_in_frame",
+   "reflection"
+  ],
+  "note": "owner reflected torso + dog"
+ },
+ "205632378_11": {
+  "tags": [
+   "gesture",
+   "human_body_in_frame",
+   "reflection"
+  ],
+  "note": "owner reflected torso"
+ },
+ "205632378_12": {
+  "tags": [
+   "gesture",
+   "human_body_in_frame",
+   "reflection"
+  ],
+  "note": "owner + dog reflected"
+ },
+ "205632378_13": {
+  "tags": [
+   "idle",
+   "human_body_in_frame",
+   "reflection"
+  ],
+  "note": "owner sweater reflected"
+ },
+ "205632378_14": {
+  "tags": [
+   "reaction",
+   "reflection",
+   "hands_only"
+  ],
+  "note": "hands with watches"
+ },
+ "205632378_15": {
+  "tags": [
+   "reaction",
+   "reflection",
+   "hands_only"
+  ],
+  "note": "hand + dog reflection"
+ },
+ "205632378_16": {
+  "tags": [
+   "reaction",
+   "reflection",
+   "hands_only"
+  ],
+  "note": "hands + cards"
+ },
+ "205632378_17": {
+  "tags": [
+   "idle",
+   "hands_only",
+   "usable_anchor"
+  ],
+  "note": "Lakers cap, seated, faces camera; hand at top-right"
+ }
+}

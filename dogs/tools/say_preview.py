@@ -16,7 +16,7 @@ DOGS = Path(__file__).resolve().parents[1]
 ROOT = DOGS.parent
 sys.path.insert(0, str(ROOT / "worker"))
 FFMPEG = "ffmpeg"
-W, H, FPS, LEAD, TAIL, XF = 720, 1280, 30, .35, .6, .04
+W, H, FPS, LEAD, TAIL, XF = 720, 1280, 30, .35, .6, .05  # XF: crossfade seconds between real-pixel mouth shapes
 
 
 def load(identity):
@@ -79,7 +79,8 @@ def viseme_at(tl, t):
     for i, e in enumerate(tl):
         if e["start_ms"] / 1000 <= t < e["end_ms"] / 1000:
             prev = tl[i - 1]["viseme"] if i else "REST"
-            return e["viseme"], prev, min(1, (t - e["start_ms"] / 1000) / XF)
+            x = min(1, (t - e["start_ms"] / 1000) / XF)
+            return e["viseme"], prev, x * x * (3 - 2 * x)
     return "REST", "REST", 1.0
 
 

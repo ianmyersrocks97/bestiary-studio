@@ -42,7 +42,7 @@ def main(ids=("swag_sniffer", "dog_02"), n=1):
                 t = 0.1
             else:  # middle of the longest event of that viseme, so the crossfade has settled
                 ev = max((e for e in tl if e["viseme"] == v), key=lambda e: e["end_ms"] - e["start_ms"])
-                t = max((ev["start_ms"] + ev["end_ms"]) / 2000, ev["start_ms"] / 1000 + XF)
+                t = max(ev["start_ms"] / 1000 + XF, ev["end_ms"] / 1000 - .005)  # shape fully settled (crossfade done), just before the event ends
             im = frame(mp4, t, DOGS / "work/scratch/_f.png").crop(box).resize((360, 360))
             ImageDraw.Draw(im).text((8, 6), f"{ident} {v}", fill=(255, 255, 0))
             cells.append(im)
