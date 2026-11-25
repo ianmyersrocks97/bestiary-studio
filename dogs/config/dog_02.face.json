@@ -1,0 +1,69 @@
+{
+ "identity": "dog_02",
+ "photo": "7465",
+ "species": "corgi",
+ "cutout": "work/cutouts/7465.png",
+ "mouth_px": [
+  300,
+  1105,
+  290,
+  157
+ ],
+ "eye_px": {
+  "left": [
+   250,
+   640,
+   125,
+   110
+  ],
+  "right": [
+   555,
+   705,
+   140,
+   110
+  ]
+ },
+ "hinge_y": 23,
+ "slope": -0.035,
+ "lens": [
+  25,
+  265
+ ],
+ "side_gain": 0.0,
+ "rot": 0.0,
+ "max_open_px": 64,
+ "jaw_gain": 0.1,
+ "teeth_px": 2.5,
+ "note": "corgi: firm muzzle, moderate max opening, corners pinned",
+ "body_box_cutout_px": [
+  55,
+  55,
+  1199,
+  1654
+ ],
+ "mouth_norm": [
+  0.214161,
+  0.65666,
+  0.253497,
+  0.098186
+ ],
+ "eye_norm": {
+  "left": [
+   0.170455,
+   0.365854,
+   0.109266,
+   0.068793
+  ],
+  "right": [
+   0.437063,
+   0.406504,
+   0.122378,
+   0.068793
+  ]
+ },
+ "pivot_norm": [
+  0.340909,
+  0.671044
+ ],
+ "max_open_norm": 0.040025
+}

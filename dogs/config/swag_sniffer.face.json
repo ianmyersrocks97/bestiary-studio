@@ -1,0 +1,70 @@
+{
+ "identity": "swag_sniffer",
+ "photo": "7553",
+ "species": "basset hound",
+ "cutout": "work/cutouts/7553.png",
+ "mouth_px": [
+  350,
+  862,
+  245,
+  130
+ ],
+ "eye_px": {
+  "left": [
+   305,
+   522,
+   90,
+   66
+  ],
+  "right": [
+   525,
+   527,
+   95,
+   66
+  ]
+ },
+ "hinge_y": 18,
+ "slope": 0.0,
+ "lens": [
+  28,
+  215
+ ],
+ "side_gain": 0.5,
+ "rot": 0.0,
+ "max_open_px": 50,
+ "jaw_gain": 0.1,
+ "teeth_px": 2.0,
+ "note": "hound: smaller max opening, jowls lag (side_gain), no snout collapse",
+ "body_box_cutout_px": [
+  47,
+  47,
+  933,
+  1458
+ ],
+ "mouth_norm": [
+  0.341986,
+  0.577605,
+  0.276524,
+  0.092133
+ ],
+ "eye_norm": {
+  "left": [
+   0.291196,
+   0.336641,
+   0.10158,
+   0.046775
+  ],
+  "right": [
+   0.539503,
+   0.340184,
+   0.107223,
+   0.046775
+  ]
+ },
+ "pivot_norm": [
+  0.480248,
+  0.590361
+ ],
+ "max_open_norm": 0.035436,
+ "curve": 9
+}

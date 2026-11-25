@@ -1,0 +1,45 @@
+{
+ "worker_data_dir": "C:\\dogs-work\\data",
+ "characters": [
+  {
+   "identity_id": "swag_sniffer",
+   "source_asset_id": "custom-9c7653998d3e2ccc07d1fc550fa7e02f64c491ed7a198ee606d341b454b59fe9",
+   "character_id": "17484404-022c-5224-a8f4-1a4b2070d98c",
+   "body_derivative_id": "062549da7b1370053deb3047578a304b",
+   "mouth_derivative_ids": {
+    "AI": "e3427b7fb55abe29acd006cf9c3f4a05",
+    "E": "4232cc08db3925d6178dc839a3c878aa",
+    "O": "cb033834839971439fb09cea892ec959",
+    "MBP": "a8b6d376ef4cc767d930cc6d7b37a556",
+    "FV": "a7d8bbe06236018cb9b4f88080eae6ac",
+    "L": "ee229007c8a76b65d905fab66b6b1d35",
+    "TH": "ef761e81971a6485d1e3cc48fb4d161b",
+    "REST": "8085bf6c0fc0d51e9ba4c2c1851c0419"
+   },
+   "rig_id": "45a1e2d6daed18819256750ad6d027d4",
+   "lip_sync_mode": "phoneme",
+   "status": "draft",
+   "runtime_lip_sync_mode": "phoneme"
+  },
+  {
+   "identity_id": "dog_02",
+   "source_asset_id": "custom-6e8b91d23ad3cf10ec6569f1a7357a1eeb7cb5988a7df4f94977afc25984623f",
+   "character_id": "68a4f5da-e2af-58ca-9f7d-6c4cd89e0150",
+   "body_derivative_id": "b998d12ad0c489c1d214524b8030e26d",
+   "mouth_derivative_ids": {
+    "AI": "713d227e765a85f0b1802a27685afe8b",
+    "E": "56a3bd9eba45989e8d5237445933d387",
+    "O": "2a4095e453e7ca8c60462e99cc7a944d",
+    "MBP": "4da99bd0712dc039731c57c98d926b0c",
+    "FV": "97f1666a620bdb09f9f333ee0d64745d",
+    "L": "3235cf55bb19c784167ab7ab5d23df48",
+    "TH": "fff253a48820df6abd7489a2529624ef",
+    "REST": "6c5ef39d53c189a6451acbc321c8d415"
+   },
+   "rig_id": "ebffe8d34fa701704b8fdbc858bda36e",
+   "lip_sync_mode": "phoneme",
+   "status": "draft",
+   "runtime_lip_sync_mode": "phoneme"
+  }
+ ]
+}
