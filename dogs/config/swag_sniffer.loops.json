@@ -1,0 +1,14 @@
+{
+ "trucker_cap.mp4": {
+  "ref_frame": 0,
+  "roi": [860, 380, 1100, 600],
+  "sep": 107,
+  "gap_scale": 1.1,
+  "landmarks": {"eye": [925, 290], "eye2": [1032, 292], "nose": [1010, 355]},
+  "track_ellipses": [[980, 312, 105, 30, 0], [1010, 350, 45, 28, 0]],
+  "mouth": {"angle": 0, "pivot": [120, 100], "g": 18, "xm": 120, "yu": 60, "yl": 78, "yc": 100, "hw": 55},
+  "mask": {"ellipse": [120, 100, 85, 80], "feather": 0.45},
+  "cavity_min_open": 0.2,
+  "cavity": {"frame": "7522", "box": [425, 690, 545, 715], "half_width": 36, "fill": 0.8, "rgb": [45, 30, 28], "dy": 0}
+ }
+}
