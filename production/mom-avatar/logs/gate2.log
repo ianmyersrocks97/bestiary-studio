@@ -1,0 +1,421 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 21388)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 24408)
+VBCSCompiler prewarm took 19.59 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/respin/6000.6.8f1-b6138bef9630' branch; Version is '6000.6.8f1 (237b6593792b) revision 2325349'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-ianmy" at "2026-11-26T04:30:16.7161985Z"
+OS: 'Windows 11  (10.0.26300) Core' Language: 'en' Physical Memory: 65438 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-11-26T04:30:16Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 33936, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.2.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              2812b84494a14058a5d2f18d1ea67177
+  Correlation Id:          c7b9f1673668b10da2427d62acfee8eb
+  External correlation Id: 4936788302558732217
+  Machine Id:              DaF2hPOu4c8C13s3XT32ugJa8j8=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-ianmy" (connect: 0.00s, validation: 0.00s, handshake: 0.06s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-ianmy-notifications" at "2026-11-26T04:30:16.7779205Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 20067680043808-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.07s
+
+COMMAND LINE ARGUMENTS:
+C:\Users\ianmy\Unity\Hub\Editor\6000.6.8f1\Editor\Unity.exe
+-batchmode
+-quit
+-projectPath
+C:/bestiary-work/mom-avatar/UnityProject
+-executeMethod
+MomAvatarCapture.Gate2
+-logFile
+C:/bestiary-work/mom-avatar/production/mom-avatar/logs/gate2.log
+Successfully changed project path to: C:/bestiary-work/mom-avatar/UnityProject
+C:/bestiary-work/mom-avatar/UnityProject
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Player connection [6596]  Target information:
+
+Player connection [6596]  * "[IP] 192.168.0.7 [Port] 55505 [Flags] 2 [Guid] 464557222 [EditorId] 464557222 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-FHQTCBG) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [6596]  * "[IP] 172.25.192.1 [Port] 55505 [Flags] 2 [Guid] 464557222 [EditorId] 464557222 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-FHQTCBG) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [6596]  * "[IP] 100.115.137.106 [Port] 55505 [Flags] 2 [Guid] 464557222 [EditorId] 464557222 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-FHQTCBG) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [6596] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [6596] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-22788" after 0.3 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: ef334bd2c5e0188b683cdb7eed1be3b6
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: false
+Launching Unity Data Store - C:/Users/ianmy/Unity/Hub/Editor/6000.6.8f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = C:/bestiary-work/mom-avatar/UnityProjectUnity Data Store running and initialised
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.8f1 (237b6593792b)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Users/ianmy/Unity/Hub/Editor/6000.6.8f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/bestiary-work/mom-avatar/UnityProject/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 5070 Ti (ID=0x2c05)
+    Vendor:   NVIDIA
+    VRAM:     15997 MB
+    Driver:   32.0.16.1088
+Initialize mono
+Mono path[0] = 'C:/Users/ianmy/Unity/Hub/Editor/6000.6.8f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Users/ianmy/Unity/Hub/Editor/6000.6.8f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Users/ianmy/Unity/Hub/Editor/6000.6.8f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Users/ianmy/Unity/Hub/Editor/6000.6.8f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56788
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Users/ianmy/Unity/Hub/Editor/6000.6.8f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Users/ianmy/Unity/Hub/Editor/6000.6.8f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.002945 seconds.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:False
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.890 seconds
+Domain Reload Profiling: 1648ms
+	BeginReloadAssembly (166ms)
+		CreateAndSetChildDomain (10ms)
+	RebuildCommonClasses (7ms)
+	RebuildNativeTypeToScriptingClass (20ms)
+	initialDomainReloadingComplete (89ms)
+	LoadAllAssembliesAndSetupDomain (475ms)
+		LoadAssemblies (152ms)
+		TypeCache.Refresh (309ms)
+			TypeCache.ScanAssembly (287ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (891ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (155ms)
+			ProcessInitializeOnLoadAttributes (161ms)
+			ProcessInitializeOnLoadMethodAttributes (286ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 55 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.ai.navigation@2.0.16 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.ai.navigation@d0cf77b009bb)
+    com.unity.analytics@3.8.2 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.analytics@c9d14a6bdec6)
+    com.unity.collab-proxy@2.13.6 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4)
+    com.unity.ide.rider@3.1.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.ide.rider@570989d4a882)
+    com.unity.ide.visualstudio@2.0.26 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.ide.visualstudio@a99d56dec63f)
+    com.unity.purchasing@4.15.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.purchasing@ffbc76639aab)
+    com.unity.xr.legacyinputhelpers@3.0.1 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.xr.legacyinputhelpers@3f62d634f63b)
+    com.unity.services.core@1.18.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.services.core@3464cb68d709)
+    com.unity.services.analytics@6.3.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.services.analytics@cde4e6cf92f9)
+    com.unity.nuget.newtonsoft-json@3.2.2 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.nuget.newtonsoft-json@4dfd81071c64)
+  Built-in packages:
+    com.unity.2d.sprite@1.0.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.2d.sprite@752945c75a6f)
+    com.unity.2d.tilemap@1.0.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.2d.tilemap@f4c7bd71ac8a)
+    com.unity.multiplayer.center@2.1.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.multiplayer.center@95d2d3515ad6)
+    com.unity.test-framework@1.8.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.test-framework@ee3fe9477490)
+    com.unity.timeline@6.6.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.timeline@5aa4cbea9cc5)
+    com.unity.ugui@2.6.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.ugui@fd16ebf174c6)
+    com.unity.modules.accessibility@1.0.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.ext.nunit@2.1.0 (location: C:\bestiary-work\mom-avatar\UnityProject\Library\PackageCache\com.unity.ext.nunit@0198eae3b53e)
+[Package Manager] com.unity.analytics is deprecated: This package is deprecated and won't be compatible with future Unity versions. It will only receive critical updates, with no new features or bug fixes. Migrate to Unity Analytics: https://docs.unity.com/en-us/analytics
+[Package Manager] com.unity.purchasing@4.15.0 is deprecated: Unity IAP 4 is unsupported as of June 8, 2026. IAP 5 is the supported version going forward.
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.03 seconds
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Starting: C:\Users\ianmy\Unity\Hub\Editor\6000.6.8f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/bestiary-work/mom-avatar/UnityProject
+DisplayProgressbar: Compiling Scripts
+ExitCode: 0 Duration: 2s189ms
+[661/847    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[839/847    1s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\MomAvatar\MomRigPanel.cs(13,38): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindAnyObjectByType instead.'
+
+Assets\Studio.cs(107,79): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Studio.cs(107,19): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Studio.cs(30,324): warning CS0414: The field 'Studio.lastProgram' is assigned but its value is never used
+[841/847    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 148 defines and 328 references
+
+processors: zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+[842/847    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 146 defines and 348 references
+
+processors: zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+[844/847    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[846/847    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+*** Tundra build success (2.15 seconds), 6 items updated, 847 evaluated
+Assets\MomAvatar\MomRigPanel.cs(13,38): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindAnyObjectByType instead.'
+Assets\Studio.cs(107,79): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Studio.cs(107,19): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Studio.cs(30,324): warning CS0414: The field 'Studio.lastProgram' is assigned but its value is never used
+Total cache size 128917372
+Total cache size after purge 128917372, took 00:00:00.3404308
+AssetDatabase: script compilation time: 3.074822s
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+Refreshing native plugins compatible for Editor in 5.45 ms, found 3 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.792 seconds
+Domain Reload Profiling: 3323ms
+	BeginReloadAssembly (413ms)
+		DisableScriptedObjects (77ms)
+		CreateAndSetChildDomain (66ms)
+	RebuildCommonClasses (18ms)
+	RebuildNativeTypeToScriptingClass (32ms)
+	initialDomainReloadingComplete (149ms)
+	LoadAllAssembliesAndSetupDomain (917ms)
+		LoadAssemblies (643ms)
+		TypeCache.Refresh (133ms)
+			TypeCache.ScanAssembly (118ms)
+		AnalyzeDomain (60ms)
+			BuildScriptInfoCaches (54ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (1794ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (167ms)
+			ProcessInitializeOnLoadAttributes (470ms)
+			ProcessInitializeOnLoadMethodAttributes (766ms)
+			AfterProcessingInitializeOnLoad (23ms)
+		AwakeInstancesAfterBackupRestoration (49ms)
+Starting new worker id: 0 with log in C:/bestiary-work/mom-avatar/UnityProject/Logs/AssetImportWorkerHW0.log
+Refreshing native plugins compatible for Editor in 8.77 ms, found 3 plugins.
+
+Asset Pipeline Refresh (id=5c95b4399eaaa984daff7de92231a654): Total: 7.368 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=2295 ms
+		Asset DB Callback time: managed=239 ms, native=49 ms
+		Scripting: domain reloads=1, domain reload time=1633 ms, compile time=3081 ms, other=70 ms
+		Project Asset Count: scripts=855, non-scripts=1149
+		Asset File Changes: new=0, changed=2, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 37.891ms
+	ApplyChangesToAssetFolders: 1.094ms
+	Scan: 110.872ms
+	Collect global state as custom dependencies: 18.790ms
+	OnSourceAssetsModified: 0.807ms
+	CategorizeScriptCompilationAssets: 29.239ms
+	ProcessAssetsWithTransientArtifactChanges: 59.427ms
+	CategorizeAssets: 32.476ms
+	CompileScripts: 3080.850ms
+	ImportOutOfDateAssets: 1828.889ms (1810.550ms without children)
+		UnloadImportedAssets: 1.536ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.457ms
+		ImportSchedulerStart: 16.342ms
+	PostProcessAllAssets: 242.933ms
+		XRBuildSystem.XRAssetImported 1.938ms
+		VCAutoAddAssetPostprocess 1.310ms
+		PostProcessCallbackCreateDeferredMaterials 0.080ms
+		MonoPostProcessAllAssets: 238.699ms
+			AssetPostprocessor.OnPostprocessAllAssets 132.407ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 31.416ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 16.964ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 11.432ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 3.999ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 3.249ms
+			AssetChangedListener.OnPostprocessAllAssets 2.927ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.994ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.722ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 1.244ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.959ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.685ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.679ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.650ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.647ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.624ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.622ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.572ms
+			AssetEvents.OnPostprocessAllAssets 0.551ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.481ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.386ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.344ms
+			AssetProcessor.OnPostprocessAllAssets 0.335ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.328ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.221ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.217ms
+			SyncVS.PostprocessSyncProject 0.191ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.173ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.161ms
+	PostAssetChangesProfiler: 10.297ms
+	UnloadStreamsBegin: 2.457ms
+	PersistCurrentRevisions: 0.073ms
+	GenerateScriptTypeHashes: 2.549ms
+	GenerateScriptTypeSerializationHashes: 5.559ms
+	Untracked: 1871.903ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Scanning for USB devices : 24.477ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-Bestiary Studio
+Unloading 9 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 3350 unused Assets / (1.6 MB). Loaded Objects now: 4052.
+Memory consumption went from 297.0 MB to 295.4 MB.
+Total: 15.644900 ms (FindLiveObjects: 0.291400 ms CreateObjectMapping: 0.095400 ms MarkObjects: 14.261400 ms  DeleteObjects: 0.871300 ms)
+
+Unloading 2 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 1 unused Assets / (10.9 KB). Loaded Objects now: 4054.
+Memory consumption went from 294.0 MB to 294.0 MB.
+Total: 11.644000 ms (FindLiveObjects: 0.215100 ms CreateObjectMapping: 0.054600 ms MarkObjects: 11.215600 ms  DeleteObjects: 0.027800 ms)
+
+MomAvatarCapture gate2 PASS
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MomAvatarCapture:Run (string,System.Func`2<string, bool>) (at Assets/MomAvatar/Editor/MomAvatarCapture.cs:25)
+MomAvatarCapture:Gate2 () (at Assets/MomAvatar/Editor/MomAvatarCapture.cs:17)
+
+(Filename: Assets/MomAvatar/Editor/MomAvatarCapture.cs Line: 25)
+
+MonoPathRemapper: Attempts to remap: 11253; Successful remaps: 2
+Worker ready: AssetImportWorkerHW0 0
+Serialized file version minimum: 23, current 23
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-ianmy-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-ianmy channel disconnected successfully.
+Shut down UDS service system complete
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+abort_threads: Failed aborting id: 000000000000869C, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 00000000000083CC, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 000000000000869C, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 00000000000083CC, mono_thread_manage will ignore it
+
+debugger-agent: Unable to listen on 4028
+VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1795667431734,"processId":22788,"allocatedMemory":13000458,"memoryLabels":[{"Default":187197},{"Permanent":15516},{"NewDelete":68703},{"Thread":4198064},{"Manager":33661},{"VertexData":296},{"Geometry":824},{"Texture":24},{"Shader":848661},{"Material":132},{"GfxDevice":56184},{"Animation":952},{"Audio":1272},{"FreeType":8},{"FontEngine":736},{"Physics":1970},{"Physics2D":16},{"Serialization":16768},{"Input":42840},{"JobScheduler":256},{"TextLib":280},{"Mono":48},{"ScriptingNativeRuntime":1243496},{"BaseObject":48784},{"Resource":1444},{"Renderer":2504},{"Transform":4781},{"File":4416},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":445860},{"StaticString":3808},{"Utility":2674806},{"Curl":2559},{"PoolAlloc":2168},{"AI":80},{"TypeTree":17165},{"ScriptManager":12656},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"Director":8296},{"CloudService":7296},{"WebRequest":6693},{"VR":49650},{"SceneManager":608},{"Video":64},{"LazyScriptCache":32},{"Camera":729},{"Secure":2377},{"SerializationCache":9256},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":768},{"Hierarchy":1188},{"UIElements":40},{"CoreStats":14456},{"Identifiers":7152},{"EntityIdStore":33088},{"Gui":128},{"EditorUtility":103989},{"VersionControl":8},{"Undo":931},{"AssetDatabase":2377218},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":40441},{"Upm":1912},{"UpmDiagnostics":8},{"AssetCompliance":96},{"DrivenProperties":72},{"LocalIPC":260},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3600},{"Windowing":456},{"Licensing":12757},{"AssetReference":32},{"IPCStream":32}]}

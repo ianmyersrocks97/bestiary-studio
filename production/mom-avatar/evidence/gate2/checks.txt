@@ -1,0 +1,11 @@
+PASS independence: other heads' deformed face vertices unchanged (max 0) and part transforms unchanged (max 0) for 3 heads x 10 shapes with pose/gaze/blink
+PASS non-vacuous: the driven head's own face deforms for every shape (min max-displacement 0.00396)
+PASS glasses: frame+lens mesh unskinned, transform relative to the skull identical across every shape (max 5.96E-08)
+PASS lower teeth follow the lower lip exactly (max |lipDy-teethDy| 0)
+PASS REST lip-loop gap 0 <= 1E-05
+PASS MBP (also with smile=1 through the controller) lip-loop gap 0 <= 1E-05
+PASS raw blendshapes MBP=100 + smile=100 (controller bypassed) lip-loop gap 0 <= 1E-05 (geometry seals by construction)
+PASS non-vacuous: OPEN_AA aperture 0.052 > 0.03
+PASS NaN/Inf/negative/over-1 inputs -> finite, in [0,1], sum 1
+PASS sum over 1 scaled down to exactly 1 (got 1)
+PASS MBP=1 wins over OPEN_AA=1 and smile=1 (AA 0, smile 0)
