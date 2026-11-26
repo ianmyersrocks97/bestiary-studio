@@ -1,0 +1,29 @@
+MomBridgeChecks 2026-11-25T20:32:03
+PASS a1 phoneme table | 67 symbols checked, 0 wrong 
+PASS a2 diphthong split halves time | 6 capitals, 0 wrong
+PASS a3 viseme fallback | 8 visemes, 0 wrong, TH cue -> L
+PASS a4 names in contract order | 9 names
+PASS b1 duplicate and obsolete sequence ignored | Accepted,Ignored,Accepted,Ignored segs=2
+PASS b2 older turn after newer ignored | Accepted,Ignored
+PASS b3 cancelled turn cannot revive | open before=0.90 late=Ignored after: AA=0.000 REST=1.000
+PASS c1 rest within 100 ms of stop (adapter, 60 Hz steps) | open=0.90 rest reached after 33.3 ms
+PASS c2 rest within 100 ms at 30 Hz steps | 33.3 ms
+PASS d1 route waits for phrase boundary | mid-phrase left=0.00 center=0.90
+PASS d2 switch applied after 200 ms REST | left=0.90 center=0.000
+PASS d3 short REST (<120 ms) is not a boundary | active=1
+PASS d4 chorus drives all three heads | L/C/R AA=0.90/0.90/0.90
+PASS d5 non-speaking heads stay REST | max non-REST weight on left/right = 0
+PASS e1 MBP weight 1 evaluates closed with crossfade | closed 16.7 ms after cue start; at 290 ms MBP=1.000 AA=0.000 (80 ms closure)
+PASS e2 50 ms closure reaches full | peak MBP=1.000
+PASS f1 malformed records rejected whole | 8/8 rejected, state unchanged 
+PASS f2 8192 cues accepted (boundary) | Accepted
+PASS g1 playhead math | 0.5 s -> 0.500000000; +20 ms offset -> 0.520000000; ns anchor -> 0.500000000; before anchor -> -0.100000000
+PASS g2 cue time maps through anchor | t+0.15 s MBP=1.00, t+0.40 s AA=0.90
+PASS g3 Stopwatch is QPC | Stopwatch.Frequency=10000000 HighRes=True
+PASS h1 contiguous chunks do not force a closure | min AA across chunk boundary = 0.90
+PASS i1 file bus: speaking + cues drive the routed head | left AA=0.90 center AA=0.00 status=speaking
+PASS i2 file bus: .voice_state idle -> rest within 100 ms | 16.7 ms
+PASS i3 file bus: duplicate (session,turn,seq) ignored | segments=1 err=duplicate_or_obsolete
+PASS i4 waveform without cues -> degraded amplitude mode | Degraded=True EH=0.88 reason=amplitude only: no fresh .voice_cues (backtalk cue patch not applied, or non-Kokoro voice)
+PASS i5 file bus: backtalk-shaped record (phoneme cues, ns anchor, headId empty) | segments=1 center AA=0.90 err=
+RESULT: PASS 27/27

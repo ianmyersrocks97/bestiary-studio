@@ -1,0 +1,180 @@
+DRAFT - NOT APPLIED. Needs Ian's approval. Touches nothing in D:/MOM Rig until he says go.
+Apply (from D:/MOM Rig/backtalk, after approval):  git apply <this file>      Revert: git apply -R <this file>
+
+What it does: backtalk/mouth.py only. For each Kokoro chunk, builds the phoneme timeline from result.pred_dur (port of
+worker/phoneme_timing.build_timeline), and when that chunk is first handed to the output stream writes
+<signals_dir>/.voice_cues atomically (tmp + os.replace): one mom.avatar.cue/1 record + anchorQpc (time.perf_counter_ns, i.e.
+Windows QPC, = the instant the chunk's first sample is audible: now + stream latency, or the end of audio already queued) +
+qpcFrequency 1e9. Barge-in writes {"cancel":true,sessionId,turnId}. ElevenLabs chunks carry no cues (avatar falls back to
+degraded amplitude mode). Config switch: "write_voice_cues": false in backtalk.json turns it off. headId is "" so the avatar
+keeps its own route.
+
+--- LOCAL-PATCHES.md entry (append under "backtalk - backtalk/mouth.py") ---
+**Proposed <date>. Awaiting Ian's approval.**
+Additive, for the MOM three-head avatar speech bridge. In `backtalk/mouth.py`: new `_CuedPCM`, `_timeline()`, `Mouth._write_cues()`,
+`Mouth._announce_cues()`; `_stream_kokoro()` now unpacks the full KPipeline result and tags each int16 chunk with its phoneme
+timeline; `_play_stream._write()` calls `_announce_cues()` once per chunk; `_cut()` writes a cancel record; `_run()` bumps a turn
+counter when speech starts from idle. Writes `.voice_cues` (atomic) in signals_dir. Audio path unchanged (same chunks, same
+writes). Off switch: `"write_voice_cues": false`. Revert: `git apply -R docs/mom-avatar/backtalk-cues.patch` (Bestiary repo copy)
+or delete the additions listed above; upstream `for _, _, audio in pipe(...)` line is the original (plus the earlier speed patch).
+--- end entry ---
+
+--- a/backtalk/mouth.py
++++ b/backtalk/mouth.py
+@@ -39,11 +39,13 @@
+ sentence starts playing, so a slower machine never underruns into
+ slow-motion garble.
+ """
++import json
+ import os
+ import queue
+ import re
+ import sys
+ import threading
++import time
+ 
+ import numpy as np
+ import sounddevice as sd
+@@ -58,6 +60,39 @@
+ _pipe = None
+ _pipe_lock = threading.Lock()
+ 
++# --- MOM avatar speech cues (.voice_cues) -------------------------------
++# Optional, additive. Each Kokoro chunk carries its phoneme timeline; when
++# the chunk is handed to the output stream we write one mom.avatar.cue/1
++# record plus the QPC anchor (perf_counter_ns == Windows QueryPerformance
++# Counter, shared with C# Stopwatch.GetTimestamp) to signals_dir/.voice_cues.
++_QPC_HZ = 1_000_000_000          # perf_counter_ns ticks per second
++
++
++class _CuedPCM(np.ndarray):
++    """int16 PCM chunk that remembers its phoneme timeline (seconds)."""
++    cues = None
++
++
++def _timeline(phonemes, durations, n_samples, vocab, rate):
++    """Port of worker/phoneme_timing.build_timeline: Kokoro's per-phoneme
++    duration weights (BOS, one per kept phoneme, EOS) scaled to the real
++    chunk length. Predicted timing, not forced alignment."""
++    if durations is None or n_samples <= 0:
++        return None
++    chars = [c for c in phonemes if c in vocab]
++    d = durations.tolist() if hasattr(durations, "tolist") else list(durations)
++    if len(d) != len(chars) + 2 or len(d) > 8192 or sum(d) <= 0:
++        return None
++    total, span = float(sum(d)), n_samples / float(rate)
++    out, acc, prev = [], 0, 0.0
++    for label, weight in zip([""] + chars + [""], d):
++        acc += weight
++        end = span * acc / total
++        out.append({"startSeconds": round(prev, 4), "endSeconds": round(end, 4),
++                    "phoneme": label})
++        prev = end
++    return out
++
+ 
+ def _ensure_espeak():
+     """kokoro phonemizes through system espeak-ng (its bundled loader
+@@ -107,10 +142,17 @@
+ def _stream_kokoro(text: str):
+     """One sentence -> int16 PCM chunks at 24kHz, in-process."""
+     pipe = warm()
+-    for _, _, audio in pipe(text, voice=CFG["voice"], speed=CFG.get("speed", 1.0)):
++    for result in pipe(text, voice=CFG["voice"], speed=CFG.get("speed", 1.0)):
++        _, phonemes, audio = result
+         a = np.asarray(audio, dtype=np.float32)
+         if a.size:
+-            yield (np.clip(a, -1.0, 1.0) * 32767).astype(np.int16)
++            pcm = (np.clip(a, -1.0, 1.0) * 32767).astype(np.int16).view(_CuedPCM)
++            try:
++                pcm.cues = _timeline(phonemes, getattr(result, "pred_dur", None),
++                                     a.size, pipe.model.vocab, KOKORO_RATE)
++            except Exception:
++                pcm.cues = None
++            yield pcm
+ 
+ 
+ def _stream_elevenlabs(text: str, timeout: float):
+@@ -255,6 +297,11 @@
+         self._out: sd.OutputStream | None = None
+         self._out_rate: int | None = None
+         self.ducker = Ducker()  # public: PTT ducks for the USER's voice too
++        # MOM avatar cue state (worker thread only)
++        self._sid = f"backtalk-{os.getpid()}-{int(time.time())}"
++        self._turn = 0
++        self._seq = 0
++        self._tail_ns = 0   # QPC ns when audio already handed to the stream finishes
+         self._worker = threading.Thread(target=self._run, daemon=True)
+         self._worker.start()
+ 
+@@ -306,6 +353,9 @@
+             if not sentence:
+                 continue
+             self._stop.clear()
++            if not self._speaking.is_set():      # speech starting from idle = new turn
++                self._turn += 1
++                self._seq = 0
+             self._speaking.set()
+             self.ducker.speech_start()
+             signals.static_stop()     # thinking sound dies when speech starts
+@@ -334,12 +384,52 @@
+         self._out.start()
+         return self._out
+ 
++    def _write_cues(self, payload):
++        """Atomic .voice_cues write (tmp + os.replace). Never raises."""
++        if not CFG.get("write_voice_cues", True):
++            return
++        path = os.path.join(CFG["signals_dir"], ".voice_cues")
++        tmp = path + ".tmp"
++        for _ in range(3):
++            try:
++                with open(tmp, "w", encoding="utf-8") as f:
++                    json.dump(payload, f, ensure_ascii=False, separators=(",", ":"))
++                os.replace(tmp, path)
++                return
++            except OSError:
++                time.sleep(0.005)
++
++    def _announce_cues(self, pcm, rate, out):
++        """Called the instant a chunk is first handed to the output stream.
++        anchorQpc = when its first sample will be AUDIBLE: now + the
++        stream's output latency, or exactly when the audio already queued
++        ahead of it ends, whichever is later (contiguous chunks)."""
++        cues = getattr(pcm, "cues", None)
++        if not cues:
++            return
++        try:
++            lat_ns = int(float(out.latency) * 1e9)
++        except Exception:
++            lat_ns = 0
++        anchor = max(time.perf_counter_ns() + lat_ns, self._tail_ns)
++        self._tail_ns = anchor + int(len(pcm) * 1e9 / rate)
++        self._write_cues({
++            "schema": "mom.avatar.cue/1", "sessionId": self._sid,
++            "turnId": str(self._turn), "segmentSequence": self._seq,
++            "headId": "",          # empty = keep the avatar's current route
++            "timeBase": "source_audio_seconds", "sourceSampleRateHz": rate,
++            "cues": cues, "anchorQpc": anchor, "qpcFrequency": _QPC_HZ})
++        self._seq += 1
++
+     def _cut(self):
+         """Barge-in cut: stop feeding audio and pad the line with a beat
+         of silence — the stream itself NEVER stops (an abort+restart here
+         re-triggers the onset blip on latch-happy audio setups). Cost:
+         the device buffer (~0.1s) plays out after the kill order — half a
+         syllable of tail."""
++        self._write_cues({"schema": "mom.avatar.cue/1", "sessionId": self._sid,
++                          "turnId": str(self._turn), "cancel": True})
++        self._tail_ns = 0
+         try:
+             zeros = np.zeros(2205, dtype=np.int16)
+             for _ in range(3):
+@@ -381,6 +471,7 @@
+             out = self._get_out(rate)
+ 
+             def _write(pcm):
++                self._announce_cues(pcm, rate, out)
+                 for i in range(0, len(pcm), block):
+                     if self._stop.is_set():
+                         return False
