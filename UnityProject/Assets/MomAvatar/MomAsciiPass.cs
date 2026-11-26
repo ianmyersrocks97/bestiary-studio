@@ -44,15 +44,15 @@ public sealed class MomAsciiPass : MonoBehaviour
 
     [Header("Fixed art-directed tone mapping (no per-frame normalisation)")]
     public float toneLo = 0.03f;
-    public float toneHi = 0.80f;
-    public float inkGamma = 0.85f;
+    public float toneHi = 0.85f;
+    public float inkGamma = 1.5f;
     public float structureWeight = 0.5f;
 
     [Header("Head -> motif assignment (index = headId: 0 bust, 1 left, 2 centre, 3 right). Configurable.")]
     public MomMotif[] headMotif = { MomMotif.General, MomMotif.PixelClusters, MomMotif.General, MomMotif.Binary };
     [Tooltip("Outward direction along uv0.x per headId (-1 = toward u=0, +1 = toward u=1, 0 = none).")]
     public float[] headOutward = { 0f, -1f, 0f, 1f };
-    public float motifOnset = 0.15f, pixelGrid = 9f, binaryGrid = 22f, binaryOnset = 0.30f;
+    public float motifOnset = 0.15f, pixelGrid = 9f, binaryGrid = 22f, binaryOnset = 0.12f;
 
     [Header("Contours and outline (pixels at native resolution)")]
     public float protectedContourPx = 2.5f;               // glasses frame, bob/fringe, lip boundary, mouth corners

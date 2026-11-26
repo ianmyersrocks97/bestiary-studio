@@ -132,7 +132,7 @@ public static class MomAsciiPlaceholder
         });
 
         // nose bump
-        var nr = new Vector3(0.028f, 0.06f, 0.035f);
+        var nr = new Vector3(0.020f, 0.048f, 0.028f);
         var nm = m * Matrix4x4.Translate(new Vector3(0, -0.15f * RY, -RZ * 0.92f));
         b.Grid(13, 17, true, (i, k) =>
         {
@@ -147,7 +147,7 @@ public static class MomAsciiPlaceholder
             float ph = k / 64f * Mathf.PI * 2f;
             float pw = Mathf.Abs(Mathf.Repeat(ph + Mathf.PI, Mathf.PI * 2f) - Mathf.PI);       // 0 front .. pi back
             float fb = Mathf.SmoothStep(0f, 1f, Mathf.InverseLerp(0.9f, 1.5f, pw));
-            float ly = Mathf.Lerp(0.30f, -0.55f, fb) - 0.28f * Mathf.Exp(-Mathf.Pow((pw - 1.65f) / 0.28f, 2f));
+            float ly = Mathf.Lerp(0.52f, -0.55f, fb) - 0.14f * Mathf.Exp(-Mathf.Pow((pw - 1.65f) / 0.28f, 2f));
             float thLow = Mathf.Acos(Mathf.Clamp(ly, -0.98f, 0.98f));
             float th = Mathf.Lerp(0f, thLow, i / 13f);
             var p = EP(hr, th, ph);
@@ -184,7 +184,7 @@ public static class MomAsciiPlaceholder
             Func<int, float, Vector2> bp = (i, wd) =>
             {
                 float s = i / 8f; float x = e * (0.10f + 0.55f * s) * RX;
-                float y = RY * (0.31f + 0.15f * s + 0.04f * Mathf.Sin(Mathf.PI * s)) + wd;
+                float y = RY * (0.27f + 0.15f * s + 0.04f * Mathf.Sin(Mathf.PI * s)) + wd;
                 return new Vector2(x, y);
             };
             Ribbon(b, m, 5, h, 9, i => bp(i, 0.008f), i => bp(i, -0.004f), false, 0.0045f);
@@ -195,7 +195,7 @@ public static class MomAsciiPlaceholder
         Func<int, float, float, Vector2> me = (i, a, bb) =>
         { float t = i / 32f * Mathf.PI * 2f; float x = a * Mathf.Cos(t); float y = bb * Mathf.Sin(t) * (Mathf.Sin(t) > 0 ? 0.8f : 1.15f); return mc + new Vector2(x, y); };
         Fill(b, m, 7, h, mc, 0.21f * RX, 0.020f * RY, 0f, 0.0025f, 32);
-        Ribbon(b, m, 6, h, 32, i => me(i, 0.30f * RX, 0.10f * RY), i => me(i, 0.21f * RX, 0.020f * RY), true, 0.004f);
+        Ribbon(b, m, 6, h, 32, i => me(i, 0.34f * RX, 0.14f * RY), i => me(i, 0.21f * RX, 0.020f * RY), true, 0.004f);
 
         // neck (region 1, same headId so heads/necks separate from the bust)
         var nA = new Vector3(pos.x * 0.92f, pos.y - 0.115f * scale, pos.z * 0.6f);

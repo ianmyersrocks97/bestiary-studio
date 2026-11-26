@@ -134,7 +134,7 @@ Shader "Hidden/MomAvatar/Ascii"
                     float gm = (d0.x + d0.y + d0.z + d0.w + d1.x + d1.y) / 6.0;
                     float pe = abs((tgt[0] - tm) - (d0.x - gm)) + abs((tgt[1] - tm) - (d0.y - gm)) + abs((tgt[2] - tm) - (d0.z - gm))
                              + abs((tgt[3] - tm) - (d0.w - gm)) + abs((tgt[4] - tm) - (d1.x - gm)) + abs((tgt[5] - tm) - (d1.y - gm));
-                    float score = abs(d1.z - tone) + _Tone.w * pe / 6.0;
+                    float score = abs(d1.z - tone) + _Tone.w * pe / 6.0 + d1.w;
                     if (score < bestScore) { bestScore = score; best = g; }
                 }
 
@@ -147,12 +147,13 @@ Shader "Hidden/MomAvatar/Ascii"
                 if (motif > 0.5 && motif < 1.5 && surf && outw > 0)                 // stepped pixel clusters
                 {
                     int2 cu = int2(floor(uvM * _MotifP.y));
-                    if (Hash01(cu, 11U) < outw * 0.95) { best = (int)_GlyphInfo.w; code = 1; }
+                    float hv = Hash01(cu, 11U);
+                    if (hv < outw * 0.95) { best = (int)_GlyphInfo.w; code = 1; tone = Hash01(cu, 53U); }
                 }
                 else if (motif > 1.5 && (region == 2 || region == 11) && outw > _MotifP.w)  // restrained binary accents
                 {
                     int2 cu = int2(floor(uvM * _MotifP.z));
-                    if (Hash01(cu, 23U) < (outw - _MotifP.w) * 1.2)
+                    if (Hash01(cu, 23U) < (outw - _MotifP.w) * 2.2)
                     { best = Hash01(cu, 37U) < 0.5 ? (int)_GlyphInfo.y : (int)_GlyphInfo.z; code = 2; }
                 }
                 return float4(key, best, tone, code);
@@ -205,7 +206,7 @@ Shader "Hidden/MomAvatar/Ascii"
                 int cw = (int)_BufSize.z, ch = (int)_BufSize.w;
                 int2 cell = p / int2(cw, ch), lp = p - cell * int2(cw, ch);
 
-                float t = InkOf(a.x);
+                float t = pow(saturate((a.x - _Tone.x) / max(_Tone.y - _Tone.x, 1e-4)), 0.8);
                 float3 under, ink; Palette(region, t, under, ink);
 
                 // glyph for the pixel's own (head, region) key
@@ -213,7 +214,7 @@ Shader "Hidden/MomAvatar/Ascii"
                 float4 c1 = _CellTex.Load(int3(cell.x * 2 + 1, cell.y, 0));
                 float4 cd = key == c0.x ? c0 : (key == c1.x ? c1 : float4(-1, 0, 0, 0));
                 float3 col = under;
-                bool noGlyph = (region == 5 || region == 7 || region == 12);
+                bool noGlyph = (region == 5 || region == 7 || region == 12 || (region == 4 && t < 0.5));
                 if (cd.x >= 0 && !noGlyph)
                 {
                     int g = (int)round(cd.y);
@@ -222,7 +223,8 @@ Shader "Hidden/MomAvatar/Ascii"
                     float bit = _GlyphAtlas.Load(int3(tx * (int)_AtlasInfo.x + (int)_AtlasInfo.z + gx, ty * (int)_AtlasInfo.y + (int)_AtlasInfo.z + gy, 0)).r;
                     float3 ic = ink;
                     if (cd.w > 1.5) ic = lerp(ink, _Light.rgb, 0.6);              // binary accents: clearer
-                    if (bit > 0.5) col = ic;
+                    if (cd.w > 0.5 && cd.w < 1.5) { col = lerp(under, ic, 0.35 + 0.65 * cd.z); }  // pixel-cluster block: per-cluster brightness from uv hash
+                    else if (bit > 0.5) col = ic;
                 }
 
                 // protected contours (pass 4) + internal head separation

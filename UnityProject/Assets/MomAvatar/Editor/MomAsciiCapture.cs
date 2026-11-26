@@ -21,6 +21,7 @@ public static class MomAsciiCapture
         EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
         root = MomAsciiPlaceholder.Build();
         var p = MomAsciiPass.Attach(root, 1080, 1920);
+        p.FrameBounds(new Bounds(new Vector3(0f, 0.21f, 0f), new Vector3(0.64f, 0.52f, 0.25f)));   // placeholder: frame the three heads (real lane uses CombinedHeadBounds)
         p.background = MomBackground.PurpleGradient;
         return p;
     }

@@ -220,7 +220,7 @@ public static class MomGlyphAtlasBuilder
             var g = list[i];
             // row0 (y=0): grid r0c0, r0c1, r1c0, r1c1 ; row1 (y=1): r2c0, r2c1, coverage, 0
             dc[i] = new Color(g.grid[0], g.grid[1], g.grid[2], g.grid[3]);
-            dc[list.Count + i] = new Color(g.grid[4], g.grid[5], g.coverage, 0);
+            dc[list.Count + i] = new Color(g.grid[4], g.grid[5], g.coverage, g.label.StartsWith("dither") ? 0.08f : 0f);  // w = selection penalty (non-ASCII tiles only win when letters cannot reach the tone)
         }
         r.desc = new Texture2D(list.Count, 2, TextureFormat.RGBAFloat, false, true) { filterMode = FilterMode.Point, wrapMode = TextureWrapMode.Clamp, name = "MomGlyphDesc" };
         r.desc.SetPixels(dc); r.desc.Apply(false, false);

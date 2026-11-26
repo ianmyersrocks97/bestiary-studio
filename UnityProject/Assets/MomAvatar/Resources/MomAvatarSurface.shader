@@ -48,7 +48,7 @@ Shader "MomAvatar/Surface"
             float AlbedoOf(int region)
             {
                 // linear-light albedo per regionId (0 none,1 skin,2 hair,3 frame,4 lens,5 brows,6 lips,7 mouthInt,8 teeth,9 tongue,10 torso,11 accents,12 eyes)
-                float a[13] = { 0.5, 0.80, 0.42, 0.95, 0.04, 0.07, 0.50, 0.02, 0.90, 0.40, 0.55, 0.80, 0.90 };
+                float a[13] = { 0.5, 0.80, 0.30, 0.95, 0.04, 0.07, 0.50, 0.02, 0.90, 0.40, 0.55, 0.80, 0.90 };
                 return a[clamp(region, 0, 12)];
             }
 
