@@ -1,0 +1,1018 @@
+{
+ "schema": "bestiary.anchors.v1",
+ "media_root": "C:/dogs-work/anchors",
+ "anchors": {
+  "swag_sniffer": {
+   "display_name": "Swag Sniffer",
+   "technical_id": "swag_sniffer",
+   "voice": "kokoro:am_onyx",
+   "pip_loop": "pip/swag_sniffer_trucker_cap_480p.mp4",
+   "intros": {
+    "P-003": [
+     {
+      "file": "intro/swag_sniffer/P-003_1.mp4",
+      "duration_s": 5.33,
+      "caption": "What's happening, guys? Pull up a chair. Xi Jinping is on the line."
+     },
+     {
+      "file": "intro/swag_sniffer/P-003_2.mp4",
+      "duration_s": 5.9,
+      "caption": "Yeah, what's up, guys? Got a good one. Xi Jinping is on the line, let's go."
+     }
+    ],
+    "P-004": [
+     {
+      "file": "intro/swag_sniffer/P-004_1.mp4",
+      "duration_s": 6.13,
+      "caption": "Okay, cool, cool. Next caller up is Putin Prison. Let's hear them out, yo."
+     },
+     {
+      "file": "intro/swag_sniffer/P-004_2.mp4",
+      "duration_s": 5.53,
+      "caption": "What's happening, guys? Pull up a chair. Putin Prison is on the line."
+     }
+    ],
+    "P-005": [
+     {
+      "file": "intro/swag_sniffer/P-005_1.mp4",
+      "duration_s": 7.03,
+      "caption": "Yo, welcome back. Swag Sniffer here. King John Boom is calling in, so let's get into it."
+     },
+     {
+      "file": "intro/swag_sniffer/P-005_2.mp4",
+      "duration_s": 6.2,
+      "caption": "Okay, cool, cool. Next caller up is King John Boom. Let's hear them out, yo."
+     }
+    ],
+    "P-006": [
+     {
+      "file": "intro/swag_sniffer/P-006_1.mp4",
+      "duration_s": 7.07,
+      "caption": "Yeah, what's up, guys? Swag Sniffer's back at it. We got Supreme Little Rocket on the line, yo."
+     },
+     {
+      "file": "intro/swag_sniffer/P-006_2.mp4",
+      "duration_s": 6.4,
+      "caption": "Yeah, what's up, guys? Got a good one. Supreme Little Rocket is on the line, let's go."
+     }
+    ],
+    "P-007": [
+     {
+      "file": "intro/swag_sniffer/P-007_1.mp4",
+      "duration_s": 7.1,
+      "caption": "Alright, easy does it. Next up, we got Bibi the Bunker King on the line. Should be a vibe, yo."
+     },
+     {
+      "file": "intro/swag_sniffer/P-007_2.mp4",
+      "duration_s": 6.13,
+      "caption": "Alright, we're rolling. Got Bibi the Bunker King on the phone. No rush, yo."
+     }
+    ],
+    "P-008": [
+     {
+      "file": "intro/swag_sniffer/P-008_1.mp4",
+      "duration_s": 6.97,
+      "caption": "Alright, easy does it. Next up, we got Sleepy Joe Bot on the line. Should be a vibe, yo."
+     },
+     {
+      "file": "intro/swag_sniffer/P-008_2.mp4",
+      "duration_s": 6.13,
+      "caption": "Yeah, what's up, guys? Got a good one. Sleepy Joe Bot is on the line, let's go."
+     }
+    ],
+    "P-009": [
+     {
+      "file": "intro/swag_sniffer/P-009_1.mp4",
+      "duration_s": 6.5,
+      "caption": "Yo, what's good? We got Kamala Chameleon calling in. Let's hear what they got to say."
+     },
+     {
+      "file": "intro/swag_sniffer/P-009_2.mp4",
+      "duration_s": 7.13,
+      "caption": "Yo, welcome back. Swag Sniffer here. Kamala Chameleon is calling in, so let's get into it."
+     }
+    ],
+    "P-011": [
+     {
+      "file": "intro/swag_sniffer/P-011_1.mp4",
+      "duration_s": 5.9,
+      "caption": "Yeah, what's up, guys? Got a good one. Elon Husk is on the line, let's go."
+     },
+     {
+      "file": "intro/swag_sniffer/P-011_2.mp4",
+      "duration_s": 6.57,
+      "caption": "Yeah, what's up, guys? Swag Sniffer's back at it. We got Elon Husk on the line, yo."
+     }
+    ],
+    "P-016": [
+     {
+      "file": "intro/swag_sniffer/P-016_1.mp4",
+      "duration_s": 6.5,
+      "caption": "Okay, cool, cool. Next caller up is Captain Compromise. Let's hear them out, yo."
+     },
+     {
+      "file": "intro/swag_sniffer/P-016_2.mp4",
+      "duration_s": 6.1,
+      "caption": "Alright, we're rolling. Got Captain Compromise on the phone. No rush, yo."
+     }
+    ],
+    "P-017": [
+     {
+      "file": "intro/swag_sniffer/P-017_1.mp4",
+      "duration_s": 6.4,
+      "caption": "Alright, we're rolling. Got The Saffron Strategist on the phone. No rush, yo."
+     },
+     {
+      "file": "intro/swag_sniffer/P-017_2.mp4",
+      "duration_s": 6.7,
+      "caption": "Okay, cool, cool. Next caller up is The Saffron Strategist. Let's hear them out, yo."
+     }
+    ],
+    "P-018": [
+     {
+      "file": "intro/swag_sniffer/P-018_1.mp4",
+      "duration_s": 6.73,
+      "caption": "Alright, easy does it. Next up, we got Sultan Spin on the line. Should be a vibe, yo."
+     },
+     {
+      "file": "intro/swag_sniffer/P-018_2.mp4",
+      "duration_s": 5.67,
+      "caption": "Alright, we're rolling. Got Sultan Spin on the phone. No rush, yo."
+     }
+    ],
+    "P-019": [
+     {
+      "file": "intro/swag_sniffer/P-019_1.mp4",
+      "duration_s": 5.63,
+      "caption": "Alright, we're rolling. Got Captain ICE on the phone. No rush, yo."
+     },
+     {
+      "file": "intro/swag_sniffer/P-019_2.mp4",
+      "duration_s": 5.37,
+      "caption": "What's happening, guys? Pull up a chair. Captain ICE is on the line."
+     }
+    ],
+    "P-020": [
+     {
+      "file": "intro/swag_sniffer/P-020_1.mp4",
+      "duration_s": 7.07,
+      "caption": "Yeah, what's up, guys? Swag Sniffer's back at it. We got Senator Filibuster on the line, yo."
+     },
+     {
+      "file": "intro/swag_sniffer/P-020_2.mp4",
+      "duration_s": 6.13,
+      "caption": "Alright, we're rolling. Got Senator Filibuster on the phone. No rush, yo."
+     }
+    ],
+    "P-021": [
+     {
+      "file": "intro/swag_sniffer/P-021_1.mp4",
+      "duration_s": 7.2,
+      "caption": "Yo, welcome back. Swag Sniffer here. District Distorter is calling in, so let's get into it."
+     },
+     {
+      "file": "intro/swag_sniffer/P-021_2.mp4",
+      "duration_s": 6.8,
+      "caption": "Yo, what's good? We got District Distorter calling in. Let's hear what they got to say."
+     }
+    ],
+    "P-022": [
+     {
+      "file": "intro/swag_sniffer/P-022_1.mp4",
+      "duration_s": 5.73,
+      "caption": "What's happening, guys? Pull up a chair. The Lobby Goblin is on the line."
+     },
+     {
+      "file": "intro/swag_sniffer/P-022_2.mp4",
+      "duration_s": 6.83,
+      "caption": "Alright, easy does it. Next up, we got The Lobby Goblin on the line. Should be a vibe, yo."
+     }
+    ],
+    "P-023": [
+     {
+      "file": "intro/swag_sniffer/P-023_1.mp4",
+      "duration_s": 5.8,
+      "caption": "Alright, we're rolling. Got Patriot Prime on the phone. No rush, yo."
+     },
+     {
+      "file": "intro/swag_sniffer/P-023_2.mp4",
+      "duration_s": 6.93,
+      "caption": "Yo, welcome back. Swag Sniffer here. Patriot Prime is calling in, so let's get into it."
+     }
+    ],
+    "P-028": [
+     {
+      "file": "intro/swag_sniffer/P-028_1.mp4",
+      "duration_s": 5.73,
+      "caption": "What's happening, guys? Pull up a chair. Debt Ceiling Demon is on the line."
+     },
+     {
+      "file": "intro/swag_sniffer/P-028_2.mp4",
+      "duration_s": 6.27,
+      "caption": "Yeah, what's up, guys? Got a good one. Debt Ceiling Demon is on the line, let's go."
+     }
+    ],
+    "P-029": [
+     {
+      "file": "intro/swag_sniffer/P-029_1.mp4",
+      "duration_s": 6.3,
+      "caption": "Okay, cool, cool. Next caller up is Deficit Dragon. Let's hear them out, yo."
+     },
+     {
+      "file": "intro/swag_sniffer/P-029_2.mp4",
+      "duration_s": 6.5,
+      "caption": "Yo, what's good? We got Deficit Dragon calling in. Let's hear what they got to say."
+     }
+    ],
+    "P-030": [
+     {
+      "file": "intro/swag_sniffer/P-030_1.mp4",
+      "duration_s": 6.2,
+      "caption": "Okay, cool, cool. Next caller up is The Pollstergeist. Let's hear them out, yo."
+     },
+     {
+      "file": "intro/swag_sniffer/P-030_2.mp4",
+      "duration_s": 6.1,
+      "caption": "Yeah, what's up, guys? Got a good one. The Pollstergeist is on the line, let's go."
+     }
+    ],
+    "P-038": [
+     {
+      "file": "intro/swag_sniffer/P-038_1.mp4",
+      "duration_s": 6.03,
+      "caption": "Yo, what's good? We got The Goy Boy calling in. Let's hear what they got to say."
+     },
+     {
+      "file": "intro/swag_sniffer/P-038_2.mp4",
+      "duration_s": 5.37,
+      "caption": "What's happening, guys? Pull up a chair. The Goy Boy is on the line."
+     }
+    ],
+    "P-039": [
+     {
+      "file": "intro/swag_sniffer/P-039_1.mp4",
+      "duration_s": 6.3,
+      "caption": "Yeah, what's up, guys? Got a good one. Iron Dome Daddy is on the line, let's go."
+     },
+     {
+      "file": "intro/swag_sniffer/P-039_2.mp4",
+      "duration_s": 5.97,
+      "caption": "Alright, we're rolling. Got Iron Dome Daddy on the phone. No rush, yo."
+     }
+    ],
+    "P-073": [
+     {
+      "file": "intro/swag_sniffer/P-073_1.mp4",
+      "duration_s": 6.37,
+      "caption": "Yeah, what's up, guys? Got a good one. The Vatican Veto is on the line, let's go."
+     },
+     {
+      "file": "intro/swag_sniffer/P-073_2.mp4",
+      "duration_s": 5.83,
+      "caption": "What's happening, guys? Pull up a chair. The Vatican Veto is on the line."
+     }
+    ],
+    "P-118": [
+     {
+      "file": "intro/swag_sniffer/P-118_1.mp4",
+      "duration_s": 6.4,
+      "caption": "Hey, what's going on, guys. Swag Sniffer here, and we got Pastor PayPal on the line."
+     },
+     {
+      "file": "intro/swag_sniffer/P-118_2.mp4",
+      "duration_s": 6.9,
+      "caption": "Yeah, so, uh, Pastor PayPal just rang in. Let's kick back and see what they're about, yo."
+     }
+    ],
+    "R-001": [
+     {
+      "file": "intro/swag_sniffer/R-001_1.mp4",
+      "duration_s": 6.23,
+      "caption": "Yo, what's good? We got Pope Prophetess calling in. Let's hear what they got to say."
+     },
+     {
+      "file": "intro/swag_sniffer/R-001_2.mp4",
+      "duration_s": 5.8,
+      "caption": "Alright, we're rolling. Got Pope Prophetess on the phone. No rush, yo."
+     }
+    ],
+    "R-005": [
+     {
+      "file": "intro/swag_sniffer/R-005_1.mp4",
+      "duration_s": 6.17,
+      "caption": "Okay, cool, cool. Next caller up is Guru Gullible. Let's hear them out, yo."
+     },
+     {
+      "file": "intro/swag_sniffer/R-005_2.mp4",
+      "duration_s": 6.83,
+      "caption": "Alright, easy does it. Next up, we got Guru Gullible on the line. Should be a vibe, yo."
+     }
+    ],
+    "R-006": [
+     {
+      "file": "intro/swag_sniffer/R-006_1.mp4",
+      "duration_s": 6.87,
+      "caption": "Hey, what's going on, guys. Swag Sniffer here, and we got Master Manipulator on the line."
+     },
+     {
+      "file": "intro/swag_sniffer/R-006_2.mp4",
+      "duration_s": 7.07,
+      "caption": "Yeah, what's up, guys? Swag Sniffer's back at it. We got Master Manipulator on the line, yo."
+     }
+    ],
+    "R-007": [
+     {
+      "file": "intro/swag_sniffer/R-007_1.mp4",
+      "duration_s": 5.8,
+      "caption": "Alright, we're rolling. Got Prophet Doomsday on the phone. No rush, yo."
+     },
+     {
+      "file": "intro/swag_sniffer/R-007_2.mp4",
+      "duration_s": 6.9,
+      "caption": "Alright, easy does it. Next up, we got Prophet Doomsday on the line. Should be a vibe, yo."
+     }
+    ],
+    "R-008": [
+     {
+      "file": "intro/swag_sniffer/R-008_1.mp4",
+      "duration_s": 6.77,
+      "caption": "Hey, what's going on, guys. Swag Sniffer here, and we got Reverend End Times on the line."
+     },
+     {
+      "file": "intro/swag_sniffer/R-008_2.mp4",
+      "duration_s": 6.0,
+      "caption": "What's happening, guys? Pull up a chair. Reverend End Times is on the line."
+     }
+    ],
+    "R-009": [
+     {
+      "file": "intro/swag_sniffer/R-009_1.mp4",
+      "duration_s": 7.1,
+      "caption": "Yo, welcome back. Swag Sniffer here. Brother Brainwash is calling in, so let's get into it."
+     },
+     {
+      "file": "intro/swag_sniffer/R-009_2.mp4",
+      "duration_s": 5.9,
+      "caption": "Alright, we're rolling. Got Brother Brainwash on the phone. No rush, yo."
+     }
+    ],
+    "R-010": [
+     {
+      "file": "intro/swag_sniffer/R-010_1.mp4",
+      "duration_s": 7.27,
+      "caption": "Yo, welcome back. Swag Sniffer here. Messiah Maximus is calling in, so let's get into it."
+     },
+     {
+      "file": "intro/swag_sniffer/R-010_2.mp4",
+      "duration_s": 6.5,
+      "caption": "Okay, cool, cool. Next caller up is Messiah Maximus. Let's hear them out, yo."
+     }
+    ],
+    "R-012": [
+     {
+      "file": "intro/swag_sniffer/R-012_1.mp4",
+      "duration_s": 5.8,
+      "caption": "Alright, we're rolling. Got Rabbi Revenue on the phone. No rush, yo."
+     },
+     {
+      "file": "intro/swag_sniffer/R-012_2.mp4",
+      "duration_s": 7.1,
+      "caption": "Yo, welcome back. Swag Sniffer here. Rabbi Revenue is calling in, so let's get into it."
+     }
+    ],
+    "R-014": [
+     {
+      "file": "intro/swag_sniffer/R-014_1.mp4",
+      "duration_s": 6.5,
+      "caption": "Yo, what's good? We got The Holy Lobbyist calling in. Let's hear what they got to say."
+     },
+     {
+      "file": "intro/swag_sniffer/R-014_2.mp4",
+      "duration_s": 7.0,
+      "caption": "Alright, easy does it. Next up, we got The Holy Lobbyist on the line. Should be a vibe, yo."
+     }
+    ],
+    "R-015": [
+     {
+      "file": "intro/swag_sniffer/R-015_1.mp4",
+      "duration_s": 6.57,
+      "caption": "Hey, what's going on, guys. Swag Sniffer here, and we got Guru Goldfinger on the line."
+     },
+     {
+      "file": "intro/swag_sniffer/R-015_2.mp4",
+      "duration_s": 6.97,
+      "caption": "Alright, easy does it. Next up, we got Guru Goldfinger on the line. Should be a vibe, yo."
+     }
+    ],
+    "R-016": [
+     {
+      "file": "intro/swag_sniffer/R-016_1.mp4",
+      "duration_s": 6.7,
+      "caption": "Yeah, what's up, guys? Swag Sniffer's back at it. We got Guru Premium on the line, yo."
+     },
+     {
+      "file": "intro/swag_sniffer/R-016_2.mp4",
+      "duration_s": 6.77,
+      "caption": "Alright, easy does it. Next up, we got Guru Premium on the line. Should be a vibe, yo."
+     }
+    ],
+    "R-019": [
+     {
+      "file": "intro/swag_sniffer/R-019_1.mp4",
+      "duration_s": 6.57,
+      "caption": "Okay, cool, cool. Next caller up is Doctor Vibrations. Let's hear them out, yo."
+     },
+     {
+      "file": "intro/swag_sniffer/R-019_2.mp4",
+      "duration_s": 6.1,
+      "caption": "Alright, we're rolling. Got Doctor Vibrations on the phone. No rush, yo."
+     }
+    ],
+    "P-001": [
+     {
+      "file": "intro/swag_sniffer/P-001_1.mp4",
+      "duration_s": 6.03,
+      "caption": "Alright, we're rolling. Got President Trumpet on the phone. No rush, yo."
+     },
+     {
+      "file": "intro/swag_sniffer/P-001_2.mp4",
+      "duration_s": 7.13,
+      "caption": "Yo, welcome back. Swag Sniffer here. President Trumpet is calling in, so let's get into it."
+     }
+    ],
+    "P-002": [
+     {
+      "file": "intro/swag_sniffer/P-002_1.mp4",
+      "duration_s": 6.07,
+      "caption": "Alright, we're rolling. Got The Orange Invader on the phone. No rush, yo."
+     },
+     {
+      "file": "intro/swag_sniffer/P-002_2.mp4",
+      "duration_s": 6.7,
+      "caption": "Yo, what's good? We got The Orange Invader calling in. Let's hear what they got to say."
+     }
+    ],
+    "_generic": [
+     {
+      "file": "intro/swag_sniffer/_generic_1.mp4",
+      "duration_s": 6.3,
+      "caption": "Yeah, what's up, guys? Swag Sniffer's back at it. We got a caller on the line, yo."
+     },
+     {
+      "file": "intro/swag_sniffer/_generic_2.mp4",
+      "duration_s": 5.73,
+      "caption": "Yo, what's good? Somebody's calling in. Let's hear what they got to say, yo."
+     },
+     {
+      "file": "intro/swag_sniffer/_generic_3.mp4",
+      "duration_s": 6.5,
+      "caption": "Alright, alright, easy does it. We got another caller on the line. Should be a vibe, yo."
+     }
+    ]
+   },
+   "outros": [
+    {
+     "file": "outro/swag_sniffer/1.mp4",
+     "duration_s": 3.77,
+     "caption": "Yeah, that was a whole thing, yo."
+    },
+    {
+     "file": "outro/swag_sniffer/2.mp4",
+     "duration_s": 3.53,
+     "caption": "Alright, that's a wrap, yo."
+    },
+    {
+     "file": "outro/swag_sniffer/3.mp4",
+     "duration_s": 3.67,
+     "caption": "Cool, cool. Thanks for calling."
+    },
+    {
+     "file": "outro/swag_sniffer/4.mp4",
+     "duration_s": 3.4,
+     "caption": "Yeah, no, that was good."
+    },
+    {
+     "file": "outro/swag_sniffer/5.mp4",
+     "duration_s": 3.8,
+     "caption": "Well, that happened. Thanks, yo."
+    },
+    {
+     "file": "outro/swag_sniffer/6.mp4",
+     "duration_s": 3.57,
+     "caption": "Mm, solid. Take it easy."
+    },
+    {
+     "file": "outro/swag_sniffer/7.mp4",
+     "duration_s": 3.6,
+     "caption": "Alright, that's the call, yo."
+    }
+   ]
+  },
+  "cortisol_corgi": {
+   "display_name": "Cortisol Corgi",
+   "technical_id": "dog_02",
+   "voice": "bark_caption",
+   "pip_loop": "pip/cortisol_corgi_navy_jacket_480p.mp4",
+   "intros": {
+    "P-003": [
+     {
+      "file": "intro/cortisol_corgi/P-003_1.mp4",
+      "duration_s": 4.97,
+      "caption": "Oh gosh, here they come, it's Xi Jinping, don't make eye contact, okay, make some, okay, hello."
+     },
+     {
+      "file": "intro/cortisol_corgi/P-003_2.mp4",
+      "duration_s": 5.5,
+      "caption": "Okay, new caller, Xi Jinping, what if it goes wrong, no, it's fine, it's fine, they're live, say hi."
+     }
+    ],
+    "P-004": [
+     {
+      "file": "intro/cortisol_corgi/P-004_1.mp4",
+      "duration_s": 4.97,
+      "caption": "Oh gosh, here they come, it's Putin Prison, don't make eye contact, okay, make some, okay, hello."
+     },
+     {
+      "file": "intro/cortisol_corgi/P-004_2.mp4",
+      "duration_s": 5.23,
+      "caption": "Next caller is Putin Prison, I checked twice, okay three times, they're on the line, please nobody panic."
+     }
+    ],
+    "P-005": [
+     {
+      "file": "intro/cortisol_corgi/P-005_1.mp4",
+      "duration_s": 5.5,
+      "caption": "Next caller is King John Boom, I checked twice, okay three times, they're on the line, please nobody panic."
+     },
+     {
+      "file": "intro/cortisol_corgi/P-005_2.mp4",
+      "duration_s": 5.73,
+      "caption": "Okay, okay, deep breath, nobody panic, I have King John Boom on the line, is this okay, is this okay?"
+     }
+    ],
+    "P-006": [
+     {
+      "file": "intro/cortisol_corgi/P-006_1.mp4",
+      "duration_s": 5.73,
+      "caption": "Okay, new caller, Supreme Little Rocket, what if it goes wrong, no, it's fine, it's fine, they're live, say hi."
+     },
+     {
+      "file": "intro/cortisol_corgi/P-006_2.mp4",
+      "duration_s": 5.23,
+      "caption": "Oh gosh, here they come, it's Supreme Little Rocket, don't make eye contact, okay, make some, okay, hello."
+     }
+    ],
+    "P-007": [
+     {
+      "file": "intro/cortisol_corgi/P-007_1.mp4",
+      "duration_s": 6.0,
+      "caption": "Hi hi hi, quick, quick, we've got Bibi the Bunker King and I did not prepare, please be gentle, okay, go."
+     },
+     {
+      "file": "intro/cortisol_corgi/P-007_2.mp4",
+      "duration_s": 5.23,
+      "caption": "Okay okay okay, next caller, it's Bibi the Bunker King, please be nice, please, everybody just be nice."
+     }
+    ],
+    "P-008": [
+     {
+      "file": "intro/cortisol_corgi/P-008_1.mp4",
+      "duration_s": 5.73,
+      "caption": "Hi hi hi, quick, quick, we've got Sleepy Joe Bot and I did not prepare, please be gentle, okay, go."
+     },
+     {
+      "file": "intro/cortisol_corgi/P-008_2.mp4",
+      "duration_s": 5.5,
+      "caption": "Oh no, oh no, they're calling again, it's Sleepy Joe Bot, okay, hi, we're live, hi, here we go."
+     }
+    ],
+    "P-009": [
+     {
+      "file": "intro/cortisol_corgi/P-009_1.mp4",
+      "duration_s": 4.7,
+      "caption": "Okay okay okay, next caller, it's Kamala Chameleon, please be nice, please, everybody just be nice."
+     },
+     {
+      "file": "intro/cortisol_corgi/P-009_2.mp4",
+      "duration_s": 5.5,
+      "caption": "Okay, new caller, Kamala Chameleon, what if it goes wrong, no, it's fine, it's fine, they're live, say hi."
+     }
+    ],
+    "P-011": [
+     {
+      "file": "intro/cortisol_corgi/P-011_1.mp4",
+      "duration_s": 4.97,
+      "caption": "Oh gosh, here they come, it's Elon Husk, don't make eye contact, okay, make some, okay, hello."
+     },
+     {
+      "file": "intro/cortisol_corgi/P-011_2.mp4",
+      "duration_s": 5.23,
+      "caption": "Next caller is Elon Husk, I checked twice, okay three times, they're on the line, please nobody panic."
+     }
+    ],
+    "P-016": [
+     {
+      "file": "intro/cortisol_corgi/P-016_1.mp4",
+      "duration_s": 4.7,
+      "caption": "Okay okay okay, next caller, it's Captain Compromise, please be nice, please, everybody just be nice."
+     },
+     {
+      "file": "intro/cortisol_corgi/P-016_2.mp4",
+      "duration_s": 5.5,
+      "caption": "Okay, okay, deep breath, nobody panic, I have Captain Compromise on the line, is this okay, is this okay?"
+     }
+    ],
+    "P-017": [
+     {
+      "file": "intro/cortisol_corgi/P-017_1.mp4",
+      "duration_s": 5.73,
+      "caption": "Okay, new caller, The Saffron Strategist, what if it goes wrong, no, it's fine, it's fine, they're live, say hi."
+     },
+     {
+      "file": "intro/cortisol_corgi/P-017_2.mp4",
+      "duration_s": 5.5,
+      "caption": "Alright, hi, welcome, sorry, I'm fine, I'm totally fine, we have The Saffron Strategist calling in, please stay calm."
+     }
+    ],
+    "P-018": [
+     {
+      "file": "intro/cortisol_corgi/P-018_1.mp4",
+      "duration_s": 5.5,
+      "caption": "Okay, okay, deep breath, nobody panic, I have Sultan Spin on the line, is this okay, is this okay?"
+     },
+     {
+      "file": "intro/cortisol_corgi/P-018_2.mp4",
+      "duration_s": 5.5,
+      "caption": "Okay, new caller, Sultan Spin, what if it goes wrong, no, it's fine, it's fine, they're live, say hi."
+     }
+    ],
+    "P-019": [
+     {
+      "file": "intro/cortisol_corgi/P-019_1.mp4",
+      "duration_s": 5.23,
+      "caption": "Next caller is Captain ICE, I checked twice, okay three times, they're on the line, please nobody panic."
+     },
+     {
+      "file": "intro/cortisol_corgi/P-019_2.mp4",
+      "duration_s": 4.7,
+      "caption": "Okay okay okay, next caller, it's Captain ICE, please be nice, please, everybody just be nice."
+     }
+    ],
+    "P-020": [
+     {
+      "file": "intro/cortisol_corgi/P-020_1.mp4",
+      "duration_s": 5.23,
+      "caption": "Oh no, oh no, they're calling again, it's Senator Filibuster, okay, hi, we're live, hi, here we go."
+     },
+     {
+      "file": "intro/cortisol_corgi/P-020_2.mp4",
+      "duration_s": 5.73,
+      "caption": "Okay so, heads up, it's Senator Filibuster, on the line, right now, I'm sweating, are you sweating, let's just begin."
+     }
+    ],
+    "P-021": [
+     {
+      "file": "intro/cortisol_corgi/P-021_1.mp4",
+      "duration_s": 4.7,
+      "caption": "Okay okay okay, next caller, it's District Distorter, please be nice, please, everybody just be nice."
+     },
+     {
+      "file": "intro/cortisol_corgi/P-021_2.mp4",
+      "duration_s": 5.23,
+      "caption": "Next caller is District Distorter, I checked twice, okay three times, they're on the line, please nobody panic."
+     }
+    ],
+    "P-022": [
+     {
+      "file": "intro/cortisol_corgi/P-022_1.mp4",
+      "duration_s": 5.73,
+      "caption": "Okay, new caller, The Lobby Goblin, what if it goes wrong, no, it's fine, it's fine, they're live, say hi."
+     },
+     {
+      "file": "intro/cortisol_corgi/P-022_2.mp4",
+      "duration_s": 5.73,
+      "caption": "Hi hi hi, quick, quick, we've got The Lobby Goblin and I did not prepare, please be gentle, okay, go."
+     }
+    ],
+    "P-023": [
+     {
+      "file": "intro/cortisol_corgi/P-023_1.mp4",
+      "duration_s": 4.97,
+      "caption": "Oh gosh, here they come, it's Patriot Prime, don't make eye contact, okay, make some, okay, hello."
+     },
+     {
+      "file": "intro/cortisol_corgi/P-023_2.mp4",
+      "duration_s": 5.5,
+      "caption": "Okay, okay, deep breath, nobody panic, I have Patriot Prime on the line, is this okay, is this okay?"
+     }
+    ],
+    "P-028": [
+     {
+      "file": "intro/cortisol_corgi/P-028_1.mp4",
+      "duration_s": 5.73,
+      "caption": "Okay, okay, deep breath, nobody panic, I have Debt Ceiling Demon on the line, is this okay, is this okay?"
+     },
+     {
+      "file": "intro/cortisol_corgi/P-028_2.mp4",
+      "duration_s": 5.73,
+      "caption": "Hi hi hi, quick, quick, we've got Debt Ceiling Demon and I did not prepare, please be gentle, okay, go."
+     }
+    ],
+    "P-029": [
+     {
+      "file": "intro/cortisol_corgi/P-029_1.mp4",
+      "duration_s": 4.7,
+      "caption": "Okay okay okay, next caller, it's Deficit Dragon, please be nice, please, everybody just be nice."
+     },
+     {
+      "file": "intro/cortisol_corgi/P-029_2.mp4",
+      "duration_s": 5.5,
+      "caption": "Okay, okay, deep breath, nobody panic, I have Deficit Dragon on the line, is this okay, is this okay?"
+     }
+    ],
+    "P-030": [
+     {
+      "file": "intro/cortisol_corgi/P-030_1.mp4",
+      "duration_s": 5.23,
+      "caption": "Oh no, oh no, they're calling again, it's The Pollstergeist, okay, hi, we're live, hi, here we go."
+     },
+     {
+      "file": "intro/cortisol_corgi/P-030_2.mp4",
+      "duration_s": 5.73,
+      "caption": "Okay so, heads up, it's The Pollstergeist, on the line, right now, I'm sweating, are you sweating, let's just begin."
+     }
+    ],
+    "P-038": [
+     {
+      "file": "intro/cortisol_corgi/P-038_1.mp4",
+      "duration_s": 5.5,
+      "caption": "Oh no, oh no, they're calling again, it's The Goy Boy, okay, hi, we're live, hi, here we go."
+     },
+     {
+      "file": "intro/cortisol_corgi/P-038_2.mp4",
+      "duration_s": 5.5,
+      "caption": "Alright, hi, welcome, sorry, I'm fine, I'm totally fine, we have The Goy Boy calling in, please stay calm."
+     }
+    ],
+    "P-039": [
+     {
+      "file": "intro/cortisol_corgi/P-039_1.mp4",
+      "duration_s": 5.5,
+      "caption": "Oh no, oh no, they're calling again, it's Iron Dome Daddy, okay, hi, we're live, hi, here we go."
+     },
+     {
+      "file": "intro/cortisol_corgi/P-039_2.mp4",
+      "duration_s": 5.73,
+      "caption": "Hi hi hi, quick, quick, we've got Iron Dome Daddy and I did not prepare, please be gentle, okay, go."
+     }
+    ],
+    "P-073": [
+     {
+      "file": "intro/cortisol_corgi/P-073_1.mp4",
+      "duration_s": 5.5,
+      "caption": "Next caller is The Vatican Veto, I checked twice, okay three times, they're on the line, please nobody panic."
+     },
+     {
+      "file": "intro/cortisol_corgi/P-073_2.mp4",
+      "duration_s": 5.73,
+      "caption": "Hi hi hi, quick, quick, we've got The Vatican Veto and I did not prepare, please be gentle, okay, go."
+     }
+    ],
+    "P-118": [
+     {
+      "file": "intro/cortisol_corgi/P-118_1.mp4",
+      "duration_s": 5.5,
+      "caption": "Hi hi hi, quick, quick, we've got Pastor PayPal and I did not prepare, please be gentle, okay, go."
+     },
+     {
+      "file": "intro/cortisol_corgi/P-118_2.mp4",
+      "duration_s": 5.23,
+      "caption": "Alright, hi, welcome, sorry, I'm fine, I'm totally fine, we have Pastor PayPal calling in, please stay calm."
+     }
+    ],
+    "R-001": [
+     {
+      "file": "intro/cortisol_corgi/R-001_1.mp4",
+      "duration_s": 5.5,
+      "caption": "Hi hi hi, quick, quick, we've got Pope Prophetess and I did not prepare, please be gentle, okay, go."
+     },
+     {
+      "file": "intro/cortisol_corgi/R-001_2.mp4",
+      "duration_s": 5.23,
+      "caption": "Oh no, oh no, they're calling again, it's Pope Prophetess, okay, hi, we're live, hi, here we go."
+     }
+    ],
+    "R-005": [
+     {
+      "file": "intro/cortisol_corgi/R-005_1.mp4",
+      "duration_s": 5.5,
+      "caption": "Okay, new caller, Guru Gullible, what if it goes wrong, no, it's fine, it's fine, they're live, say hi."
+     },
+     {
+      "file": "intro/cortisol_corgi/R-005_2.mp4",
+      "duration_s": 5.73,
+      "caption": "Okay so, heads up, it's Guru Gullible, on the line, right now, I'm sweating, are you sweating, let's just begin."
+     }
+    ],
+    "R-006": [
+     {
+      "file": "intro/cortisol_corgi/R-006_1.mp4",
+      "duration_s": 4.97,
+      "caption": "Oh gosh, here they come, it's Master Manipulator, don't make eye contact, okay, make some, okay, hello."
+     },
+     {
+      "file": "intro/cortisol_corgi/R-006_2.mp4",
+      "duration_s": 5.5,
+      "caption": "Okay, okay, deep breath, nobody panic, I have Master Manipulator on the line, is this okay, is this okay?"
+     }
+    ],
+    "R-007": [
+     {
+      "file": "intro/cortisol_corgi/R-007_1.mp4",
+      "duration_s": 5.5,
+      "caption": "Okay, new caller, Prophet Doomsday, what if it goes wrong, no, it's fine, it's fine, they're live, say hi."
+     },
+     {
+      "file": "intro/cortisol_corgi/R-007_2.mp4",
+      "duration_s": 5.23,
+      "caption": "Alright, hi, welcome, sorry, I'm fine, I'm totally fine, we have Prophet Doomsday calling in, please stay calm."
+     }
+    ],
+    "R-008": [
+     {
+      "file": "intro/cortisol_corgi/R-008_1.mp4",
+      "duration_s": 5.73,
+      "caption": "Okay, okay, deep breath, nobody panic, I have Reverend End Times on the line, is this okay, is this okay?"
+     },
+     {
+      "file": "intro/cortisol_corgi/R-008_2.mp4",
+      "duration_s": 5.5,
+      "caption": "Oh no, oh no, they're calling again, it's Reverend End Times, okay, hi, we're live, hi, here we go."
+     }
+    ],
+    "R-009": [
+     {
+      "file": "intro/cortisol_corgi/R-009_1.mp4",
+      "duration_s": 5.5,
+      "caption": "Okay, okay, deep breath, nobody panic, I have Brother Brainwash on the line, is this okay, is this okay?"
+     },
+     {
+      "file": "intro/cortisol_corgi/R-009_2.mp4",
+      "duration_s": 5.23,
+      "caption": "Alright, hi, welcome, sorry, I'm fine, I'm totally fine, we have Brother Brainwash calling in, please stay calm."
+     }
+    ],
+    "R-010": [
+     {
+      "file": "intro/cortisol_corgi/R-010_1.mp4",
+      "duration_s": 5.5,
+      "caption": "Okay, okay, deep breath, nobody panic, I have Messiah Maximus on the line, is this okay, is this okay?"
+     },
+     {
+      "file": "intro/cortisol_corgi/R-010_2.mp4",
+      "duration_s": 5.23,
+      "caption": "Alright, hi, welcome, sorry, I'm fine, I'm totally fine, we have Messiah Maximus calling in, please stay calm."
+     }
+    ],
+    "R-012": [
+     {
+      "file": "intro/cortisol_corgi/R-012_1.mp4",
+      "duration_s": 5.73,
+      "caption": "Okay so, heads up, it's Rabbi Revenue, on the line, right now, I'm sweating, are you sweating, let's just begin."
+     },
+     {
+      "file": "intro/cortisol_corgi/R-012_2.mp4",
+      "duration_s": 5.23,
+      "caption": "Oh no, oh no, they're calling again, it's Rabbi Revenue, okay, hi, we're live, hi, here we go."
+     }
+    ],
+    "R-014": [
+     {
+      "file": "intro/cortisol_corgi/R-014_1.mp4",
+      "duration_s": 5.73,
+      "caption": "Hi hi hi, quick, quick, we've got The Holy Lobbyist and I did not prepare, please be gentle, okay, go."
+     },
+     {
+      "file": "intro/cortisol_corgi/R-014_2.mp4",
+      "duration_s": 5.73,
+      "caption": "Okay, new caller, The Holy Lobbyist, what if it goes wrong, no, it's fine, it's fine, they're live, say hi."
+     }
+    ],
+    "R-015": [
+     {
+      "file": "intro/cortisol_corgi/R-015_1.mp4",
+      "duration_s": 5.23,
+      "caption": "Alright, hi, welcome, sorry, I'm fine, I'm totally fine, we have Guru Goldfinger calling in, please stay calm."
+     },
+     {
+      "file": "intro/cortisol_corgi/R-015_2.mp4",
+      "duration_s": 5.73,
+      "caption": "Okay so, heads up, it's Guru Goldfinger, on the line, right now, I'm sweating, are you sweating, let's just begin."
+     }
+    ],
+    "R-016": [
+     {
+      "file": "intro/cortisol_corgi/R-016_1.mp4",
+      "duration_s": 5.5,
+      "caption": "Hi hi hi, quick, quick, we've got Guru Premium and I did not prepare, please be gentle, okay, go."
+     },
+     {
+      "file": "intro/cortisol_corgi/R-016_2.mp4",
+      "duration_s": 5.5,
+      "caption": "Okay, okay, deep breath, nobody panic, I have Guru Premium on the line, is this okay, is this okay?"
+     }
+    ],
+    "R-019": [
+     {
+      "file": "intro/cortisol_corgi/R-019_1.mp4",
+      "duration_s": 5.23,
+      "caption": "Next caller is Doctor Vibrations, I checked twice, okay three times, they're on the line, please nobody panic."
+     },
+     {
+      "file": "intro/cortisol_corgi/R-019_2.mp4",
+      "duration_s": 5.5,
+      "caption": "Okay, okay, deep breath, nobody panic, I have Doctor Vibrations on the line, is this okay, is this okay?"
+     }
+    ],
+    "P-001": [
+     {
+      "file": "intro/cortisol_corgi/P-001_1.mp4",
+      "duration_s": 4.97,
+      "caption": "Oh gosh, here they come, it's President Trumpet, don't make eye contact, okay, make some, okay, hello."
+     },
+     {
+      "file": "intro/cortisol_corgi/P-001_2.mp4",
+      "duration_s": 5.5,
+      "caption": "Okay, new caller, President Trumpet, what if it goes wrong, no, it's fine, it's fine, they're live, say hi."
+     }
+    ],
+    "P-002": [
+     {
+      "file": "intro/cortisol_corgi/P-002_1.mp4",
+      "duration_s": 5.5,
+      "caption": "Next caller is The Orange Invader, I checked twice, okay three times, they're on the line, please nobody panic."
+     },
+     {
+      "file": "intro/cortisol_corgi/P-002_2.mp4",
+      "duration_s": 5.73,
+      "caption": "Hi hi hi, quick, quick, we've got The Orange Invader and I did not prepare, please be gentle, okay, go."
+     }
+    ],
+    "_generic": [
+     {
+      "file": "intro/cortisol_corgi/_generic_1.mp4",
+      "duration_s": 4.97,
+      "caption": "Okay okay okay, next caller, someone's on the line, I didn't catch who, please be nice, please."
+     },
+     {
+      "file": "intro/cortisol_corgi/_generic_2.mp4",
+      "duration_s": 4.97,
+      "caption": "Oh no, the phone, somebody's calling in, hi, we're live, okay, here we go, everybody stay calm."
+     },
+     {
+      "file": "intro/cortisol_corgi/_generic_3.mp4",
+      "duration_s": 4.97,
+      "caption": "Alright, hi, welcome, sorry, new caller, on the line, right now, I'm fine, I'm totally fine, go."
+     }
+    ]
+   },
+   "outros": [
+    {
+     "file": "outro/cortisol_corgi/1.mp4",
+     "duration_s": 2.87,
+     "caption": "And that's that call, okay, who's next, who's next?"
+    },
+    {
+     "file": "outro/cortisol_corgi/2.mp4",
+     "duration_s": 2.6,
+     "caption": "Okay, it's over, we survived, mostly, who's next?"
+    },
+    {
+     "file": "outro/cortisol_corgi/3.mp4",
+     "duration_s": 3.1,
+     "caption": "Thank you, bye, that was fine, that was fine, right?"
+    },
+    {
+     "file": "outro/cortisol_corgi/4.mp4",
+     "duration_s": 2.87,
+     "caption": "Hang up, hang up, okay, we did it, next!"
+    },
+    {
+     "file": "outro/cortisol_corgi/5.mp4",
+     "duration_s": 2.87,
+     "caption": "Whew, okay, that went fine, I think, who's next?"
+    },
+    {
+     "file": "outro/cortisol_corgi/6.mp4",
+     "duration_s": 2.6,
+     "caption": "Done, done, we're done, breathe, breathe, okay, bye!"
+    },
+    {
+     "file": "outro/cortisol_corgi/7.mp4",
+     "duration_s": 2.6,
+     "caption": "Okay, bye, thanks, was that okay, who's next?"
+    }
+   ]
+  }
+ }
+}

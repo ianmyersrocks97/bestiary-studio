@@ -1,0 +1,68 @@
+{
+ "schema": "bestiary.anchor_lines.v1",
+ "intro_target_s": [
+  4,
+  8
+ ],
+ "outro_target_s": [
+  2,
+  4
+ ],
+ "anchors": {
+  "swag_sniffer": {
+   "intros": [
+    "Yeah, what's up, guys? Swag Sniffer's back at it. We got {caller_display_name} on the line, yo.",
+    "Yo, what's good? We got {caller_display_name} calling in. Let's hear what they got to say.",
+    "Alright, easy does it. Next up, we got {caller_display_name} on the line. Should be a vibe, yo.",
+    "Hey, what's going on, guys. Swag Sniffer here, and we got {caller_display_name} on the line.",
+    "Yeah, so, uh, {caller_display_name} just rang in. Let's kick back and see what they're about, yo.",
+    "What's happening, guys? Pull up a chair. {caller_display_name} is on the line.",
+    "Alright, we're rolling. Got {caller_display_name} on the phone. No rush, yo.",
+    "Yo, welcome back. Swag Sniffer here. {caller_display_name} is calling in, so let's get into it.",
+    "Yeah, what's up, guys? Got a good one. {caller_display_name} is on the line, let's go.",
+    "Okay, cool, cool. Next caller up is {caller_display_name}. Let's hear them out, yo."
+   ],
+   "generic_intros": [
+    "Yeah, what's up, guys? Swag Sniffer's back at it. We got a caller on the line, yo.",
+    "Yo, what's good? Somebody's calling in. Let's hear what they got to say, yo.",
+    "Alright, alright, easy does it. We got another caller on the line. Should be a vibe, yo."
+   ],
+   "outros": [
+    "Yeah, that was a whole thing, yo.",
+    "Alright, that's a wrap, yo.",
+    "Cool, cool. Thanks for calling.",
+    "Yeah, no, that was good.",
+    "Well, that happened. Thanks, yo.",
+    "Mm, solid. Take it easy.",
+    "Alright, that's the call, yo."
+   ]
+  },
+  "cortisol_corgi": {
+   "intros": [
+    "Okay okay okay, next caller, it's {caller_display_name}, please be nice, please, everybody just be nice.",
+    "Oh no, oh no, they're calling again, it's {caller_display_name}, okay, hi, we're live, hi, here we go.",
+    "Okay, okay, deep breath, nobody panic, I have {caller_display_name} on the line, is this okay, is this okay?",
+    "Alright, hi, welcome, sorry, I'm fine, I'm totally fine, we have {caller_display_name} calling in, please stay calm.",
+    "Next caller is {caller_display_name}, I checked twice, okay three times, they're on the line, please nobody panic.",
+    "Okay so, heads up, it's {caller_display_name}, on the line, right now, I'm sweating, are you sweating, let's just begin.",
+    "Hi hi hi, quick, quick, we've got {caller_display_name} and I did not prepare, please be gentle, okay, go.",
+    "Okay, new caller, {caller_display_name}, what if it goes wrong, no, it's fine, it's fine, they're live, say hi.",
+    "Oh gosh, here they come, it's {caller_display_name}, don't make eye contact, okay, make some, okay, hello."
+   ],
+   "generic_intros": [
+    "Okay okay okay, next caller, someone's on the line, I didn't catch who, please be nice, please.",
+    "Oh no, the phone, somebody's calling in, hi, we're live, okay, here we go, everybody stay calm.",
+    "Alright, hi, welcome, sorry, new caller, on the line, right now, I'm fine, I'm totally fine, go."
+   ],
+   "outros": [
+    "And that's that call, okay, who's next, who's next?",
+    "Okay, it's over, we survived, mostly, who's next?",
+    "Thank you, bye, that was fine, that was fine, right?",
+    "Hang up, hang up, okay, we did it, next!",
+    "Whew, okay, that went fine, I think, who's next?",
+    "Done, done, we're done, breathe, breathe, okay, bye!",
+    "Okay, bye, thanks, was that okay, who's next?"
+   ]
+  }
+ }
+}
