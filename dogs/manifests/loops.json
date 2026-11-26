@@ -1,0 +1,203 @@
+{
+ "loops": [
+  {
+   "identity": "corgi",
+   "outfit": "brown robe over striped shirt",
+   "slug": "brown_robe",
+   "source": "PXL_20260820_191910187.mp4",
+   "src_start_s": 106.33,
+   "src_end_s": 109.597,
+   "duration_s": 3.267,
+   "fps": 30,
+   "seam_diff": 0.989,
+   "median_consec_diff": 1.393,
+   "seam_score": 0.71,
+   "stabilized": false,
+   "max_shake_px": 0.8,
+   "crossfade_frames": 14,
+   "files": {
+    "mp4": "C:/dogs-work/loops\\corgi\\brown_robe.mp4",
+    "proxy_720p": "C:/dogs-work/loops\\corgi\\brown_robe_720p.mp4",
+    "alpha_webm": "C:/dogs-work/loops\\corgi\\brown_robe_alpha.webm"
+   },
+   "key": {
+    "matte_x": [
+     634,
+     1452
+    ],
+    "despill": "g=min(g,max(r,b)+2)",
+    "alpha_ramp": [
+     0.038,
+     0.116
+    ],
+    "screen_ratio": 0.211
+   },
+   "notes": "gesture clip: waves a hand and pants; keyed clean, left hand beyond screen edge is cut by garbage matte; pick score 17.68"
+  },
+  {
+   "identity": "corgi",
+   "outfit": "grey tweed blazer over black shirt",
+   "slug": "grey_tweed",
+   "source": "PXL_20260820_190637556.mp4",
+   "src_start_s": 54.267,
+   "src_end_s": 57.767,
+   "duration_s": 3.5,
+   "fps": 30,
+   "seam_diff": 1.437,
+   "median_consec_diff": 1.557,
+   "seam_score": 0.92,
+   "stabilized": false,
+   "max_shake_px": 0.5,
+   "crossfade_frames": 14,
+   "files": {
+    "mp4": "C:/dogs-work/loops\\corgi\\grey_tweed.mp4",
+    "proxy_720p": "C:/dogs-work/loops\\corgi\\grey_tweed_720p.mp4",
+    "alpha_webm": "C:/dogs-work/loops\\corgi\\grey_tweed_alpha.webm"
+   },
+   "key": {
+    "matte_x": [
+     574,
+     1394
+    ],
+    "despill": "g=min(g,max(r,b)+2)",
+    "alpha_ramp": [
+     0.038,
+     0.116
+    ],
+    "screen_ratio": 0.211
+   },
+   "notes": "calm window 54.3-58.3 s of anchor; keyed clean; pick score 29.63"
+  },
+  {
+   "identity": "basset",
+   "outfit": "maroon Lakers cap",
+   "slug": "lakers_cap",
+   "source": "PXL_20260820_205632378.mp4",
+   "src_start_s": 307.93,
+   "src_end_s": 310.93,
+   "duration_s": 3.0,
+   "fps": 30,
+   "seam_diff": 1.109,
+   "median_consec_diff": 1.051,
+   "seam_score": 1.06,
+   "stabilized": false,
+   "max_shake_px": 0.48,
+   "crossfade_frames": 14,
+   "files": {
+    "mp4": "C:/dogs-work/loops\\basset\\lakers_cap.mp4",
+    "proxy_720p": "C:/dogs-work/loops\\basset\\lakers_cap_720p.mp4"
+   },
+   "notes": "calm, head down; 120 fps resampled to 30; lamp colour crossfaded; pick score 3.90"
+  },
+  {
+   "identity": "corgi",
+   "outfit": "navy jacket over light-blue shirt",
+   "slug": "navy_jacket",
+   "source": "PXL_20260820_185054441.mp4",
+   "src_start_s": 86.13,
+   "src_end_s": 89.163,
+   "duration_s": 3.033,
+   "fps": 30,
+   "seam_diff": 1.085,
+   "median_consec_diff": 0.993,
+   "seam_score": 1.09,
+   "stabilized": false,
+   "max_shake_px": 0.19,
+   "crossfade_frames": 14,
+   "files": {
+    "mp4": "C:/dogs-work/loops\\corgi\\navy_jacket.mp4",
+    "proxy_720p": "C:/dogs-work/loops\\corgi\\navy_jacket_720p.mp4",
+    "alpha_webm": "C:/dogs-work/loops\\corgi\\navy_jacket_alpha.webm"
+   },
+   "key": {
+    "matte_x": [
+     564,
+     1365
+    ],
+    "despill": "g=min(g,max(r,b)+2)",
+    "alpha_ramp": [
+     0.055,
+     0.167
+    ],
+    "screen_ratio": 0.303
+   },
+   "notes": "calm, best loop; keyed clean; pick score 4.30"
+  },
+  {
+   "identity": "corgi",
+   "outfit": "pink robe over navy pinstripe shirt",
+   "slug": "pink_robe",
+   "source": "PXL_20260820_173427071.mp4",
+   "src_start_s": 91.83,
+   "src_end_s": 94.83,
+   "duration_s": 3.0,
+   "fps": 30,
+   "seam_diff": 0.953,
+   "median_consec_diff": 0.948,
+   "seam_score": 1.01,
+   "stabilized": false,
+   "max_shake_px": 0.26,
+   "crossfade_frames": 14,
+   "files": {
+    "mp4": "C:/dogs-work/loops\\corgi\\pink_robe.mp4",
+    "proxy_720p": "C:/dogs-work/loops\\corgi\\pink_robe_720p.mp4",
+    "alpha_webm": "C:/dogs-work/loops\\corgi\\pink_robe_alpha.webm"
+   },
+   "key": {
+    "matte_x": [
+     462,
+     1284
+    ],
+    "despill": "g=min(g,max(r,b)+2)",
+    "alpha_ramp": [
+     0.015,
+     0.047
+    ],
+    "screen_ratio": 0.085
+   },
+   "notes": "camera A, weak: dog small/low behind glass desk; glass reflection of green keyed patchily; pick score 13.00"
+  },
+  {
+   "identity": "basset",
+   "outfit": "maroon sweater + orange/black trucker cap",
+   "slug": "trucker_cap",
+   "source": "PXL_20260820_203213817.mp4",
+   "src_start_s": 5.3,
+   "src_end_s": 8.3,
+   "duration_s": 3.0,
+   "fps": 30,
+   "seam_diff": 1.648,
+   "median_consec_diff": 1.375,
+   "seam_score": 1.2,
+   "stabilized": true,
+   "max_shake_px": 1.61,
+   "crossfade_frames": 14,
+   "files": {
+    "mp4": "C:/dogs-work/loops\\basset\\trucker_cap.mp4",
+    "proxy_720p": "C:/dogs-work/loops\\basset\\trucker_cap_720p.mp4"
+   },
+   "notes": "calm; lamp colour crossfaded at seam; stabilized (handheld); pick score 5.64"
+  },
+  {
+   "identity": "basset",
+   "outfit": "dark tweed + white cap",
+   "slug": "white_cap",
+   "source": "PXL_20260820_205437203.mp4",
+   "src_start_s": 39.563,
+   "src_end_s": 42.797,
+   "duration_s": 3.233,
+   "fps": 30,
+   "seam_diff": 1.871,
+   "median_consec_diff": 1.829,
+   "seam_score": 1.02,
+   "stabilized": true,
+   "max_shake_px": 3.01,
+   "crossfade_frames": 14,
+   "files": {
+    "mp4": "C:/dogs-work/loops\\basset\\white_cap.mp4",
+    "proxy_720p": "C:/dogs-work/loops\\basset\\white_cap_720p.mp4"
+   },
+   "notes": "WEAK: head lifts during loop so crossfade ghosts the head ~0.5 s; rest of anchor (47+ s) has camera pan that stabilization cannot fix; pick score 20.44"
+  }
+ ]
+}
