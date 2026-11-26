@@ -1,0 +1,1416 @@
+{
+  "schema_version": 1,
+  "coordinate_convention": "normalized full source image, top-left origin",
+  "characters": {
+    "P-001": {
+      "body_artifact_id": "9341e91c8dee11b298f1149b3c856c6c",
+      "body_sha256": "a60d2adfd044917cc44305e674260fd706abb20870a27686b0a380486db65b9f",
+      "hands": {
+        "right": [
+          0.32,
+          0.76
+        ],
+        "left": [
+          0.66,
+          0.63
+        ]
+      },
+      "body_mount": null,
+      "props": {}
+    },
+    "P-002": {
+      "body_artifact_id": "e519580b900eea966c2c001606732491",
+      "body_sha256": "9bf41a0d000c948183d2f3814b00d5e4f79f63019feee288005cb197e7903f40",
+      "hands": {
+        "right": [
+          0.12,
+          0.64
+        ],
+        "left": [
+          0.88,
+          0.64
+        ]
+      },
+      "body_mount": null,
+      "props": {}
+    },
+    "P-003": {
+      "body_artifact_id": "544b26459c2d4e75bbaf4727804eb17f",
+      "body_sha256": "191ae0a6f551a1ee774dc7592302f01676d34462647cdd4e77db2f44188d88dc",
+      "hands": {
+        "right": [
+          0.351,
+          0.685
+        ],
+        "left": [
+          0.85,
+          0.68
+        ]
+      },
+      "body_mount": null,
+      "props": {
+        "P-003-prop-01": {
+          "grip_anchor": [
+            0.5,
+            0.91
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "0b9401022c13b0ea46b46d5027bae345a04f01c1fdb561022fe8d3b1f3da7ee5"
+        },
+        "P-003-prop-02": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "palm_support",
+          "angle_degrees": 0,
+          "image_sha256": "1f036c29e64068b0146d9260dadb8d7a945cd820cc346dfcdac5bc37618af8e0"
+        },
+        "P-003-prop-03": {
+          "grip_anchor": [
+            0.25,
+            0.52
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "140ae0f3e2c228d191cb887777c7f169d091df20fe73778bc964d7abcb12492c"
+        }
+      }
+    },
+    "P-004": {
+      "body_artifact_id": "78ff57271fa04ffde4f2087e15866bc8",
+      "body_sha256": "d02d89e44d5ee25b0d48c40ef7bd5e0cf79199d8aa2dd2f012fd51764731c151",
+      "hands": {
+        "right": [
+          0.13,
+          0.8
+        ],
+        "left": [
+          0.88,
+          0.8
+        ]
+      },
+      "body_mount": null,
+      "props": {
+        "P-004-prop-01": {
+          "grip_anchor": [
+            0.2,
+            0.72
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "1908c58a442a2b74c26d722b66e2730058c3308f9a4ecdf9def9507d1e4736b5"
+        },
+        "P-004-prop-02": {
+          "grip_anchor": [
+            0.5,
+            0.37
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "e5e4bb82660dedf3df2aed8177e423ea0836c05a2b402422c4b403f4f7de5da7"
+        },
+        "P-004-prop-03": {
+          "grip_anchor": [
+            0.52,
+            0.8
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "2c295082c67af7925e1c41ab356460c1f479f5caaf04989c837456187bd82cca"
+        }
+      }
+    },
+    "P-005": {
+      "body_artifact_id": "5edb0a349a6ab898e675be9f6b5ae068",
+      "body_sha256": "ac0c61260a01cad1f6cb9c0ffca09950422f67a69ecaef7a0d7ed97c0daaa663",
+      "hands": {
+        "left": [
+          0.77,
+          0.61
+        ]
+      },
+      "body_mount": null,
+      "props": {
+        "P-005-prop-01": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "palm_support",
+          "angle_degrees": 0,
+          "image_sha256": "95d18fc70e904fcb83f67ccc3f2ff45fc3f9b0b2fa768cca4925db2547d043f0"
+        },
+        "P-005-prop-02": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "palm_support",
+          "angle_degrees": 0,
+          "image_sha256": "714f541a8a74c87035e96c872e02479eb44a10c541b9876ea0dddb5a18ef3672"
+        },
+        "P-005-prop-03": {
+          "grip_anchor": [
+            0.72,
+            0.69
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "20f61d259ba4ee5ceaeb180c3cae0e0b86b3b9572c819b1f7e1a0343a5e04f8d"
+        }
+      }
+    },
+    "P-006": {
+      "body_artifact_id": "30bc4c4a89847afe049e8b643cd143f5",
+      "body_sha256": "aaccd708c3e3d0db72e6112b2cd98f4e218e2db6d3ddb13ccf6a1e45514b2964",
+      "hands": {
+        "right": [
+          0.12,
+          0.46
+        ],
+        "left": [
+          0.91,
+          0.46
+        ]
+      },
+      "body_mount": null,
+      "props": {
+        "P-006-prop-01": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "palm_support",
+          "angle_degrees": 0,
+          "image_sha256": "f8ce5158598391a75a7a9a484558ed1834b5b1b1e3e05c16feb3990e7f356b9d"
+        },
+        "P-006-prop-02": {
+          "grip_anchor": [
+            0.53,
+            0.79
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "8084bac29030ec8d1d78c1f262f60b9178bd0ed36ac315713892660d9d3d36ab"
+        }
+      }
+    },
+    "P-007": {
+      "body_artifact_id": "e4ad2667ae0c9e3943c15cd57553dd68",
+      "body_sha256": "781277c23cc58e3f80a414962aea7ae6c4c0f0238652a774491ace494f17c71f",
+      "hands": {},
+      "body_mount": [
+        0.85,
+        0.41
+      ],
+      "props": {
+        "P-007-prop-01": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "body_mount",
+          "angle_degrees": 0,
+          "image_sha256": "86a803692142bb174c2b6b3498c5699133ecde0a61f69184442c7df9f73eddcb"
+        },
+        "P-007-prop-02": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "body_mount",
+          "angle_degrees": 0,
+          "image_sha256": "8aeddad451f0e661377e0c1da566c154da6bb769a99765567d0e847db4d7e57d"
+        },
+        "P-007-prop-03": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "body_mount",
+          "angle_degrees": 0,
+          "image_sha256": "26b7a39cb0c5bd31aaae499688c62f3b2e8df56756e846c48169a5f294c7f80c"
+        }
+      }
+    },
+    "P-008": {
+      "body_artifact_id": "1f2f3977bcf1381f3dc2b8c2b491c6a5",
+      "body_sha256": "9e7d824471d203ff4b642109c3086b68de905f0c5f30b1175ff8e124b296279d",
+      "hands": {
+        "right": [
+          0.32,
+          0.67
+        ],
+        "left": [
+          0.68,
+          0.67
+        ]
+      },
+      "body_mount": null,
+      "props": {
+        "P-008-prop-01": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "palm_support",
+          "angle_degrees": 0,
+          "image_sha256": "611aeb0dbff730d0eab18aff19fdc4dd937c894084ff3a4808c2f776072ae7f3"
+        },
+        "P-008-prop-02": {
+          "grip_anchor": [
+            0.81,
+            0.53
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "5176aa47fd64acedf1f2492b2a8917970bd08f252dc61f877fe81c8a70c65408"
+        },
+        "P-008-prop-03": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "palm_support",
+          "angle_degrees": 0,
+          "image_sha256": "e2d1afe2c09b4d9fd59bcc41593225d970616301b96461ca7efb4111db2321cb"
+        }
+      }
+    },
+    "P-009": {
+      "body_artifact_id": "dda0dd4c99530dadb9652a130ee900c6",
+      "body_sha256": "05d13bcc54ea63157ccc8c5b951ced87a08edda2a1a552fa84e11fa4758c6f33",
+      "hands": {
+        "right": [
+          0.34,
+          0.64
+        ],
+        "left": [
+          0.7,
+          0.64
+        ]
+      },
+      "body_mount": null,
+      "props": {
+        "P-009-prop-01": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "palm_support",
+          "angle_degrees": 0,
+          "image_sha256": "438449265c469efd0dd70ec6d77e257c725179aa1534dd1049800a871fb4f948"
+        },
+        "P-009-prop-02": {
+          "grip_anchor": [
+            0.52,
+            0.79
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "4b989095a9d60b9b1606e42a642f0548af45234f69b021d9705df6983868ed30"
+        }
+      }
+    },
+    "P-011": {
+      "body_artifact_id": "1c568a23d53fe0b06146058b8a6b0093",
+      "body_sha256": "f4c7b7133e6cb50fd1424675a5d51ee22fc26407f7350dadc8864fcdf5d4c882",
+      "hands": {
+        "right": [
+          0.42,
+          0.66
+        ],
+        "left": [
+          0.89,
+          0.55
+        ]
+      },
+      "body_mount": null,
+      "props": {
+        "P-011-prop-01": {
+          "grip_anchor": [
+            0.5,
+            0.62
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "b00a67ed8f8081488f28d35c09230a8508bb244f8b9bdaad10521f4d7caa457b"
+        },
+        "P-011-prop-02": {
+          "grip_anchor": [
+            0.5,
+            0.91
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "1cb180958db5f2eb58735ffb93d0b03feae9e5a6b905193d87c977e875bd4838"
+        },
+        "P-011-prop-03": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "palm_support",
+          "angle_degrees": 0,
+          "image_sha256": "6162a407c9bb944fca0db3b47f77c1f718245b45fee8ef0671ca73b2c3ae1ac3"
+        }
+      }
+    },
+    "P-016": {
+      "body_artifact_id": "d8c4504cb5b646aacff2f4eab01ab1e7",
+      "body_sha256": "d7cdb3ff2e8399419f6c4da26e93385cc28df1093fb2b5bf2d52e2fe5e065ed2",
+      "hands": {
+        "right": [
+          0.47,
+          0.69
+        ],
+        "left": [
+          0.53,
+          0.69
+        ]
+      },
+      "body_mount": null,
+      "props": {
+        "P-016-prop-01": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "palm_support",
+          "angle_degrees": 0,
+          "image_sha256": "8c7ec2b4756d89baec507d280030fe4786c6d02490a35b33182737465a98b679"
+        },
+        "P-016-prop-02": {
+          "grip_anchor": [
+            0.5,
+            0.16
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "2ab7d8fc9791084c86943590bbe10a689742117b9932a1f04c8a80559353ec7c"
+        },
+        "P-016-prop-03": {
+          "grip_anchor": [
+            0.51,
+            0.88
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "32c5e54a70a60307f131c2606ccaae078049ca6fc7149af2a3bf48fa548f405e"
+        }
+      }
+    },
+    "P-017": {
+      "body_artifact_id": "8f05146c9832107dc44544aa0de391bd",
+      "body_sha256": "88654f8049a34c4a548f9844a4f0cd69467837e2f0019b22ce8781b749a9d316",
+      "hands": {
+        "left": [
+          0.86,
+          0.43
+        ]
+      },
+      "body_mount": null,
+      "props": {
+        "P-017-prop-01": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "palm_support",
+          "angle_degrees": 0,
+          "image_sha256": "d2f4512fae90d404d024d5fbc9a472ca1e9ed95bc961e99e2d97e328754dc771"
+        },
+        "P-017-prop-02": {
+          "grip_anchor": [
+            0.5,
+            0.83
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "7680d7d3ea68c6cb1938df4a19f42183fcfad0777bdf86bc7f00b34f714f83b6"
+        },
+        "P-017-prop-03": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "palm_support",
+          "angle_degrees": 0,
+          "image_sha256": "d12a962b6cfc7d0b1907d37e57c69b3eb1f99e92db747612683f5543d87faae1"
+        }
+      }
+    },
+    "P-018": {
+      "body_artifact_id": "162116fd41f3ff14824b118b0f3f8f8b",
+      "body_sha256": "143e4bec77d167b3d7be4c365fc2735269fecf44d6cdb7f4ec625115c208d5e3",
+      "hands": {},
+      "body_mount": [
+        0.5,
+        0.2
+      ],
+      "props": {
+        "P-018-prop-01": {
+          "grip_anchor": [
+            0.5,
+            0.13
+          ],
+          "contact_kind": "body_mount",
+          "angle_degrees": 0,
+          "image_sha256": "9956a839f8acc53d661e3f84e9dae519d19991c0bfa009bfb015c2b0b9e5504c"
+        },
+        "P-018-prop-02": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "body_mount",
+          "angle_degrees": 0,
+          "image_sha256": "418f791fcdea75e16fbff258efbcf5f0f88bb20870548bffe0c7dbe325e7b814"
+        },
+        "P-018-prop-03": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "body_mount",
+          "angle_degrees": 0,
+          "image_sha256": "9a4eb9a3bcee927a3fc1d629989e5602defdd58c9bfbb2834491d2d3716bcc5a"
+        }
+      }
+    },
+    "P-019": {
+      "body_artifact_id": "203fb9c69c168e8ce48677c1088282c5",
+      "body_sha256": "320d32f87bf4cea0c88e97666b833ee65bba6173b88a7b6d512edcda6dfa4202",
+      "hands": {
+        "right": [
+          0.14,
+          0.66
+        ],
+        "left": [
+          0.79,
+          0.51
+        ]
+      },
+      "body_mount": null,
+      "props": {
+        "P-019-prop-01": {
+          "grip_anchor": [
+            0.4,
+            0.82
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "a3a7ba2e8678b6a12fd2c19a5c40f1fbec4726cbb58b0f197c99a8b06c1f1b54"
+        },
+        "P-019-prop-02": {
+          "grip_anchor": [
+            0.5,
+            0.37
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "df473e6930c14eef905468f994e9399202bd7589c093ee8a4a2303197932091a"
+        },
+        "P-019-prop-03": {
+          "grip_anchor": [
+            0.5,
+            0.1
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "6ecc6f1c468f1a02dde1e4820a3278ed43fc4b1dae847c877c301b4223b4a9c9"
+        }
+      }
+    },
+    "P-020": {
+      "body_artifact_id": "0d71eebd3b4ae74efd2f46186158122b",
+      "body_sha256": "3ac788f68c79210a39ff49b230efe2b359507d87ec5ffc26f5507be0f45b3051",
+      "hands": {
+        "left": [
+          0.84,
+          0.43
+        ]
+      },
+      "body_mount": null,
+      "props": {
+        "P-020-prop-01": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "palm_support",
+          "angle_degrees": 0,
+          "image_sha256": "5389a369314b55ab3cac0e0ebd3066c353d0b91ad5b0fa1e163f77ff2bc35a25"
+        },
+        "P-020-prop-02": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "palm_support",
+          "angle_degrees": 0,
+          "image_sha256": "816feaf86493b86a68cabb16dad6c42195351ec79b630af8dd28c7ceb829adc0"
+        }
+      }
+    },
+    "P-021": {
+      "body_artifact_id": "a33794b89fab4c357a639dca65fb528e",
+      "body_sha256": "3111abf3cfab554a457ea1382c91fdb67523446f307633d289bea02e3803b76e",
+      "hands": {
+        "left": [
+          0.84,
+          0.47
+        ]
+      },
+      "body_mount": null,
+      "props": {
+        "P-021-prop-01": {
+          "grip_anchor": [
+            0.79,
+            0.16
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "eecbab2994acd2d0d52803eb8fb681a6a0a577ca8fe99393c288095a63fd10f7"
+        },
+        "P-021-prop-02": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "palm_support",
+          "angle_degrees": 0,
+          "image_sha256": "fe183c165d4c8d9f67efe805e341dd1dedaa42b6d22d25eabfe7dab5fa9142db"
+        },
+        "P-021-prop-03": {
+          "grip_anchor": [
+            0.42,
+            0.76
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "2d686924c30ed0e4049bc34792b25af0efc74a2e9afad93a9e9e66fcc636b65b"
+        }
+      }
+    },
+    "P-022": {
+      "body_artifact_id": "de17093f3a9fbc48f122bebeba2d7835",
+      "body_sha256": "85f1defd0325e400cb93a6afa1987423c51f39f7aca8c97d1200c0b6c8df7368",
+      "hands": {
+        "right": [
+          0.37,
+          0.55
+        ],
+        "left": [
+          0.84,
+          0.7
+        ]
+      },
+      "body_mount": null,
+      "props": {
+        "P-022-prop-01": {
+          "grip_anchor": [
+            0.5,
+            0.11
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "7072a663124fd3e88aa18593c5bde1a568e0a7655bb954183087374e8327870f"
+        },
+        "P-022-prop-02": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "palm_support",
+          "angle_degrees": 0,
+          "image_sha256": "c6945051fa38f3ccd061f44f45cb30a41da158006d44d794c76b15a8e76d615f"
+        }
+      }
+    },
+    "P-023": {
+      "body_artifact_id": "cad82658892c2944a6c3fa252b8d4640",
+      "body_sha256": "bede4571ec553759ab42e187cfd20dee5b76bd97b71e49475216d862d52cca06",
+      "hands": {
+        "right": [
+          0.29,
+          0.61
+        ],
+        "left": [
+          0.71,
+          0.61
+        ]
+      },
+      "body_mount": null,
+      "props": {
+        "P-023-prop-01": {
+          "grip_anchor": [
+            0.52,
+            0.78
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "b25a0802b387a46d36a8e53756a87c0bbf3faaa80063517344b22788563b6100"
+        },
+        "P-023-prop-02": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "palm_support",
+          "angle_degrees": 0,
+          "image_sha256": "0e3f9507d74a8997a025c61abf72599e53d4b854ccbf56eabd84cbfb873384d2"
+        }
+      }
+    },
+    "P-028": {
+      "body_artifact_id": "84852263c770fe44f138df872ca34df2",
+      "body_sha256": "dd3f365248f33e99781dd368fa6ce5bd258b58c8a9c21c7ee399138eb786b25c",
+      "hands": {
+        "left": [
+          0.73,
+          0.46
+        ]
+      },
+      "body_mount": null,
+      "props": {
+        "P-028-prop-01": {
+          "grip_anchor": [
+            0.5,
+            0.11
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "a70dc23eb2fd71c52c88ad09556d5b4d968a0dab98e97efe8fc114fb40b16859"
+        },
+        "P-028-prop-02": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "palm_support",
+          "angle_degrees": 0,
+          "image_sha256": "308d9def6fa4b0ecd586bbf391b8335b3eace5612d08385365921655d417828c"
+        },
+        "P-028-prop-03": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "palm_support",
+          "angle_degrees": 0,
+          "image_sha256": "35dc9e5e70350f2762404cf62b35571828c5e363618209ea5eb983561687fc3c"
+        }
+      }
+    },
+    "P-029": {
+      "body_artifact_id": "f69d088de15063fe4b8f674f41e1e826",
+      "body_sha256": "d0f84c4ad527055e0918a3749b7b627d876eb55317f27b46b7c50ec1e828e3c4",
+      "hands": {
+        "left": [
+          0.8,
+          0.49
+        ]
+      },
+      "body_mount": null,
+      "props": {
+        "P-029-prop-01": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "palm_support",
+          "angle_degrees": 0,
+          "image_sha256": "f64646243190f9d206821de6a1f8fc68e0167cad0ceaccd3a5c2b170cd2d2ca6"
+        },
+        "P-029-prop-02": {
+          "grip_anchor": [
+            0.5,
+            0.12
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "1bd8663507107589e9895e4bd88663938f7331b67877cf00bcbc4463d26ccdc3"
+        },
+        "P-029-prop-03": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "palm_support",
+          "angle_degrees": 0,
+          "image_sha256": "e19db0a11f201e3b1e77bc30691d252bb01a8d7237ff78d9a1dcca8def45ed99"
+        }
+      }
+    },
+    "P-030": {
+      "body_artifact_id": "f760b7450ba1bec3e7cb8e79e60ef0ac",
+      "body_sha256": "7b8a9514d61ac327fc7870c3045e1e3c12c7a1ab03cbee3cac5674351a385bea",
+      "hands": {
+        "left": [
+          0.82,
+          0.53
+        ]
+      },
+      "body_mount": null,
+      "props": {
+        "P-030-prop-01": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "palm_support",
+          "angle_degrees": 0,
+          "image_sha256": "9e77a3584aeb15ceaafa9ad6c2b1108699aa4d9298d1cbc0ab7468dc8cf242e1"
+        },
+        "P-030-prop-02": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "palm_support",
+          "angle_degrees": 0,
+          "image_sha256": "243c46b007a50d910b55b73e722381f76f6f3ba4659dca934b89dc1f99aaf879"
+        },
+        "P-030-prop-03": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "palm_support",
+          "angle_degrees": 0,
+          "image_sha256": "636f9f6b43dd6edf3f07454e4e969fabb05748b202f4e6ea9fd21b743b388b32"
+        }
+      }
+    },
+    "P-038": {
+      "body_artifact_id": "e22af1ea88af9e7593fc348f649b38ec",
+      "body_sha256": "d23f6a00c7ea368bf43fa8ff5b7ccea1d06c54c0a2963a79bd08143a71a79862",
+      "hands": {
+        "right": [
+          0.23,
+          0.63
+        ],
+        "left": [
+          0.63,
+          0.4
+        ]
+      },
+      "body_mount": null,
+      "props": {
+        "P-038-prop-01": {
+          "grip_anchor": [
+            0.52,
+            0.79
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "4f05875a5da6d40ceb3a7859d379fda20e780b50f052733d69feed3b1b9433c7"
+        },
+        "P-038-prop-02": {
+          "grip_anchor": [
+            0.5,
+            0.91
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "d535892fb4b1b537925eda185483aa0c0bfd7a19f66d9031d50dc6d74ab1297f"
+        },
+        "P-038-prop-03": {
+          "grip_anchor": [
+            0.1,
+            0.5
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "8b0d6c5dfd835eed80191ff65bd67d3b295818667a16df903622923333f61b18"
+        }
+      }
+    },
+    "P-039": {
+      "body_artifact_id": "d088a697c05484a6da279718d3add1ba",
+      "body_sha256": "3df18af31e50d1074ab4c1aaeb2c740d8ccd9c56dd9ab3f6be5cfb0fae682c18",
+      "hands": {},
+      "body_mount": [
+        0.78,
+        0.17
+      ],
+      "props": {
+        "P-039-prop-01": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "body_mount",
+          "angle_degrees": 0,
+          "image_sha256": "bfc6c121af92e79c93a2a7e24d2824b190a8fcd708b2a56e63f1fa22e0d24e5d"
+        },
+        "P-039-prop-02": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "body_mount",
+          "angle_degrees": 0,
+          "image_sha256": "981724a40e0415a0307f10b0e99126a8fa37a65e177f0cbd9f5e39e60c4dd086"
+        },
+        "P-039-prop-03": {
+          "grip_anchor": [
+            0.5,
+            0.8
+          ],
+          "contact_kind": "body_mount",
+          "angle_degrees": 0,
+          "image_sha256": "45cdfbb3eb14d80fc80f4ec67f5d399111bf9791f68c987cf0ed588d3396152d"
+        }
+      }
+    },
+    "P-073": {
+      "body_artifact_id": "d9fbdc884cb66a31b3b7462b1b93c061",
+      "body_sha256": "f3a6faffb4bcc2a00074fd30286949e465819357a0d0bf2d72f28350a46ec751",
+      "hands": {
+        "right": [
+          0.29,
+          0.48
+        ],
+        "left": [
+          0.84,
+          0.5
+        ]
+      },
+      "body_mount": null,
+      "props": {
+        "P-073-prop-01": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "palm_support",
+          "angle_degrees": 0,
+          "image_sha256": "e99f1f93b3efa2d25265f0522788bf54ceb6fd9a226013e1cd94c63b8ba18965"
+        },
+        "P-073-prop-02": {
+          "grip_anchor": [
+            0.5,
+            0.91
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "49fe6caee3a2cf31520a807513320a444f13e5eee649a04da5dcc269d9970fab"
+        }
+      }
+    },
+    "P-118": {
+      "body_artifact_id": "6513ab0605f4ec059151f54b06252bef",
+      "body_sha256": "1964074f320971a2ff99383bf3eccc0246e94f1ab83abf5a9ac7fc484a8e69ef",
+      "hands": {
+        "right": [
+          0.21,
+          0.45
+        ],
+        "left": [
+          0.86,
+          0.25
+        ]
+      },
+      "body_mount": null,
+      "props": {
+        "P-118-prop-01": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "palm_support",
+          "angle_degrees": 0,
+          "image_sha256": "f3d1528f6888ba4f83497486b602052880d4fbf595da111bc3263673de8a22ba"
+        }
+      }
+    },
+    "R-001": {
+      "body_artifact_id": "3e681a13f301ea1638c04195695e526e",
+      "body_sha256": "5822d80b730d8df7d6ee221a57591897bb90abd24003c543b42312f526fc6980",
+      "hands": {
+        "right": [
+          0.5,
+          0.59
+        ],
+        "left": [
+          0.87,
+          0.51
+        ]
+      },
+      "body_mount": null,
+      "props": {
+        "R-001-prop-01": {
+          "grip_anchor": [
+            0.5,
+            0.88
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "84322afa32ba6c40b80d7f990fd3985e73ab66736847e34ff3f7d73827710dd7"
+        }
+      }
+    },
+    "R-005": {
+      "body_artifact_id": "719b0892aa9ad788c302301f42352bf5",
+      "body_sha256": "84188aec91ee804b00599565ea4890d4662be972ca9be2bf197ddc0feda6d731",
+      "hands": {
+        "right": [
+          0.49,
+          0.57
+        ],
+        "left": [
+          0.65,
+          0.57
+        ]
+      },
+      "body_mount": null,
+      "props": {
+        "R-005-prop-01": {
+          "grip_anchor": [
+            0.5,
+            0.88
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "8be532bb0e84202132ad981669fcf3f042d8c9beae3c39f6447f5f8d01e67eb8"
+        },
+        "R-005-prop-02": {
+          "grip_anchor": [
+            0.5,
+            0.91
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "3b11d61030aa9dd7fed0f15d0e1f74c4adad54319a1cc0af60f43f82aa3b0009"
+        }
+      }
+    },
+    "R-006": {
+      "body_artifact_id": "c28a8eca035a8b4445ca4c0784edc713",
+      "body_sha256": "b9a049f595dd1c549cc190e692973988bed80816daade9abdb58ee9ad6111681",
+      "hands": {
+        "right": [
+          0.19,
+          0.34
+        ],
+        "left": [
+          0.8,
+          0.31
+        ]
+      },
+      "body_mount": null,
+      "props": {
+        "R-006-prop-01": {
+          "grip_anchor": [
+            0.5,
+            0.13
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "537a79958389f82f4bfe15c89381fa7fc15d880e9360bd137fb14acdf5c6f21d"
+        },
+        "R-006-prop-02": {
+          "grip_anchor": [
+            0.5,
+            0.83
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "265a1af8e60585e4f6dadd56ea2d848f39426322dc2864be3aa086e0ba63e831"
+        },
+        "R-006-prop-03": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "palm_support",
+          "angle_degrees": 0,
+          "image_sha256": "b2c877531d77c67cde4598579145bbf675160472c0df241c788d773783ff0bab"
+        }
+      }
+    },
+    "R-007": {
+      "body_artifact_id": "0d8861f25903dc3f720b30b76973d099",
+      "body_sha256": "dd824a74b522305f1b9a89a117c7cb89c6b377e60e06e09f59f4de0eea3d2be7",
+      "hands": {
+        "left": [
+          0.7,
+          0.55
+        ]
+      },
+      "body_mount": null,
+      "props": {
+        "R-007-prop-01": {
+          "grip_anchor": [
+            0.5,
+            0.88
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "b614a586587529c92bc610947e232f9366df369634ff4d669c841e4bcec6fa8f"
+        },
+        "R-007-prop-02": {
+          "grip_anchor": [
+            0.52,
+            0.79
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "cd9ef5aa3aa4068edc60535276b6faabd4400583f0660fe4661ba747ae236372"
+        },
+        "R-007-prop-03": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "palm_support",
+          "angle_degrees": 0,
+          "image_sha256": "ce6a0cc2e5bb4e336a8cf446fa244e5150e641f86358e540ada91d3729c784e8"
+        }
+      }
+    },
+    "R-008": {
+      "body_artifact_id": "0432bffe862ac68140849def9a881e49",
+      "body_sha256": "5484d20512df0331d5cb24436770987da0b57f3772932f07ce5d6f4b3033c11b",
+      "hands": {
+        "right": [
+          0.33,
+          0.73
+        ],
+        "left": [
+          0.89,
+          0.55
+        ]
+      },
+      "body_mount": null,
+      "props": {
+        "R-008-prop-01": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "palm_support",
+          "angle_degrees": 0,
+          "image_sha256": "9635be67d53be24cadf97f0020481aaccdd36de751fbff61e750bf80fe3931f1"
+        },
+        "R-008-prop-02": {
+          "grip_anchor": [
+            0.5,
+            0.11
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "480d2b4b7263423afe10be074d5aaace64c47d5ecccb5597583763bafadc089b"
+        },
+        "R-008-prop-03": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "palm_support",
+          "angle_degrees": 0,
+          "image_sha256": "795e0205424c9d43c62166ebd3f93def0ff9e7f86e85230417992bc781392d1d"
+        }
+      }
+    },
+    "R-009": {
+      "body_artifact_id": "b64f52688656ae3710f9c81e6ae7a3e2",
+      "body_sha256": "a6861f65b5be92a7028fceacc3fe3c62c2af4377cbbd7605de0ca1405675b0bf",
+      "hands": {
+        "right": [
+          0.13,
+          0.63
+        ],
+        "left": [
+          0.86,
+          0.63
+        ]
+      },
+      "body_mount": null,
+      "props": {
+        "R-009-prop-01": {
+          "grip_anchor": [
+            0.52,
+            0.78
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "e303d6431e122b4e8772dcebf7d97cf58d55cc4795286551864a42cc91204318"
+        },
+        "R-009-prop-02": {
+          "grip_anchor": [
+            0.5,
+            0.13
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "1025a1fbe18aa987f4edf1c3006c4791ed9fc818dca7d1ed7deedf5006603972"
+        },
+        "R-009-prop-03": {
+          "grip_anchor": [
+            0.52,
+            0.78
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "8a17a0243080f5cfc3fdf4b9161396282ecc124944e5c86f0b12320e3617baec"
+        }
+      }
+    },
+    "R-010": {
+      "body_artifact_id": "cf7930b8b4c5a506b1bc27214f6aba75",
+      "body_sha256": "42f662bacc17d0874e92ee36e71adf05f68ca9cc8b5dda99bd9a9674d667d675",
+      "hands": {
+        "right": [
+          0.17,
+          0.3
+        ],
+        "left": [
+          0.83,
+          0.3
+        ]
+      },
+      "body_mount": null,
+      "props": {
+        "R-010-prop-01": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "palm_support",
+          "angle_degrees": 0,
+          "image_sha256": "683990ce539f677f6ed8efcc6fb13243a9046ff15b8ab315dedd5b03cdd75dc3"
+        },
+        "R-010-prop-02": {
+          "grip_anchor": [
+            0.5,
+            0.94
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "39d322ec0edcecfb1952ee9ae1983ece7a8c7ddb5df4288b525c1480a76c7d75"
+        },
+        "R-010-prop-03": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "palm_support",
+          "angle_degrees": 0,
+          "image_sha256": "090faf390b2bbd880841f458b8efd6597f340054d439533ef2a97a34a35b453e"
+        }
+      }
+    },
+    "R-012": {
+      "body_artifact_id": "1e996f851aba60965248f0094eecee76",
+      "body_sha256": "388a6e38738545f13bd6805d1850006b9dd2ea2f829d1008d6a710cf13356ca5",
+      "hands": {
+        "right": [
+          0.15,
+          0.6
+        ],
+        "left": [
+          0.78,
+          0.6
+        ]
+      },
+      "body_mount": null,
+      "props": {
+        "R-012-prop-01": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "palm_support",
+          "angle_degrees": 0,
+          "image_sha256": "961afbaf43c4bc4a8c27be4d8d9a7677fdf58260e837b6b1ee2cdd8496f462fb"
+        },
+        "R-012-prop-02": {
+          "grip_anchor": [
+            0.5,
+            0.12
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "4b4989c4db5f8387beb26d8780d6913c4da402f8907e38817d2ab9b2c2c89390"
+        },
+        "R-012-prop-03": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "palm_support",
+          "angle_degrees": 0,
+          "image_sha256": "d92c6e8a294110ba0493d2178ad2589aa3381ad9257c75486a4e29e8983ff131"
+        }
+      }
+    },
+    "R-014": {
+      "body_artifact_id": "26bf17edf6d4a1fecb0a66e41930b1d6",
+      "body_sha256": "38ce7715b03ebdca4155884529a1b8f8ccc0ba3529b44c8c89d52a5efa262c0e",
+      "hands": {
+        "right": [
+          0.2,
+          0.68
+        ],
+        "left": [
+          0.83,
+          0.62
+        ]
+      },
+      "body_mount": null,
+      "props": {
+        "R-014-prop-01": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "palm_support",
+          "angle_degrees": 0,
+          "image_sha256": "f8ed97a543b09b108ab29063a8aa5bbbe65224b5a96923d047a7f9b586102beb"
+        },
+        "R-014-prop-02": {
+          "grip_anchor": [
+            0.5,
+            0.12
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "a7e0a09613372cc4550cf85f96f5c8f76d5c7ebc7959eeef152398e8290bfe98"
+        },
+        "R-014-prop-03": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "palm_support",
+          "angle_degrees": 0,
+          "image_sha256": "6ef28bdc0340d5510fd937eaf36cdf963986fdc4c841b0ebffaad6e4b6d43592"
+        }
+      }
+    },
+    "R-015": {
+      "body_artifact_id": "caa9faa1750543b13cc05c54fa257fce",
+      "body_sha256": "2e09a2f7bc35332556c3f1894bf0109d72d4dfad27b683f8f87029afa50cbcaa",
+      "hands": {
+        "right": [
+          0.24,
+          0.36
+        ],
+        "left": [
+          0.77,
+          0.38
+        ]
+      },
+      "body_mount": null,
+      "props": {
+        "R-015-prop-01": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "palm_support",
+          "angle_degrees": 0,
+          "image_sha256": "9b8f036ae3fddde4a57e6dbc4bedb95a2f62ff03d2354a719aee047e2ef9b936"
+        },
+        "R-015-prop-02": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "palm_support",
+          "angle_degrees": 0,
+          "image_sha256": "0f28625df90d2f8ed71b7a61d619cbcc26ce31e0edd062af37a71c77e8bb38e8"
+        }
+      }
+    },
+    "R-016": {
+      "body_artifact_id": "64a6895c0ccc662f06373208e72b0d8b",
+      "body_sha256": "44b3e088c3c2d5d027c137ba09f8f5d6a085503fdc1cc2fd7c838054bf17734f",
+      "hands": {
+        "left": [
+          0.81,
+          0.57
+        ]
+      },
+      "body_mount": null,
+      "props": {
+        "R-016-prop-01": {
+          "grip_anchor": [
+            0.5,
+            0.62
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "72293d1005e71c37f1688e005aba67745ce65551fe9fa9c4f5302ea460710164"
+        },
+        "R-016-prop-02": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "palm_support",
+          "angle_degrees": 0,
+          "image_sha256": "7e358efe6b110b075db4b0b12bedb7ded643ea6aedca224c8914c428ff1564f3"
+        },
+        "R-016-prop-03": {
+          "grip_anchor": [
+            0.5,
+            0.98
+          ],
+          "contact_kind": "palm_support",
+          "angle_degrees": 0,
+          "image_sha256": "ed988b00306981eeac15d803592b824d6c04e3477d2e9ed2fd5f61d0062f5a49"
+        }
+      }
+    },
+    "R-019": {
+      "body_artifact_id": "7bcaa5ba28cde3c39f6605f5a952c5e7",
+      "body_sha256": "176539e4f5490822ffd30355a55827c82caaea7942f3e0e8463dff8b832fcffb",
+      "hands": {
+        "right": [
+          0.14,
+          0.47
+        ],
+        "left": [
+          0.81,
+          0.44
+        ]
+      },
+      "body_mount": null,
+      "props": {
+        "R-019-prop-01": {
+          "grip_anchor": [
+            0.5,
+            0.72
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "76e6b3663857ca058dd6422f871002bfd77b9f47b65dc4487e6592b5eb21aef2"
+        },
+        "R-019-prop-02": {
+          "grip_anchor": [
+            0.5,
+            0.1
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "590671e4825751d5b16e28fb9b1363cb0fdb0e048ce81839000346e0e5f38422"
+        },
+        "R-019-prop-03": {
+          "grip_anchor": [
+            0.5,
+            0.1
+          ],
+          "contact_kind": "hand_grip",
+          "angle_degrees": 0,
+          "image_sha256": "232e84ff61022b27acc7c94b05976c9e99fc0d98d6e13104b76680f6f1f820d0"
+        }
+      }
+    }
+  }
+}

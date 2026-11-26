@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 import json
 import io
 import tempfile
@@ -330,21 +330,26 @@ class WorkerTests(unittest.TestCase):
         self.cmd("submit_text", session_id=session, character_id=self.cid, text="first")
         self.assertTrue(started.wait(1))
         state = self.engine.director_state()
-        with self.assertRaisesRegex(RuntimeError, "generation_busy"):
-            self.cmd("submit_text", session_id=session, character_id=self.cid, text="second")
+        waiting = self.cmd("submit_text", session_id=session, character_id=self.cid, text="second")
+        self.assertEqual(waiting["reply_status"], "waiting_for_cancel")
         self.assertEqual(len(calls), 1)
         self.cmd("end", session_id=session, character_id=self.cid)
         replacement = self.engine.characters[1]["character_id"]
         attempt = self.cmd("queue", character_id=replacement)["pending_attempt_id"]
         next_session = self.cmd("answer", character_id=replacement, attempt_id=attempt)["session_id"]
-        with self.assertRaisesRegex(RuntimeError, "generation_busy"):
-            self.cmd("submit_text", session_id=next_session, character_id=replacement, text="new session")
+        waiting = self.cmd("submit_text", session_id=next_session, character_id=replacement, text="new session")
+        self.assertEqual(waiting["reply_status"], "waiting_for_cancel")
         release.set()
         for _ in range(100):
             if not self.engine.generation_running: break
             time.sleep(.01)
-        self.assertEqual(self.engine.reply_text, "")
-        self.assertEqual(self.engine.reply_status, "empty")
+        self.engine.performance.tick()
+        for _ in range(100):
+            if self.engine.reply_status == "ready": break
+            time.sleep(.01)
+        self.assertEqual(self.engine.reply_text, "late new session")
+        self.assertEqual(self.engine.reply_status, "ready")
+        self.assertEqual(calls, ["first", "new session"])
 
     def test_interruption_rejects_delayed_result(self):
         started = threading.Event(); release = threading.Event()

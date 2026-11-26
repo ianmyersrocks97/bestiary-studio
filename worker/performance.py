@@ -2,11 +2,13 @@
 from __future__ import annotations
 
 import json
+import math
 import random
 import threading
 import time
 import uuid
 from pathlib import Path
+from character_locations import CharacterLocations
 
 EMOTIONS = {"idle", "listen", "boredom", "confusion", "sadness", "anger", "fear", "surprise", "laugh", "disgust", "smug"}
 REHEARSAL_LINES = [
@@ -34,6 +36,7 @@ class Performance:
         self.e = engine
         self.data_dir = data_dir
         self.rng = random.Random()
+        self.locations = CharacterLocations(engine.root)
         self.catalog = {"characters": [], "scenes": []}
         path = engine.root / "packages" / "performance.json"
         if path.is_file() and path.stat().st_size < 1024 * 1024:
@@ -62,13 +65,55 @@ class Performance:
         self.playback_deadline = 0.0
         self.cast_bag = []
         self.scene_bag = []
+        self.scene_signature = ()
         self.line_bags = {}
+        self.pair_bag = []
+        self.pair_signature = ()
         self.job = 0
         self.worker = None
         self.forced_emotion = ""
         self.heard_host = False
         self.host_speaking = False
         self.pending_host = None
+        self.emotion_min_seconds = 4.0
+        self.emotion_max_seconds = 8.0
+        self.emotion_next_at = 0.0
+        self.reaction_until = 0.0
+        self.last_sound_reaction = float("-inf")
+        self.last_baseline_emotion = ""
+
+    def _managed(self):
+        calls = getattr(self.e, "calls", None)
+        return bool(calls and callable(getattr(calls, "managed", None)) and calls.managed())
+
+    def _emotion_tick(self, now):
+        if not self._managed() or now < self.reaction_until or now < self.emotion_next_at:
+            return
+        choices = [v for v in ("anger", "sadness", "smug", "disgust") if v != self.last_baseline_emotion]
+        self.last_baseline_emotion = self.rng.choice(choices)
+        self.e.expression = self.last_baseline_emotion
+        self.intensity = .8
+        self.emotion_next_at = now + self.rng.uniform(self.emotion_min_seconds, self.emotion_max_seconds)
+
+    def host_sound(self, body):
+        if not isinstance(body, dict) or set(body) != {"session_id", "rms", "peak", "duration_ms"}:
+            raise ValueError("invalid_sound_event")
+        for key in ("rms", "peak", "duration_ms"):
+            v = body[key]
+            if type(v) not in (int, float) or not math.isfinite(v): raise ValueError("invalid_sound_event")
+        rms, peak, duration = body["rms"], body["peak"], body["duration_ms"]
+        if not (0 <= rms <= peak <= 1 and 10 <= duration <= 2000): raise ValueError("invalid_sound_event")
+        with self.e.lock:
+            if body["session_id"] != self.e.session or not self.e.active: raise RuntimeError("stale_session")
+            now = time.monotonic()
+            if not self._managed() or peak < .65 or rms < .12 or now - self.last_sound_reaction < 3:
+                return False
+            self.e.expression = self.rng.choice(("fear", "surprise", "laugh"))
+            self.intensity = .95
+            self.reaction_until = now + 2.0
+            self.last_sound_reaction = now
+            self.emotion_next_at = self.reaction_until
+            return True
 
     def _saved_int(self, key, default, lo, hi):
         try:
@@ -84,10 +129,18 @@ class Performance:
                 "emotion": self.e.expression, "emotion_intensity": self.intensity,
                 "attention": self.attention, "ignored_beats": self.ignored, "show_beat": self.beat,
                 "quote_text": self.quote, "quote_source": self.quote_source,
-                "voice_backend": self.e.settings.get("voice_backend", "voicebox"), "host_speaking": self.host_speaking}
+                "voice_backend": self.e.settings.get("voice_backend", "voicebox"), "host_speaking": self.host_speaking,
+                "location_callers": self.locations.likely_callers(self.scene["scene_id"])}
+
+    def canonical(self, runtime_id):
+        row = self.e.by_id.get(runtime_id) or {}
+        return row.get("canonical_id") or row.get("source_sheet_id", "")
+
+    def location_candidates(self, runtime_id):
+        return self.locations.candidates(self.canonical(runtime_id), {s["scene_id"] for s in self.scenes})
 
     def configure(self, body):
-        allowed = {"enabled", "shuffle_cast", "rotate_seconds", "pause_seconds", "reaction_seconds", "scene_id", "action", "emotion", "host_speaking", "session_id"}
+        allowed = {"enabled", "shuffle_cast", "rotate_seconds", "pause_seconds", "reaction_seconds", "scene_id", "action", "emotion", "host_speaking", "session_id", "emotion_min_seconds", "emotion_max_seconds"}
         if set(body) - allowed:
             raise ValueError("invalid_performance_setting")
         for key in ("enabled", "shuffle_cast", "host_speaking"):
@@ -96,6 +149,9 @@ class Performance:
         for key, lo, hi in (("rotate_seconds", 20, 1800), ("pause_seconds", 1, 60), ("reaction_seconds", 3, 120)):
             if key in body and (type(body[key]) is not int or not lo <= body[key] <= hi):
                 raise ValueError("invalid_timing")
+        for key in ("emotion_min_seconds", "emotion_max_seconds"):
+            if key in body and (type(body[key]) not in (int, float) or not math.isfinite(body[key]) or not 1 <= body[key] <= 30): raise ValueError("invalid_timing")
+        if body.get("emotion_min_seconds", self.emotion_min_seconds) > body.get("emotion_max_seconds", self.emotion_max_seconds): raise ValueError("invalid_timing")
         if "scene_id" in body and body["scene_id"] not in {s["scene_id"] for s in self.scenes}:
             raise ValueError("unknown_scene")
         action = body.get("action", "")
@@ -111,6 +167,8 @@ class Performance:
                 if key in body:
                     setattr(self, key, body[key])
                     e.store.set_setting("show_" + key, str(body[key]).lower())
+            for key in ("emotion_min_seconds", "emotion_max_seconds"):
+                if key in body: setattr(self, key, float(body[key]))
             if "host_speaking" in body:
                 speaking = body["host_speaking"]
                 if speaking and not self.host_speaking:
@@ -121,9 +179,12 @@ class Performance:
                 self.next_at = time.monotonic() + self.reaction_seconds
             if "enabled" in body:
                 if body["enabled"]:
-                    if not e.mom_voice.available():
+                    # Start Show defaults the unconfigured rehearsal cast only.
+                    # An explicitly saved voice choice remains independent of dialogue.
+                    if not e.store.get_setting("voice_backend", ""):
+                        e.configure("voice_backend", "mom_kokoro")
+                    if e.settings["voice_backend"]=="mom_kokoro" and not e.mom_voice.available():
                         raise RuntimeError("mom_voice_unavailable")
-                    e.configure("voice_backend", "mom_kokoro")
                     e.configure("voice_rehearsal_enabled", True)
                     e.select_existing_model()
                     self.enabled = True
@@ -148,6 +209,7 @@ class Performance:
                 self.forced_emotion = body["emotion"]
                 e.expression = self.forced_emotion
                 self.intensity = .95
+                self.reaction_until = time.monotonic() + 2.0
                 self.cancel_turn()
                 self.next_at = time.monotonic()
             elif action == "beat":
@@ -165,6 +227,7 @@ class Performance:
         e.audio_duration_ms = 0
         e.program_playing = False
         e.reply_status = "interrupted"
+        e.generation_complete = True
         self.playback_deadline = 0
 
     def stop(self):
@@ -183,11 +246,59 @@ class Performance:
         return bag.pop()
 
     def next_scene(self):
-        sid = self._draw(self.scene_bag, [s["scene_id"] for s in self.scenes], self.scene["scene_id"])
+        assigned = self.location_candidates(self.e.active)
+        ids = [sid for sid, _ in assigned] if assigned else [s["scene_id"] for s in self.scenes]
+        signature = tuple(ids)
+        if signature != self.scene_signature:
+            self.scene_bag.clear()
+            self.scene_signature = signature
+        if not self.scene_bag:
+            self.scene_bag = [sid for sid in ids if sid != self.scene["scene_id"]]
+            self.rng.shuffle(self.scene_bag)
+            if not self.scene_bag:
+                self.scene_bag = [self.scene["scene_id"]]
+        sid = self.scene_bag.pop()
         self.scene = next(s for s in self.scenes if s["scene_id"] == sid)
+
+    def _pair_values(self):
+        candidates = list(self.characters) or list(self.e.by_id)
+        return [(cid, scene["scene_id"]) for cid in candidates for scene in self.scenes]
+
+    def _next_pair(self, avoid=None):
+        # Prepared mapped callers rotate fairly, and each draws from its own
+        # weighted locations. Legacy/unmapped catalogs retain pair coverage.
+        callers = list(self.characters) or list(self.e.by_id)
+        if any(self.location_candidates(cid) for cid in callers):
+            signature = ("assigned", tuple(callers))
+            if signature != self.pair_signature:
+                self.cast_bag.clear()
+                self.pair_signature = signature
+            cid = self._draw(self.cast_bag, callers, avoid[0] if avoid else None)
+            available = {s["scene_id"] for s in self.scenes}
+            sid = self.locations.choose(self.canonical(cid), available, self.rng)
+            return cid, sid or self.rng.choice(sorted(available))
+        values = self._pair_values()
+        signature = tuple(values)
+        if signature != self.pair_signature:
+            self.pair_bag = []
+            self.pair_signature = signature
+        if not self.pair_bag:
+            callers = list(dict.fromkeys(cid for cid, _ in values))
+            scenes = list(dict.fromkeys(sid for _, sid in values))
+            self.rng.shuffle(callers)
+            self.rng.shuffle(scenes)
+            self.pair_bag = [(cid, scenes[(round_no + index) % len(scenes)])
+                             for round_no in range(len(scenes)) for index, cid in enumerate(callers)]
+        eligible = [i for i, pair in enumerate(self.pair_bag)
+                    if (not avoid or pair[0] != avoid[0]) and pair != avoid]
+        if not eligible:
+            eligible = [i for i, pair in enumerate(self.pair_bag) if pair != avoid] or list(range(len(self.pair_bag)))
+        index = eligible[0]
+        return self.pair_bag.pop(index)
 
     def switch_character(self):
         e = self.e
+        was_stopped = e.motion == "stop"
         self.cancel_turn()
         self.host_speaking = False
         if e.active:
@@ -196,8 +307,8 @@ class Performance:
                 with e.store.lock:
                     e.store.db.execute("UPDATE calls SET ended_at=? WHERE call_id=?", (time.time(), old))
                     e.store.db.commit()
-        candidates = list(self.characters) or list(e.by_id)
-        cid = self._draw(self.cast_bag, candidates, e.last_ended_character)
+        old_pair = (e.active, self.scene["scene_id"]) if e.active else None
+        cid, sid = self._next_pair(old_pair)
         e.active = cid
         e.queue = [x for x in e.queue if x != cid]
         e._refresh_pending_state()
@@ -205,14 +316,14 @@ class Performance:
         e.call_id = str(uuid.uuid4())
         e.turn = e.sequence = 0
         e.call_state = "connected"
-        e.motion = "walk" if self.enabled else "idle"
+        e.motion = "stop" if was_stopped else ("walk" if self.enabled else "idle")
         e.reply_text = ""
         e.reply_status = "empty"
         e.expression = "smug"
         with e.store.lock:
             e.store.db.execute("INSERT INTO calls(call_id,character_id,started_at) VALUES(?,?,?)", (e.call_id, cid, time.time()))
             e.store.db.commit()
-        self.next_scene()
+        self.scene = next(s for s in self.scenes if s["scene_id"] == sid)
         self.ignored = self.completed_beats = 0
         self.caller_since = time.monotonic()
         self.next_at = self.caller_since
@@ -230,9 +341,9 @@ class Performance:
         if any(w in low for w in ("wrong", "liar", "fraud", "boring", "shut up", "hate")):
             emotion = "anger"
         elif any(w in low for w in ("love", "brilliant", "great", "thank", "amazing")):
-            emotion = "laugh"
+            emotion = "smug"
         elif any(w in low for w in ("cancel", "bankrupt", "arrest", "audit", "lost everything")):
-            emotion = "fear"
+            emotion = "sadness"
         elif any(w in low for w in ("gross", "disgust", "nasty")):
             emotion = "disgust"
         elif "?" in low:
@@ -246,7 +357,12 @@ class Performance:
         now = time.monotonic()
         self.completed_beats += 1
         self.last_heard_at = now
-        self.next_at = now + (self.reaction_seconds if self.completed_beats == 1 or self.heard_host else self.pause_seconds)
+        if self._managed():
+            defaults = self.e.calls.beliefs.book.get("defaults", {})
+            gap = defaults.get("speaking_gap_seconds", [.4, 1.2])
+            self.next_at = now + self.rng.uniform(float(gap[0]), float(gap[1]))
+        else:
+            self.next_at = now + (self.reaction_seconds if self.completed_beats == 1 or self.heard_host else self.pause_seconds)
         self.heard_host = False
         self.playback_deadline = 0
         self.beat = "awaiting_host"
@@ -254,13 +370,30 @@ class Performance:
     def _line(self):
         e = self.e
         c = e.by_id[e.active]
+        if self._managed() and e.calls.agenda():
+            text = e.calls.farewell() if e.calls.farewell_due else e.calls.pitch()
+            if text:
+                self.quote, self.quote_source = text, "original character belief pitch"
+                self.beat = "belief_pitch"
+                return text[:1200], e.expression
         art = self.characters.get(e.active, {})
-        saved = json.loads(e.store.get_setting("quotes:" + e.active, "[]"))
-        quotes = [q for q in saved or art.get("quotes", []) if isinstance(q, dict) and q.get("text") and q.get("source")]
-        lines = quotes or [{"text": text, "source": "Temporary sound-rich rehearsal sentence requested by Ian."} for text in REHEARSAL_LINES]
+        try:
+            saved = json.loads(e.store.get_setting("quotes:" + e.active, "[]"))
+        except (TypeError, ValueError):
+            saved = []
+        def valid(items):
+            return [q for q in items if isinstance(q, dict) and isinstance(q.get("text"), str) and q["text"].strip() and isinstance(q.get("source"), str) and q["source"].strip()]
+        quotes = valid(saved if isinstance(saved, list) else []) + valid(art.get("quotes", []))
+        rehearsal = valid(art.get("rehearsal_lines", []))
+        generic = [{"text": text, "source": "Temporary sound-rich rehearsal sentence requested by Ian."} for text in REHEARSAL_LINES]
+        lines = quotes or rehearsal or generic
         if lines:
-            bag = self.line_bags.setdefault(e.active, [])
-            index = self._draw(bag, list(range(len(lines))))
+            fingerprint = tuple((line["text"], line["source"]) for line in lines)
+            entry = self.line_bags.get(e.active)
+            if not entry or entry["fingerprint"] != fingerprint:
+                entry = {"fingerprint": fingerprint, "bag": []}
+                self.line_bags[e.active] = entry
+            index = self._draw(entry["bag"], list(range(len(lines))))
             line = lines[index]
             self.quote = line.get("text", "") if isinstance(line, dict) else str(line)
             self.quote_source = line.get("source", "original rehearsal line") if isinstance(line, dict) else "original rehearsal line"
@@ -275,12 +408,12 @@ class Performance:
             scene_line = self.rng.choice([scene_line, f"Look at {location}. {details.rstrip('.')}.", f"I came to {location} for {opportunity}."])
         if self.completed_beats == 0:
             emotion = "smug"
-            speech = " ".join(x for x in (self.quote, scene_line, "Are you with me?") if x)
+            speech = " ".join(x for x in (self.quote, scene_line) if x)
             self.beat = "arrival"
         else:
             self.ignored += 1
             self.attention = "ignored"
-            emotion = ("confusion", "boredom", "sadness", "anger", "disgust", "laugh", "fear", "smug")[(self.ignored - 1) % 8]
+            emotion = ("confusion", "boredom", "sadness", "anger", "disgust", "smug")[(self.ignored - 1) % 6]
             reactions = {
                 "confusion": "Hello? I am talking to you. Was that a response, or have you left me here?",
                 "boredom": waiting,
@@ -312,9 +445,13 @@ class Performance:
                 if session == e.session and cid == e.active:
                     e.command({"command": "submit_text", "session_id": session, "character_id": cid, "text": text})
                 return
-            if not self.enabled or e.closed or not e.active or self.host_speaking:
+            if not self.enabled or e.closed or not e.active:
                 return
             now = time.monotonic()
+            if not self.host_speaking:
+                self._emotion_tick(now)
+            if self.host_speaking:
+                return
             if e.generation_running:
                 return
             if e.audio_segment_id and e.reply_status != "heard":
@@ -339,6 +476,7 @@ class Performance:
             e.reply_status = "generating"
             e.reply_session, e.reply_turn, e.reply_sequence = e.session, e.turn, e.sequence
             e.generation_running = True
+            e.generation_complete = False
             self.job += 1
             job = self.job
             self.worker = threading.Thread(target=self._speak, args=(job, e.session, e.turn, e.sequence, e.active, text, emotion), daemon=True)
@@ -348,11 +486,12 @@ class Performance:
         e = self.e
         current = lambda: self.enabled and job == self.job and session == e.session and turn == e.turn and cid == e.active
         try:
-            audio, duration = e.mom_voice.synthesize(text, character_id=cid, emotion=emotion, is_current=current)
+            audio,duration,timing = e.synthesize_phrase(text,cid,current)
             with e.lock:
                 if not current():
                     return
-                e.publish_audio(session, turn, seq, cid, text, audio, duration)
+                e.publish_audio(session, turn, seq, cid, text, audio, duration,
+                    phoneme_timing=timing)
                 e.reply_status = "ready"
                 e.ready_voice = True
                 e.last_error = ""
@@ -366,4 +505,8 @@ class Performance:
                     self.beat = "voice_unavailable"
         finally:
             with e.lock:
+                if current():
+                    e.generation_complete = True
+                    if e.audio_segments and all(s.get("acknowledged") for s in e.audio_segments.values()) and e.reply_status!="heard":
+                        e.reply_status="heard";self.heard()
                 e.generation_running = False

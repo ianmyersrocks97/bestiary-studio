@@ -1,0 +1,17 @@
+# Call audio credits
+
+All loops were trimmed, seam-crossfaded, converted to 24 kHz mono PCM16, and normalized. Cue files were converted to 24 kHz mono PCM16. Original files and SHA-256 hashes are recorded in the package manifest.
+
+- **city** ? cori. [Public domain dedication](https://commons.wikimedia.org/wiki/File:Sunday_in_the_city_street_noise1.ogg); [source](https://commons.wikimedia.org/wiki/File:Sunday_in_the_city_street_noise1.ogg). Modified as described above; original SHA-256 `50e5eb59b296580340898f16e737f826a9fd7fef6fc45b07bb3e0318a9e58495`.
+- **cafe** ? Marble Toast. [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/); [source](https://commons.wikimedia.org/wiki/File:Cafe_ambiance.ogg). Modified as described above; original SHA-256 `6360791fdcee1f64638f0fc9abd6d2c7a1aa75fd3d2b80033170a02d025099dc`.
+- **docks** ? ivolipa, [Harbour_Seagulls_Day.WAV](https://freesound.org/people/ivolipa/sounds/328808/), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Derived from Freesound's [high-quality MP3 preview](https://cdn.freesound.org/previews/328/328808_3474310-hq.mp3) (original WAV requires account login); trimmed, crossfaded, normalized and converted to WAV. Downloaded preview SHA-256 `9885f3d6e706ae62383fe9ab6534537350837aa3d79ca8200d36f05fda3aadbd`.
+- **wind** ? Tvabutzku1234. [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/); [source](https://commons.wikimedia.org/wiki/File:Howling_wind.ogg). Modified as described above; original SHA-256 `cc585200603027ca808ab68ab4b381d1a828c55d58f010222f5ff687929d084d`.
+- **rain** ? kvgarlic. [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/); [source](https://commons.wikimedia.org/wiki/File:Light_Rain_Distant_Thunder_July_5th_2016.wav). Modified as described above; original SHA-256 `aa85a4aa26b261b8d8d9da52df3cb1c7f09aa86f5253e835ff5e15513e2451cb`.
+- **elevator** ? Kevin MacLeod. [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/); [source](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300012). Modified as described above; original SHA-256 `8c46b44e65324bc339fbbc3e770611d671f6c74a40f3ec8dd50332c082b25cc9`.
+- **connect** ? Kenney. [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/); [source](https://kenney.nl/assets/interface-sounds). Downloaded from [WAV mirror](https://github.com/Calinou/kenney-interface-sounds). Modified as described above; original SHA-256 `f9d0ef5a5c740c2ac250ac3876db9e4340669044a5bf78ae09192918db3e2ebc`.
+- **reject** ? Kenney. [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/); [source](https://kenney.nl/assets/interface-sounds). Downloaded from [WAV mirror](https://github.com/Calinou/kenney-interface-sounds). Modified as described above; original SHA-256 `3ac988f34d53623343c77060c950ee5671684eacd9bb382a32d145e011c44984`.
+- **end** ? Kenney. [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/); [source](https://kenney.nl/assets/interface-sounds). Downloaded from [WAV mirror](https://github.com/Calinou/kenney-interface-sounds). Modified as described above; original SHA-256 `423ae3dd2981045649bed82653e43f9770c2baad6da7582d004f9161ef9b0439`.
+
+?Local Forecast - Elevator? Kevin MacLeod (incompetech.com), licensed under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Full CC0 and CC BY 4.0 legal texts are in assets/bestiary/audio/licenses. The city recording?s rights holder cori grants use for any purpose without conditions, as documented on its source page.

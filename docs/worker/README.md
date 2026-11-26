@@ -15,4 +15,4 @@ Run worker tests with:
 & $py -m unittest discover -s worker/tests -v
 ```
 
-Data lives in the `--data-dir` SQLite database. No generated text enters heard history; the caller must send matching `acknowledge_playback` only after actual Program playback. The current worker deliberately has no voice playback adapter.
+Data lives in the `--data-dir` SQLite database. No generated text enters heard history; the caller must send matching `acknowledge_playback` only after actual Program playback. The performance show uses saved sourced lines first, then sourced catalog `rehearsal_lines` for that caller, and finally the shared generic articulation lines. Caller rotation shuffles every caller/location pairing before repeating a pairing; manual Next Location independently visits the full scene set. Caller changes keep an explicitly stopped motion state.

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "enabled": true,
+  "hud": true,
+  "fisheye": -0.18,
+  "fisheye_k2": 0.02,
+  "fog_max": 0.32,
+  "tint": [0.5882352941, 0.7450980392, 0.5882352941],
+  "tint_strength": 0.08,
+  "beam": 0.45,
+  "vignette": 0.65,
+  "grain": 9.0,
+  "static_noise": 5.0,
+  "seed": 11,
+  "source": "reference/apply_filters.py",
+  "order": ["full_frame_fisheye", "far_haze", "tint", "cursed_footage", "flashlight_vignette", "grain_static_scanlines", "rec_only_hud"]
+}

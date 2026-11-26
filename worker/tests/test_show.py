@@ -73,7 +73,7 @@ class ShowTests(unittest.TestCase):
         self.assertEqual(self.p.ignored, 0)
         self.assertEqual(self.e.audio_segment_id, original_segment)
         self.assertEqual(self.e.store.count_heard(self.e.active), 0)
-        expected = ["confusion", "boredom", "sadness", "anger", "disgust", "laugh", "fear", "smug"]
+        expected = ["confusion", "boredom", "sadness", "anger", "disgust", "smug", "confusion", "boredom"]
         for emotion in expected:
             self.acknowledge()
             self.speak()
@@ -93,6 +93,27 @@ class ShowTests(unittest.TestCase):
         self.assertEqual(len(set(callers)), len(self.e.characters))
         self.assertEqual(len(set(sessions)), len(self.e.characters))
         self.assertTrue(all(s.get("resource") for s in self.p.scenes))
+
+    def test_next_caller_covers_each_caller_location_pair_before_repeating(self):
+        self.p.configure({"enabled": True})
+        pairs = {(self.e.active, self.p.scene["scene_id"])}
+        total = len(self.e.characters) * len(self.p.scenes)
+        for _ in range(total - 1):
+            old = (self.e.active, self.p.scene["scene_id"])
+            self.p.configure({"action": "next_character"})
+            pair = (self.e.active, self.p.scene["scene_id"])
+            self.assertNotEqual(pair, old)
+            pairs.add(pair)
+        self.assertEqual(len(pairs), total)
+
+    def test_manual_next_location_visits_every_scene(self):
+        seen = {self.p.scene["scene_id"]}
+        for _ in range(len(self.p.scenes) - 1):
+            previous = self.p.scene["scene_id"]
+            self.p.configure({"action": "next_location"})
+            self.assertNotEqual(self.p.scene["scene_id"], previous)
+            seen.add(self.p.scene["scene_id"])
+        self.assertEqual(seen, {s["scene_id"] for s in self.p.scenes})
 
     def test_starting_show_on_an_existing_call_starts_its_rotation_clock(self):
         cid = self.e.characters[0]["character_id"]
@@ -161,6 +182,19 @@ class ShowTests(unittest.TestCase):
         self.assertTrue(self.e.audio_segment_id)
         self.assertEqual(self.e.settings["voice_backend"], "mom_kokoro")
 
+    def test_adult_context_stays_bounded_and_arrivals_have_no_forced_question(self):
+        self.p.configure({"enabled": True})
+        cid=self.e.active
+        self.e.store.save_context(cid,self.e.by_id[cid]["persona"],"saved memory "*1000,"episode "*1000)
+        for i in range(12): self.e.store.heard("fixture",cid,i,i,"old heard line "+str(i)+" x"*1000)
+        context=self.e._dialogue_context(cid)
+        self.assertLessEqual(len(context),6000)
+        self.assertIn("uncensored profanity",context)
+        self.assertIn("specific beliefs conflict",context)
+        self.assertIn(self.e.by_id[cid]["name"],context)
+        self.assertNotIn("old heard line 0 ",context)
+        self.assertNotIn("Are you with me?",self.p._line()[0])
+
     def test_user_quote_provenance_is_kept_and_used(self):
         self.p.configure({"enabled": True})
         self.e.store.set_setting("quotes:" + self.e.active, '[{"text":"A verified character saying.","source":"Ian supplied script"}]')
@@ -170,12 +204,31 @@ class ShowTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.p.configure({"action": "emotion", "emotion": "not-allowlisted"})
 
+    def test_catalog_rehearsal_lines_include_source_and_changed_bank_resets_safely(self):
+        self.p.configure({"enabled": True})
+        art = self.p.characters[self.e.active]
+        art["quotes"] = []
+        art["rehearsal_lines"] = [{"text": "Character-specific line.", "source": "Reviewed rehearsal catalog"}]
+        self.p._line()
+        self.assertEqual(self.p.quote, "Character-specific line.")
+        self.assertEqual(self.p.quote_source, "Reviewed rehearsal catalog")
+        self.e.store.set_setting("quotes:" + self.e.active, '[{"text":"New sourced line.","source":"Host supplied"}]')
+        self.p._line()
+        self.assertEqual(self.p.quote, "New sourced line.")
+        self.assertEqual(self.p.quote_source, "Host supplied")
+
     def test_manual_caller_change_during_host_speech_cannot_stall_show(self):
         self.p.configure({"enabled": True})
         self.p.configure({"host_speaking": True, "session_id": self.e.session})
         self.p.configure({"action": "next_character"})
         self.assertFalse(self.p.host_speaking)
         self.speak()
+
+    def test_caller_change_preserves_explicit_stop_motion(self):
+        self.p.configure({"enabled": True})
+        self.e.motion = "stop"
+        self.p.configure({"action": "next_character"})
+        self.assertEqual(self.e.motion, "stop")
 
     def test_explicit_scene_change_cancels_a_queued_host_answer(self):
         self.p.configure({"enabled": True})

@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "default": "city",
+  "rules": [
+    {
+      "id": "cafe",
+      "keywords": [
+        "cafe",
+        "caf\u00e9",
+        "coffee",
+        "restaurant"
+      ]
+    },
+    {
+      "id": "docks",
+      "keywords": [
+        "dock",
+        "harbor",
+        "harbour",
+        "port",
+        "waterfront"
+      ]
+    },
+    {
+      "id": "rain",
+      "keywords": [
+        "rain",
+        "storm"
+      ]
+    },
+    {
+      "id": "wind",
+      "keywords": [
+        "wind",
+        "rooftop"
+      ]
+    },
+    {
+      "id": "elevator",
+      "keywords": [
+        "elevator",
+        "lift",
+        "lobby"
+      ]
+    },
+    {
+      "id": "city",
+      "keywords": [
+        "city",
+        "street",
+        "urban"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "city",
+      "path": "assets/bestiary/audio/processed/city.wav",
+      "volume": 0.1,
+      "duck_volume": 0.025,
+      "loop": true,
+      "creator": "cori",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sunday_in_the_city_street_noise1.ogg",
+      "license": "Public domain dedication",
+      "original": "assets/bestiary/audio/original/city.ogg",
+      "original_sha256": "50e5eb59b296580340898f16e737f826a9fd7fef6fc45b07bb3e0318a9e58495",
+      "sha256": "8aadd84c2f45e752d2b01416debcb9addefdf8b2da4e8081cf0d8b0caf145070",
+      "download_url": "https://commons.wikimedia.org/wiki/File:Sunday_in_the_city_street_noise1.ogg",
+      "processing": "First 21 seconds, mono 24 kHz PCM16, 1 second seam overlap, normalized to -28 dBFS RMS subject to -10.2 dBFS peak ceiling."
+    },
+    {
+      "id": "cafe",
+      "path": "assets/bestiary/audio/processed/cafe.wav",
+      "volume": 0.1,
+      "duck_volume": 0.025,
+      "loop": true,
+      "creator": "Marble Toast",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cafe_ambiance.ogg",
+      "license": "CC0-1.0",
+      "original": "assets/bestiary/audio/original/cafe.ogg",
+      "original_sha256": "6360791fdcee1f64638f0fc9abd6d2c7a1aa75fd3d2b80033170a02d025099dc",
+      "sha256": "aa3aebc50a5934c8c1318030f750a615b3ff0998f8d58397fe2265d0bd8e5812",
+      "download_url": "https://commons.wikimedia.org/wiki/File:Cafe_ambiance.ogg",
+      "processing": "First 21 seconds, mono 24 kHz PCM16, 1 second seam overlap, normalized to -28 dBFS RMS subject to -10.2 dBFS peak ceiling."
+    },
+    {
+      "id": "docks",
+      "path": "assets/bestiary/audio/processed/docks.wav",
+      "volume": 0.1,
+      "duck_volume": 0.025,
+      "loop": true,
+      "creator": "ivolipa",
+      "source_url": "https://freesound.org/people/ivolipa/sounds/328808/",
+      "license": "CC0-1.0",
+      "original": "assets/bestiary/audio/original/docks_harbour_preview.mp3",
+      "original_sha256": "9885f3d6e706ae62383fe9ab6534537350837aa3d79ca8200d36f05fda3aadbd",
+      "sha256": "c13ef2dc590b849168900c140f51937b6f1342ca1cbee68e47e83f91c2628f9b",
+      "download_url": "https://cdn.freesound.org/previews/328/328808_3474310-hq.mp3",
+      "processing": "First 21 seconds, mono 24 kHz PCM16, 1 second seam overlap, normalized to -28 dBFS RMS subject to -10.2 dBFS peak ceiling."
+    },
+    {
+      "id": "wind",
+      "path": "assets/bestiary/audio/processed/wind.wav",
+      "volume": 0.1,
+      "duck_volume": 0.025,
+      "loop": true,
+      "creator": "Tvabutzku1234",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Howling_wind.ogg",
+      "license": "CC0-1.0",
+      "original": "assets/bestiary/audio/original/wind.ogg",
+      "original_sha256": "cc585200603027ca808ab68ab4b381d1a828c55d58f010222f5ff687929d084d",
+      "sha256": "945d57b3ad21f0baa31d5e632f28ce9a30c73cf5821cf698cd25b979a9eb7587",
+      "download_url": "https://commons.wikimedia.org/wiki/File:Howling_wind.ogg",
+      "processing": "First 21 seconds, mono 24 kHz PCM16, 1 second seam overlap, normalized to -28 dBFS RMS subject to -10.2 dBFS peak ceiling."
+    },
+    {
+      "id": "rain",
+      "path": "assets/bestiary/audio/processed/rain.wav",
+      "volume": 0.1,
+      "duck_volume": 0.025,
+      "loop": true,
+      "creator": "kvgarlic",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Light_Rain_Distant_Thunder_July_5th_2016.wav",
+      "license": "CC0-1.0",
+      "original": "assets/bestiary/audio/original/rain.wav",
+      "original_sha256": "aa85a4aa26b261b8d8d9da52df3cb1c7f09aa86f5253e835ff5e15513e2451cb",
+      "sha256": "7cbbe0bc56980f507d3316da1743380e20fd90b7841a7686098deea5f3ca92ea",
+      "download_url": "https://commons.wikimedia.org/wiki/File:Light_Rain_Distant_Thunder_July_5th_2016.wav",
+      "processing": "First 21 seconds, mono 24 kHz PCM16, 1 second seam overlap, normalized to -28 dBFS RMS subject to -10.2 dBFS peak ceiling."
+    },
+    {
+      "id": "elevator",
+      "path": "assets/bestiary/audio/processed/elevator.wav",
+      "volume": 0.1,
+      "duck_volume": 0.025,
+      "loop": true,
+      "creator": "Kevin MacLeod",
+      "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300012",
+      "license": "CC-BY-4.0",
+      "original": "assets/bestiary/audio/original/elevator.mp3",
+      "original_sha256": "8c46b44e65324bc339fbbc3e770611d671f6c74a40f3ec8dd50332c082b25cc9",
+      "sha256": "bbd3843bbcacce05e8d809ca4e4f4376948b3aec5330fe507fb52d953f9b81e9",
+      "download_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300012",
+      "processing": "First 21 seconds, mono 24 kHz PCM16, 1 second seam overlap, normalized to -28 dBFS RMS subject to -10.2 dBFS peak ceiling."
+    },
+    {
+      "id": "connect",
+      "path": "assets/bestiary/audio/processed/connect.wav",
+      "volume": 0.1,
+      "loop": false,
+      "creator": "Kenney",
+      "source_url": "https://kenney.nl/assets/interface-sounds",
+      "download_url": "https://github.com/Calinou/kenney-interface-sounds",
+      "license": "CC0-1.0",
+      "original": "assets/bestiary/audio/original/kenney_confirmation_001.wav",
+      "original_sha256": "f9d0ef5a5c740c2ac250ac3876db9e4340669044a5bf78ae09192918db3e2ebc",
+      "sha256": "3442858e34dcb64004855b2b141dd41543966e471592851eb05f93f0077f5393",
+      "processing": "Converted mirror WAV to mono PCM16 24 kHz."
+    },
+    {
+      "id": "reject",
+      "path": "assets/bestiary/audio/processed/reject.wav",
+      "volume": 0.1,
+      "loop": false,
+      "creator": "Kenney",
+      "source_url": "https://kenney.nl/assets/interface-sounds",
+      "download_url": "https://github.com/Calinou/kenney-interface-sounds",
+      "license": "CC0-1.0",
+      "original": "assets/bestiary/audio/original/kenney_error_004.wav",
+      "original_sha256": "3ac988f34d53623343c77060c950ee5671684eacd9bb382a32d145e011c44984",
+      "sha256": "dce5a688b0ae93249c4aba3feca54c01fb1867502925a218b745585930343f24",
+      "processing": "Converted mirror WAV to mono PCM16 24 kHz."
+    },
+    {
+      "id": "end",
+      "path": "assets/bestiary/audio/processed/end.wav",
+      "volume": 0.1,
+      "loop": false,
+      "creator": "Kenney",
+      "source_url": "https://kenney.nl/assets/interface-sounds",
+      "download_url": "https://github.com/Calinou/kenney-interface-sounds",
+      "license": "CC0-1.0",
+      "original": "assets/bestiary/audio/original/kenney_close_001.wav",
+      "original_sha256": "423ae3dd2981045649bed82653e43f9770c2baad6da7582d004f9161ef9b0439",
+      "sha256": "466fafc4a318bbb61325cbaba756ac645956bbe9845e06357e94bf3c22416d0d",
+      "processing": "Converted mirror WAV to mono PCM16 24 kHz."
+    }
+  ],
+  "cues": [
+    "connect",
+    "reject",
+    "end"
+  ]
+}

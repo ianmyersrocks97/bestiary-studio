@@ -1,0 +1,915 @@
+{
+  "schema_version": 1,
+  "projection": "single_perspective_painted_planes",
+  "art_view_limit": "Front views only. No mirrored art or invented top, underside or back views.",
+  "defaults": {
+    "camera_mode": "selfie",
+    "movement_mode": "pacing",
+    "deformation_kind": "humanoid",
+    "face_anchor": [
+      0.5,
+      0.35
+    ],
+    "face_safe_rect": [
+      0.28,
+      0.22,
+      0.44,
+      0.28
+    ],
+    "normal_distance": 5,
+    "fov": 42,
+    "max_yaw": 6,
+    "max_pitch": 5,
+    "listening_pitch_degrees": 28,
+    "roll_degrees": 2,
+    "deformation": 0.025,
+    "route_half_length": 0.7,
+    "route_speed": 0.32,
+    "overscan_x": 1.65,
+    "overscan_y": 1.6,
+    "background_scale": 0.75,
+    "depth_blur": 8,
+    "supports_turn": false
+  },
+  "profiles": [
+    {
+      "kind": "humanoid",
+      "calibration": {
+        "camera_mode": "selfie",
+        "movement_mode": "pacing",
+        "deformation_kind": "humanoid",
+        "deformation": 0.025
+      }
+    },
+    {
+      "kind": "beak",
+      "calibration": {
+        "camera_mode": "selfie",
+        "movement_mode": "pacing",
+        "deformation_kind": "beak",
+        "deformation": 0.012,
+        "max_yaw": 4,
+        "max_pitch": 3
+      }
+    },
+    {
+      "kind": "monitor",
+      "calibration": {
+        "camera_mode": "selfie",
+        "movement_mode": "standing",
+        "deformation_kind": "monitor",
+        "deformation": 0.008,
+        "max_yaw": 3,
+        "max_pitch": 3
+      }
+    },
+    {
+      "kind": "nonhuman",
+      "calibration": {
+        "camera_mode": "selfie",
+        "movement_mode": "pacing",
+        "deformation_kind": "nonhuman",
+        "deformation": 0.016,
+        "max_yaw": 4,
+        "max_pitch": 3
+      }
+    }
+  ],
+  "characters": [
+    {
+      "canonical_id": "P-076",
+      "kind": "beak"
+    },
+    {
+      "canonical_id": "P-003",
+      "full_face_rect": [
+        0.6876876876876877,
+        0.2618384401114206,
+        0.13813813813813813,
+        0.22841225626740946
+      ],
+      "full_face_artifact_id": "544b26459c2d4e75bbaf4727804eb17f",
+      "full_face_provenance": "source speaking-area center, opaque crop with 5% guard where possible; source alpha audited separately",
+      "mouth_target": [
+        0.7147147147147147,
+        0.3398328690807799,
+        0.15315315315315314,
+        0.09192200557103064
+      ],
+      "facial_bounds": [
+        0.5555555555555556,
+        0.17270194986072424,
+        0.31231231231231227,
+        0.2590529247910863
+      ]
+    },
+    {
+      "canonical_id": "P-004",
+      "full_face_rect": [
+        0.4606741573033708,
+        0.4195906432748538,
+        0.30711610486891383,
+        0.4239766081871345
+      ],
+      "full_face_artifact_id": "78ff57271fa04ffde4f2087e15866bc8",
+      "full_face_provenance": "source speaking-area center, opaque crop with 5% guard where possible; source alpha audited separately",
+      "mouth_target": [
+        0.5655430711610487,
+        0.5497076023391813,
+        0.24719101123595505,
+        0.1023391812865497
+      ],
+      "facial_bounds": [
+        0.352059925093633,
+        0.35964912280701755,
+        0.46067415730337075,
+        0.29239766081871343
+      ],
+      "mouth_target_note": "No distinct mouth; use nose/speaking area."
+    },
+    {
+      "canonical_id": "P-005",
+      "full_face_rect": [
+        0.3893129770992366,
+        0.38513513513513514,
+        0.33587786259541985,
+        0.5337837837837838
+      ],
+      "full_face_artifact_id": "5edb0a349a6ab898e675be9f6b5ae068",
+      "full_face_provenance": "source speaking-area center, opaque crop with 5% guard where possible; source alpha audited separately",
+      "mouth_target": [
+        0.48091603053435117,
+        0.49324324324324326,
+        0.2748091603053435,
+        0.1554054054054054
+      ],
+      "facial_bounds": [
+        0.4732824427480916,
+        0.2972972972972973,
+        0.2824427480916031,
+        0.35135135135135137
+      ],
+      "mouth_target_note": "No distinct mouth; use moustache/speaking area."
+    },
+    {
+      "canonical_id": "P-006",
+      "full_face_rect": [
+        0.352112676056338,
+        0.20414201183431951,
+        0.3427230046948357,
+        0.38461538461538464
+      ],
+      "full_face_artifact_id": "30bc4c4a89847afe049e8b643cd143f5",
+      "full_face_provenance": "source speaking-area center, opaque crop with 5% guard where possible; source alpha audited separately",
+      "mouth_target": [
+        0.40375586854460094,
+        0.3727810650887574,
+        0.27699530516431925,
+        0.10059171597633136
+      ],
+      "facial_bounds": [
+        0.3380281690140845,
+        0.23372781065088757,
+        0.3896713615023474,
+        0.2396449704142012
+      ]
+    },
+    {
+      "canonical_id": "P-007",
+      "full_face_rect": [
+        0.40061162079510704,
+        0.2433234421364985,
+        0.3547400611620795,
+        0.6112759643916914
+      ],
+      "full_face_artifact_id": "e4ad2667ae0c9e3943c15cd57553dd68",
+      "full_face_provenance": "source speaking-area center, opaque crop with 5% guard where possible; source alpha audited separately",
+      "mouth_target": [
+        0.41896024464831805,
+        0.5459940652818991,
+        0.327217125382263,
+        0.08605341246290801
+      ],
+      "facial_bounds": [
+        0.3425076452599388,
+        0.3857566765578635,
+        0.4648318042813455,
+        0.24629080118694358
+      ],
+      "mouth_target_note": "No distinct mouth; use marked speaking area."
+    },
+    {
+      "canonical_id": "P-008",
+      "full_face_rect": [
+        0.33544303797468356,
+        0.2462686567164179,
+        0.35443037974683544,
+        0.373134328358209
+      ],
+      "full_face_artifact_id": "1f2f3977bcf1381f3dc2b8c2b491c6a5",
+      "full_face_provenance": "source speaking-area center, opaque crop with 5% guard where possible; source alpha audited separately",
+      "mouth_target": [
+        0.45569620253164556,
+        0.41044776119402987,
+        0.2911392405063291,
+        0.11194029850746269
+      ],
+      "facial_bounds": [
+        0.35443037974683544,
+        0.22388059701492538,
+        0.45569620253164556,
+        0.29850746268656725
+      ]
+    },
+    {
+      "canonical_id": "P-009",
+      "full_face_rect": [
+        0.4253472222222222,
+        0.16909620991253643,
+        0.3229166666666667,
+        0.4839650145772595
+      ],
+      "full_face_artifact_id": "dda0dd4c99530dadb9652a130ee900c6",
+      "full_face_provenance": "source speaking-area center, opaque crop with 5% guard where possible; source alpha audited separately",
+      "mouth_target": [
+        0.4965277777777778,
+        0.31486880466472306,
+        0.3402777777777778,
+        0.1924198250728863
+      ],
+      "facial_bounds": [
+        0.4513888888888889,
+        0.12536443148688048,
+        0.4270833333333333,
+        0.3819241982507289
+      ]
+    },
+    {
+      "canonical_id": "P-011",
+      "full_face_rect": [
+        0.5989473684210527,
+        0.2852975495915986,
+        0.12842105263157894,
+        0.12602100350058343
+      ],
+      "full_face_artifact_id": "1c568a23d53fe0b06146058b8a6b0093",
+      "full_face_provenance": "source speaking-area center, opaque crop with 5% guard where possible; source alpha audited separately",
+      "mouth_target": [
+        0.5894736842105263,
+        0.352392065344224,
+        0.19789473684210526,
+        0.05484247374562427
+      ],
+      "facial_bounds": [
+        0.4378947368421053,
+        0.20536756126021002,
+        0.38736842105263153,
+        0.20186697782963828
+      ]
+    },
+    {
+      "canonical_id": "P-016",
+      "full_face_rect": [
+        0.2791005291005291,
+        0.34393491124260356,
+        0.455026455026455,
+        0.4526627218934911
+      ],
+      "full_face_artifact_id": "d8c4504cb5b646aacff2f4eab01ab1e7",
+      "full_face_provenance": "source speaking-area center, opaque crop with 5% guard where possible; source alpha audited separately",
+      "mouth_target": [
+        0.1931216931216931,
+        0.4541420118343195,
+        0.6296296296296297,
+        0.051775147928994084
+      ],
+      "facial_bounds": [
+        0.1931216931216931,
+        0.3076923076923077,
+        0.6296296296296297,
+        0.19822485207100593
+      ]
+    },
+    {
+      "canonical_id": "P-017",
+      "full_face_rect": [
+        0.3723958333333333,
+        0.25078125,
+        0.3229166666666667,
+        0.3453125
+      ],
+      "full_face_artifact_id": "8f05146c9832107dc44544aa0de391bd",
+      "full_face_provenance": "source speaking-area center, opaque crop with 5% guard where possible; source alpha audited separately",
+      "mouth_target": [
+        0.5338541666666666,
+        0.403125,
+        0.1484375,
+        0.05
+      ],
+      "facial_bounds": [
+        0.4609375,
+        0.21875,
+        0.25520833333333326,
+        0.234375
+      ]
+    },
+    {
+      "canonical_id": "P-018",
+      "full_face_rect": [
+        0.5828651685393258,
+        0.36555891238670696,
+        0.1797752808988764,
+        0.17220543806646527
+      ],
+      "full_face_artifact_id": "162116fd41f3ff14824b118b0f3f8f8b",
+      "full_face_provenance": "source speaking-area center, opaque crop with 5% guard where possible; source alpha audited separately",
+      "mouth_target": [
+        0.6629213483146067,
+        0.44410876132930516,
+        0.10955056179775281,
+        0.03474320241691843
+      ],
+      "facial_bounds": [
+        0.4606741573033708,
+        0.283987915407855,
+        0.3146067415730336,
+        0.19486404833836857
+      ]
+    },
+    {
+      "canonical_id": "P-019",
+      "full_face_rect": [
+        0.3402439024390244,
+        0.19109461966604824,
+        0.22439024390243903,
+        0.30241187384044527
+      ],
+      "full_face_artifact_id": "203fb9c69c168e8ce48677c1088282c5",
+      "full_face_provenance": "source speaking-area center, opaque crop with 5% guard where possible; source alpha audited separately",
+      "mouth_target": [
+        0.36341463414634145,
+        0.3246753246753247,
+        0.18048780487804877,
+        0.04823747680890538
+      ],
+      "facial_bounds": [
+        0.25609756097560976,
+        0.17625231910946196,
+        0.3804878048780488,
+        0.1966604823747681
+      ]
+    },
+    {
+      "canonical_id": "P-020",
+      "full_face_rect": [
+        0.24030172413793102,
+        0.21959026888604352,
+        0.3706896551724138,
+        0.39180537772087065
+      ],
+      "full_face_artifact_id": "0d71eebd3b4ae74efd2f46186158122b",
+      "full_face_provenance": "source speaking-area center, opaque crop with 5% guard where possible; source alpha audited separately",
+      "mouth_target": [
+        0.27586206896551724,
+        0.38028169014084506,
+        0.2995689655172414,
+        0.13316261203585147
+      ],
+      "facial_bounds": [
+        0.27586206896551724,
+        0.2573623559539053,
+        0.3448275862068966,
+        0.2560819462227913
+      ]
+    },
+    {
+      "canonical_id": "P-021",
+      "full_face_rect": [
+        0.33088235294117646,
+        0.3263888888888889,
+        0.2735294117647059,
+        0.38425925925925924
+      ],
+      "full_face_artifact_id": "a33794b89fab4c357a639dca65fb528e",
+      "full_face_provenance": "source speaking-area center, opaque crop with 5% guard where possible; source alpha audited separately",
+      "mouth_target": [
+        0.2852941176470588,
+        0.40046296296296297,
+        0.35294117647058826,
+        0.16203703703703703
+      ],
+      "facial_bounds": [
+        0.2852941176470588,
+        0.2337962962962963,
+        0.3529411764705882,
+        0.3287037037037037
+      ]
+    },
+    {
+      "canonical_id": "P-022",
+      "full_face_rect": [
+        0.38472622478386165,
+        0.292,
+        0.3804034582132565,
+        0.47
+      ],
+      "full_face_artifact_id": "de17093f3a9fbc48f122bebeba2d7835",
+      "full_face_provenance": "source speaking-area center, opaque crop with 5% guard where possible; source alpha audited separately",
+      "mouth_target": [
+        0.4207492795389049,
+        0.44,
+        0.30835734870317005,
+        0.108
+      ],
+      "facial_bounds": [
+        0.4207492795389049,
+        0.312,
+        0.3400576368876081,
+        0.23600000000000004
+      ]
+    },
+    {
+      "canonical_id": "P-023",
+      "full_face_rect": [
+        0.5509915014164306,
+        0.17237687366167023,
+        0.1643059490084986,
+        0.22055674518201285
+      ],
+      "full_face_artifact_id": "cad82658892c2944a6c3fa252b8d4640",
+      "full_face_provenance": "source speaking-area center, opaque crop with 5% guard where possible; source alpha audited separately",
+      "mouth_target": [
+        0.5779036827195467,
+        0.27194860813704497,
+        0.11331444759206799,
+        0.057815845824411134
+      ],
+      "facial_bounds": [
+        0.4475920679886686,
+        0.1670235546038544,
+        0.3229461756373937,
+        0.1627408993576017
+      ]
+    },
+    {
+      "canonical_id": "P-028",
+      "full_face_rect": [
+        0.4312169312169312,
+        0.140625,
+        0.1984126984126984,
+        0.2791666666666667
+      ],
+      "full_face_artifact_id": "84852263c770fe44f138df872ca34df2",
+      "full_face_provenance": "source speaking-area center, opaque crop with 5% guard where possible; source alpha audited separately",
+      "mouth_target": [
+        0.42592592592592593,
+        0.27708333333333335,
+        0.26455026455026454,
+        0.08958333333333333
+      ],
+      "facial_bounds": [
+        0.3941798941798942,
+        0.12708333333333333,
+        0.2962962962962963,
+        0.23958333333333337
+      ]
+    },
+    {
+      "canonical_id": "P-030",
+      "full_face_rect": [
+        0.21455223880597016,
+        0.1876355748373102,
+        0.3619402985074627,
+        0.37310195227765725
+      ],
+      "full_face_artifact_id": "f760b7450ba1bec3e7cb8e79e60ef0ac",
+      "full_face_provenance": "source speaking-area center, opaque crop with 5% guard where possible; source alpha audited separately",
+      "mouth_target": [
+        0.23507462686567165,
+        0.368763557483731,
+        0.19029850746268656,
+        0.07158351409978309
+      ],
+      "facial_bounds": [
+        0.13805970149253732,
+        0.17787418655097614,
+        0.30597014925373134,
+        0.26247288503253796
+      ],
+      "mouth_target_note": "No distinct mouth; use marked speaking area."
+    },
+    {
+      "canonical_id": "P-038",
+      "full_face_rect": [
+        0.37198795180722893,
+        0.16902654867256636,
+        0.1746987951807229,
+        0.184070796460177
+      ],
+      "full_face_artifact_id": "e22af1ea88af9e7593fc348f649b38ec",
+      "full_face_provenance": "source speaking-area center, opaque crop with 5% guard where possible; source alpha audited separately",
+      "mouth_target": [
+        0.39759036144578314,
+        0.25486725663716814,
+        0.21084337349397592,
+        0.10265486725663717
+      ],
+      "facial_bounds": [
+        0.39156626506024095,
+        0.11858407079646018,
+        0.2168674698795181,
+        0.23893805309734517
+      ]
+    },
+    {
+      "canonical_id": "P-039",
+      "full_face_rect": [
+        0.3560606060606061,
+        0.29475982532751094,
+        0.2878787878787879,
+        0.4410480349344978
+      ],
+      "full_face_artifact_id": "d088a697c05484a6da279718d3add1ba",
+      "full_face_provenance": "source speaking-area center, opaque crop with 5% guard where possible; source alpha audited separately",
+      "mouth_target": [
+        0.3838383838383838,
+        0.5152838427947598,
+        0.23232323232323232,
+        0.07423580786026202
+      ],
+      "facial_bounds": [
+        0.3484848484848485,
+        0.3624454148471616,
+        0.41414141414141414,
+        0.22707423580786018
+      ],
+      "mouth_target_note": "No distinct mouth; use marked speaking area."
+    },
+    {
+      "canonical_id": "P-073",
+      "full_face_rect": [
+        0.4383561643835616,
+        0.1921443736730361,
+        0.33424657534246577,
+        0.4585987261146497
+      ],
+      "full_face_artifact_id": "d9fbdc884cb66a31b3b7462b1b93c061",
+      "full_face_provenance": "source speaking-area center, opaque crop with 5% guard where possible; source alpha audited separately",
+      "mouth_target": [
+        0.4712328767123288,
+        0.42462845010615713,
+        0.2684931506849315,
+        0.06794055201698514
+      ],
+      "facial_bounds": [
+        0.4575342465753425,
+        0.31422505307855625,
+        0.28219178082191787,
+        0.178343949044586
+      ]
+    },
+    {
+      "canonical_id": "P-118",
+      "full_face_rect": [
+        0.47360248447204967,
+        0.04603580562659847,
+        0.2111801242236025,
+        0.3069053708439898
+      ],
+      "full_face_artifact_id": "6513ab0605f4ec059151f54b06252bef",
+      "full_face_provenance": "source speaking-area center, opaque crop with 5% guard where possible; source alpha audited separately",
+      "mouth_target": [
+        0.5062111801242236,
+        0.14578005115089515,
+        0.14596273291925466,
+        0.12276214833759591
+      ],
+      "facial_bounds": [
+        0.3944099378881988,
+        0.03836317135549872,
+        0.2577639751552795,
+        0.23017902813299235
+      ]
+    },
+    {
+      "canonical_id": "R-001",
+      "full_face_rect": [
+        0.4679633867276888,
+        0.317351598173516,
+        0.2242562929061785,
+        0.2648401826484018
+      ],
+      "full_face_artifact_id": "3e681a13f301ea1638c04195695e526e",
+      "full_face_provenance": "source speaking-area center, opaque crop with 5% guard where possible; source alpha audited separately",
+      "mouth_target": [
+        0.5263157894736842,
+        0.4018264840182648,
+        0.13501144164759726,
+        0.0989345509893455
+      ],
+      "facial_bounds": [
+        0.4897025171624714,
+        0.2907153729071537,
+        0.22425629290617843,
+        0.21004566210045666
+      ]
+    },
+    {
+      "canonical_id": "R-005",
+      "full_face_rect": [
+        0.39204545454545453,
+        0.22712933753943218,
+        0.3181818181818182,
+        0.3911671924290221
+      ],
+      "full_face_artifact_id": "719b0892aa9ad788c302301f42352bf5",
+      "full_face_provenance": "source speaking-area center, opaque crop with 5% guard where possible; source alpha audited separately",
+      "mouth_target": [
+        0.4636363636363636,
+        0.3864353312302839,
+        0.17272727272727273,
+        0.13406940063091483
+      ],
+      "facial_bounds": [
+        0.4113636363636364,
+        0.21608832807570977,
+        0.30227272727272725,
+        0.30441640378548895
+      ]
+    },
+    {
+      "canonical_id": "R-006",
+      "full_face_rect": [
+        0.42685370741482964,
+        0.34395973154362414,
+        0.18036072144288579,
+        0.2684563758389262
+      ],
+      "full_face_artifact_id": "c28a8eca035a8b4445ca4c0784edc713",
+      "full_face_provenance": "source speaking-area center, opaque crop with 5% guard where possible; source alpha audited separately",
+      "mouth_target": [
+        0.46092184368737477,
+        0.4513422818791946,
+        0.11422845691382766,
+        0.09731543624161074
+      ],
+      "facial_bounds": [
+        0.40681362725450904,
+        0.337248322147651,
+        0.21843687374749493,
+        0.21140939597315433
+      ]
+    },
+    {
+      "canonical_id": "R-007",
+      "full_face_rect": [
+        0.463265306122449,
+        0.33485401459854014,
+        0.16326530612244897,
+        0.26094890510948904
+      ],
+      "full_face_artifact_id": "0d8861f25903dc3f720b30b76973d099",
+      "full_face_provenance": "source speaking-area center, opaque crop with 5% guard where possible; source alpha audited separately",
+      "mouth_target": [
+        0.49795918367346936,
+        0.4543795620437956,
+        0.10816326530612246,
+        0.05474452554744526
+      ],
+      "facial_bounds": [
+        0.3979591836734694,
+        0.32299270072992703,
+        0.23061224489795917,
+        0.1861313868613138
+      ]
+    },
+    {
+      "canonical_id": "R-008",
+      "full_face_rect": [
+        0.3774271844660194,
+        0.10934579439252337,
+        0.23786407766990292,
+        0.3252336448598131
+      ],
+      "full_face_artifact_id": "0432bffe862ac68140849def9a881e49",
+      "full_face_provenance": "source speaking-area center, opaque crop with 5% guard where possible; source alpha audited separately",
+      "mouth_target": [
+        0.4199029126213592,
+        0.33271028037383177,
+        0.1650485436893204,
+        0.041121495327102804
+      ],
+      "facial_bounds": [
+        0.33737864077669905,
+        0.14018691588785046,
+        0.3470873786407767,
+        0.2336448598130841
+      ],
+      "mouth_target_note": "No distinct mouth; use face/speaking area."
+    },
+    {
+      "canonical_id": "R-009",
+      "full_face_rect": [
+        0.4226457399103139,
+        0.17637271214642264,
+        0.2399103139013453,
+        0.3178036605657238
+      ],
+      "full_face_artifact_id": "b64f52688656ae3710f9c81e6ae7a3e2",
+      "full_face_provenance": "source speaking-area center, opaque crop with 5% guard where possible; source alpha audited separately",
+      "mouth_target": [
+        0.452914798206278,
+        0.3427620632279534,
+        0.19506726457399104,
+        0.04991680532445923
+      ],
+      "facial_bounds": [
+        0.43946188340807174,
+        0.2146422628951747,
+        0.2556053811659193,
+        0.17803660565723792
+      ],
+      "mouth_target_note": "No distinct mouth; use marked speaking area."
+    },
+    {
+      "canonical_id": "R-010",
+      "full_face_rect": [
+        0.40492170022371365,
+        0.1012216404886562,
+        0.24608501118568232,
+        0.34205933682373474
+      ],
+      "full_face_artifact_id": "cf7930b8b4c5a506b1bc27214f6aba75",
+      "full_face_provenance": "source speaking-area center, opaque crop with 5% guard where possible; source alpha audited separately",
+      "mouth_target": [
+        0.436241610738255,
+        0.2670157068062827,
+        0.19910514541387025,
+        0.06457242582897033
+      ],
+      "facial_bounds": [
+        0.43400447427293065,
+        0.12041884816753927,
+        0.2639821029082774,
+        0.21116928446771377
+      ]
+    },
+    {
+      "canonical_id": "R-012",
+      "full_face_rect": [
+        0.3978021978021978,
+        0.20603448275862069,
+        0.2725274725274725,
+        0.3793103448275862
+      ],
+      "full_face_artifact_id": "1e996f851aba60965248f0094eecee76",
+      "full_face_provenance": "source speaking-area center, opaque crop with 5% guard where possible; source alpha audited separately",
+      "mouth_target": [
+        0.45714285714285713,
+        0.39827586206896554,
+        0.15384615384615385,
+        0.056896551724137934
+      ],
+      "facial_bounds": [
+        0.4087912087912088,
+        0.19655172413793104,
+        0.24395604395604398,
+        0.25862068965517243
+      ],
+      "mouth_target_note": "Beard obscures any distinct mouth; use marked speaking area."
+    },
+    {
+      "canonical_id": "R-014",
+      "full_face_rect": [
+        0.37894736842105264,
+        0.22675521821631878,
+        0.32894736842105265,
+        0.42125237191650855
+      ],
+      "full_face_artifact_id": "26bf17edf6d4a1fecb0a66e41930b1d6",
+      "full_face_provenance": "source speaking-area center, opaque crop with 5% guard where possible; source alpha audited separately",
+      "mouth_target": [
+        0.4105263157894737,
+        0.44212523719165087,
+        0.2657894736842105,
+        0.056925996204933584
+      ],
+      "facial_bounds": [
+        0.4105263157894737,
+        0.2523719165085389,
+        0.3368421052631579,
+        0.24667931688804556
+      ],
+      "mouth_target_note": "No distinct mouth; use marked speaking area."
+    },
+    {
+      "canonical_id": "R-015",
+      "full_face_rect": [
+        0.3504273504273504,
+        0.24953271028037383,
+        0.22792022792022792,
+        0.26542056074766357
+      ],
+      "full_face_artifact_id": "caa9faa1750543b13cc05c54fa257fce",
+      "full_face_provenance": "source speaking-area center, opaque crop with 5% guard where possible; source alpha audited separately",
+      "mouth_target": [
+        0.3817663817663818,
+        0.3663551401869159,
+        0.16809116809116809,
+        0.07289719626168224
+      ],
+      "facial_bounds": [
+        0.34472934472934474,
+        0.2411214953271028,
+        0.25071225071225073,
+        0.19813084112149532
+      ]
+    },
+    {
+      "canonical_id": "R-016",
+      "full_face_rect": [
+        0.43170103092783507,
+        0.22624434389140272,
+        0.2345360824742268,
+        0.3665158371040724
+      ],
+      "full_face_artifact_id": "64a6895c0ccc662f06373208e72b0d8b",
+      "full_face_provenance": "source speaking-area center, opaque crop with 5% guard where possible; source alpha audited separately",
+      "mouth_target": [
+        0.4690721649484536,
+        0.3755656108597285,
+        0.15979381443298968,
+        0.1244343891402715
+      ],
+      "facial_bounds": [
+        0.3865979381443299,
+        0.2149321266968326,
+        0.2706185567010309,
+        0.2850678733031674
+      ]
+    },
+    {
+      "canonical_id": "R-019",
+      "full_face_rect": [
+        0.37110481586402266,
+        0.2568627450980392,
+        0.19830028328611898,
+        0.24509803921568626
+      ],
+      "full_face_artifact_id": "7bcaa5ba28cde3c39f6605f5a952c5e7",
+      "full_face_provenance": "source speaking-area center, opaque crop with 5% guard where possible; source alpha audited separately",
+      "mouth_target": [
+        0.41076487252124644,
+        0.3333333333333333,
+        0.18980169971671387,
+        0.13137254901960785
+      ],
+      "facial_bounds": [
+        0.41076487252124644,
+        0.13137254901960785,
+        0.2436260623229462,
+        0.33333333333333337
+      ]
+    },
+    {
+      "canonical_id": "P-029",
+      "full_face_rect": [
+        0.6041775456919061,
+        0.0851752673175268,
+        0.2590078328981723,
+        0.3689446768944677
+      ],
+      "full_face_artifact_id": "f69d088de15063fe4b8f674f41e1e826",
+      "full_face_provenance": "source speaking-area center, opaque crop with 5% guard where possible; source alpha audited separately",
+      "mouth_target": [
+        0.6292428198433421,
+        0.2594142259414226,
+        0.20887728459530025,
+        0.0794979079497908
+      ],
+      "facial_bounds": [
+        0.5248041775456919,
+        0.09414225941422594,
+        0.3133159268929505,
+        0.24476987447698745
+      ],
+      "mouth_target_note": "Mouth follows snout silhouette; transparent pixels are unavoidable."
+    }
+  ],
+  "foreground": [
+    {
+      "artifact_id": "09ade64a674e481437088bfd6fb58336",
+      "left_uv_height": 0.72,
+      "right_uv_height": 1,
+      "left_uv_width": 0.32,
+      "right_uv_width": 0.36
+    },
+    {
+      "artifact_id": "f091dcb0d79ec56201d650d945fae314",
+      "left_uv_height": 0.72,
+      "right_uv_height": 1,
+      "left_uv_width": 0.32,
+      "right_uv_width": 0.36
+    }
+  ]
+}

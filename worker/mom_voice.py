@@ -6,6 +6,8 @@ adapter itself uses only the Python standard library.
 from __future__ import annotations
 
 import json
+import io
+from dataclasses import dataclass, field
 import os
 import queue
 import subprocess
@@ -15,14 +17,28 @@ import uuid
 import wave
 from pathlib import Path
 from typing import Callable
+from phoneme_timing import validate_timeline
 
 
 _PYTHON = Path(r"D:\MOM Rig\backtalk\.venv\Scripts\python.exe")
 _MODEL_CACHE = Path(os.environ.get("HF_HUB_CACHE", r"D:\hf-cache\hub")) / "models--hexgrad--Kokoro-82M" / "snapshots"
 _SAMPLE_RATE = 24000
 _MAX_TEXT = 4000
-_INITIAL_TIMEOUT = 60.0
+_INITIAL_TIMEOUT = 180.0  # Cold CPU imports can exceed one minute on the art drive.
 _WARM_TIMEOUT = 25.0
+
+
+@dataclass
+class SpeechResult:
+    audio: bytes
+    duration_ms: int
+    phoneme_timing: list[dict] = field(default_factory=list)
+    timing_source: str = "unavailable"
+
+    def __iter__(self):
+        # Preserve the existing two-value audio API for callers and providers.
+        yield self.audio
+        yield self.duration_ms
 
 
 def _cached_assets_available() -> bool:
@@ -71,14 +87,14 @@ class MomVoice:
         character_id: str = "",
         emotion: str = "idle",
         is_current: Callable[[], bool] | None = None,
-    ) -> tuple[bytes, int]:
+    ) -> SpeechResult:
         text = str(text).strip()
         if not text:
-            return b"", 0
+            return SpeechResult(b"", 0)
         if len(text) > _MAX_TEXT:
             raise ValueError(f"voice text exceeds {_MAX_TEXT} characters")
         if is_current is not None and not is_current():
-            return b"", 0
+            return SpeechResult(b"", 0)
         with self._lock:
             if self._closed:
                 raise RuntimeError("MOM voice adapter is closed")
@@ -113,11 +129,19 @@ class MomVoice:
             finally:
                 output.unlink(missing_ok=True)
             if is_current is not None and not is_current():
-                return b"", 0
+                return SpeechResult(b"", 0)
             self._has_synthesized = True
-            sample_rate = int(result.get("sample_rate", _SAMPLE_RATE))
-            sample_count = int(result.get("samples", 0))
-            return wav_bytes, round(sample_count * 1000 / sample_rate) if sample_rate else 0
+            with wave.open(io.BytesIO(wav_bytes), "rb") as wav:
+                duration = wav.getnframes() * 1000 / wav.getframerate()
+            try:
+                timing = validate_timeline(result.get("phoneme_timing"), duration)
+            except ValueError as error:
+                timing = []
+                print("Bestiary phoneme timing rejected; using envelope motion: " + str(error), flush=True)
+            if result.get("timing_error"):
+                print("Bestiary phoneme timing unavailable: " + str(result["timing_error"])[:200], flush=True)
+            return SpeechResult(wav_bytes, round(duration), timing,
+                "kokoro_pred_dur" if timing else "unavailable")
 
     def close(self) -> None:
         with self._lock:
@@ -133,6 +157,7 @@ class MomVoice:
         env = os.environ.copy()
         env.update({"HF_HUB_OFFLINE": "1", "TRANSFORMERS_OFFLINE": "1",
                     "HF_HUB_CACHE": str(_MODEL_CACHE.parents[1]),
+                    "PYTHONIOENCODING": "utf-8",
                     "CUDA_VISIBLE_DEVICES": "", "CUDA_VISIBLE_DEVICES_0": ""})
         env.setdefault("HF_HOME", str(_MODEL_CACHE.parents[2]))
         self._stderr_file = (self._temp_dir / "mom-voice-host.log").open("ab")

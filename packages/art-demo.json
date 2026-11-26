@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "callers": [
+    {
+      "derivative_id": "20b234baa0b52509d600f42a1faa9948",
+      "canonical_id": "P-072",
+      "source_id": "S058",
+      "persona": "You are Chancellor Spreadsheet. Preserve the supplied character identity, bureaucratic manner and accounting satire.",
+      "reviewed": true
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_36348729fdc2",
+      "name": "Big Ben / Palace of Westminster",
+      "canonical_id": "L-001",
+      "source_id": "S023",
+      "layers": [
+        {
+          "x": -0.08,
+          "y": 0.72,
+          "w": 1.16,
+          "h": 0.28,
+          "travel": 1.1,
+          "section": "B_Foreground_Sides",
+          "artifact_id": "09ade64a674e481437088bfd6fb58336",
+          "url": "/v1/art/file/09ade64a674e481437088bfd6fb58336"
+        },
+        {
+          "x": 0,
+          "y": 0.14,
+          "w": 1,
+          "h": 0.72,
+          "travel": 0.3,
+          "section": "A_Background",
+          "artifact_id": "87c028be009f147256a1007363d46fc5",
+          "url": "/v1/art/file/87c028be009f147256a1007363d46fc5"
+        },
+        {
+          "x": 0,
+          "y": 0.82,
+          "w": 1,
+          "h": 0.18,
+          "travel": 0.75,
+          "section": "C_Ground_Floor",
+          "artifact_id": "188de9d6527cc4c7cfe5343b41a9a85f",
+          "url": "/v1/art/file/188de9d6527cc4c7cfe5343b41a9a85f"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 0.25,
+          "travel": 0.08,
+          "section": "D_Sky_Ceiling",
+          "artifact_id": "598c865a6c5b7b8308b7f13ea3a87195",
+          "url": "/v1/art/file/598c865a6c5b7b8308b7f13ea3a87195"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_52db70f90d78",
+      "name": "Jewel Changi Airport",
+      "canonical_id": "Interior_001",
+      "source_id": "I001",
+      "layers": [
+        {
+          "x": -0.08,
+          "y": 0.72,
+          "w": 1.16,
+          "h": 0.28,
+          "travel": 1.1,
+          "section": "B_Foreground_Sides",
+          "artifact_id": "f091dcb0d79ec56201d650d945fae314",
+          "url": "/v1/art/file/f091dcb0d79ec56201d650d945fae314"
+        },
+        {
+          "x": 0,
+          "y": 0.14,
+          "w": 1,
+          "h": 0.72,
+          "travel": 0.3,
+          "section": "A_Background",
+          "artifact_id": "4ad06810cd84afbe55f404f77b04fdc4",
+          "url": "/v1/art/file/4ad06810cd84afbe55f404f77b04fdc4"
+        },
+        {
+          "x": 0,
+          "y": 0.82,
+          "w": 1,
+          "h": 0.18,
+          "travel": 0.75,
+          "section": "C_Ground_Floor",
+          "artifact_id": "d60cebc60ac157bf7a45791a09787623",
+          "url": "/v1/art/file/d60cebc60ac157bf7a45791a09787623"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 0.25,
+          "travel": 0.08,
+          "section": "D_Sky_Ceiling",
+          "artifact_id": "ed31cece04762e35d9300ec5ed0b304b",
+          "url": "/v1/art/file/ed31cece04762e35d9300ec5ed0b304b"
+        }
+      ]
+    }
+  ],
+  "initial_scene_id": "scene_36348729fdc2"
+}

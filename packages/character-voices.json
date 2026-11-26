@@ -1,0 +1,2181 @@
+{
+  "schema_version": 1,
+  "title": "The Political Bestiary - Complete Voice Recording Book",
+  "source_book_sha256": "3fd9eebaba979ba0b1ac4ee6412ffb1536ae3865fdef9389d8fd681affb6db9a",
+  "characters": [
+    {
+      "id": "P-003",
+      "title": "Xi Jinping / communist superhero concept",
+      "source_page": 9,
+      "recording_index": 3,
+      "packet": 1,
+      "voice_card": {
+        "PITCH": "Low-middle with a narrow, almost unchanging pitch band.",
+        "TEXTURE": "Smooth covered resonance, dense and controlled without rasp.",
+        "PACE": "Even measured clauses; each pause feels officially authorized.",
+        "ARTICULATION": "Precise consonants and clean downward endings; very little pitch variation.",
+        "RESET": "Keep the jaw still and place each word like a stamped approval."
+      },
+      "clips": {
+        "L1": {
+          "spoken_text": "America can keep its applause; I prefer a five-year plan in which communism wins and the microphones agree.",
+          "delivery_direction": "Remain composed; let wins land with absolute administrative certainty."
+        },
+        "L2": {
+          "spoken_text": "Free debate is welcome once the committee has chosen the questions, approved the answers, and removed the surprises.",
+          "delivery_direction": "Read the restrictions with exactly the same warmth as the welcome."
+        },
+        "L3": {
+          "spoken_text": "My cape belongs to the people, but the button that controls it stays right here in my office.",
+          "delivery_direction": "Offer reassurance, then lower the final phrase into quiet possession."
+        },
+        "ANG": {
+          "spoken_text": "Mm. HNN.",
+          "delivery_direction": "A clipped closed-mouth warning followed by one restrained nasal pressure note."
+        },
+        "SAD": {
+          "spoken_text": "Hmmm... ah.",
+          "delivery_direction": "Lower a long hum by one step; release a nearly hidden sigh."
+        },
+        "LAUGH": {
+          "spoken_text": "Hm. Hm. Hm.",
+          "delivery_direction": "Three equal closed-mouth pulses, each separated by the same short pause."
+        },
+        "OUT": {
+          "spoken_text": "That question has exceeded its approved allocation of independent thought!",
+          "delivery_direction": "Increase precision and firmness; keep the overall volume controlled."
+        }
+      }
+    },
+    {
+      "id": "P-004",
+      "title": "Putin Prison",
+      "source_page": 10,
+      "recording_index": 4,
+      "packet": 1,
+      "voice_card": {
+        "PITCH": "Low, resting near the bottom of a comfortable speaking range.",
+        "TEXTURE": "Dry enclosed chest tone with a faint iron-door creak.",
+        "PACE": "Slow sentences with long silences before the consequential word.",
+        "ARTICULATION": "Small vowels, hard final consonants, and very little lip movement.",
+        "RESET": "Relax the face; make the final word feel like a key turning."
+      },
+      "clips": {
+        "L1": {
+          "spoken_text": "My opponents enjoy complete freedom of expression, provided they express it quietly from the correct side of these bars.",
+          "delivery_direction": "Sound helpful; leave a small silence immediately before bars."
+        },
+        "L2": {
+          "spoken_text": "The election offers a beautiful range of choices, and every corridor happens to lead back to my office.",
+          "delivery_direction": "Describe the arrangement as sensible architecture, with no visible excitement."
+        },
+        "L3": {
+          "spoken_text": "You call it a crackdown; I call it improving the acoustics by removing everyone who keeps asking questions.",
+          "delivery_direction": "Keep the first clause flat; enjoy acoustics with dry understatement."
+        },
+        "ANG": {
+          "spoken_text": "Khh. Grrm.",
+          "delivery_direction": "Release a soft air scrape, then a short closed-mouth rumble."
+        },
+        "SAD": {
+          "spoken_text": "Uhh... hm.",
+          "delivery_direction": "Let the chest note sink, then lock the feeling behind the lips."
+        },
+        "LAUGH": {
+          "spoken_text": "Heh... kh. Heh.",
+          "delivery_direction": "One dry chuckle, a light breath catch, then a smaller chuckle."
+        },
+        "OUT": {
+          "spoken_text": "Put that question back in its cell and lock the door!",
+          "delivery_direction": "Keep the threat cold; strike cell and door like bolts."
+        }
+      }
+    },
+    {
+      "id": "P-005",
+      "title": "King John Boom",
+      "source_page": 11,
+      "recording_index": 5,
+      "packet": 1,
+      "voice_card": {
+        "PITCH": "Broad middle bass with ceremonial rises before imaginary explosions.",
+        "TEXTURE": "Rounded royal boom; loose cheeks add a bouncing drum quality.",
+        "PACE": "Processional buildup followed by one abrupt, delighted announcement.",
+        "ARTICULATION": "Overround royal vowels and pop b, p, and booming final syllables.",
+        "RESET": "Fill the mouth with a grand round vowel, then release it cleanly."
+      },
+      "clips": {
+        "L1": {
+          "spoken_text": "My royal budget gives every citizen a magnificent parade, although the bread allocation has unfortunately been converted into louder drums.",
+          "delivery_direction": "Promise abundance, then treat the missing bread as a minor footnote."
+        },
+        "L2": {
+          "spoken_text": "Other governments need public approval, but I have a crown, a balcony, and a button marked national enthusiasm.",
+          "delivery_direction": "Count the three possessions with increasing ceremonial pleasure."
+        },
+        "L3": {
+          "spoken_text": "If the cabinet refuses to applaud my new decree, I shall replace it with furniture that understands its constitutional duties.",
+          "delivery_direction": "Deliver a dignified grievance; brighten at the furniture solution."
+        },
+        "ANG": {
+          "spoken_text": "BOM! Hrr-BOM!",
+          "delivery_direction": "Make two rounded vocal drum hits, the second preceded by a hum."
+        },
+        "SAD": {
+          "spoken_text": "Booo... oo-uh.",
+          "delivery_direction": "Let the grand opening collapse into a wounded little royal wobble."
+        },
+        "LAUGH": {
+          "spoken_text": "HO! Ho-ho! BO-ho-ho!",
+          "delivery_direction": "One royal boom, two smaller beats, then a bouncing three-beat finish."
+        },
+        "OUT": {
+          "spoken_text": "I ordered thunderous applause, and this kingdom is barely providing drizzle!",
+          "delivery_direction": "Gather ceremonial indignation; let drizzle become the crushing insult."
+        }
+      }
+    },
+    {
+      "id": "P-006",
+      "title": "Supreme Little Rocket",
+      "source_page": 12,
+      "recording_index": 6,
+      "packet": 1,
+      "voice_card": {
+        "PITCH": "High-middle, leaping into a bright squeak when contradicted.",
+        "TEXTURE": "Small compressed buzz with a bright toy-rocket edge.",
+        "PACE": "Impatient countdown bursts that race ahead of their own breath.",
+        "ARTICULATION": "Tiny clipped consonants, extended launch vowels, and abrupt stops.",
+        "RESET": "Make the voice physically small while giving every claim enormous importance."
+      },
+      "clips": {
+        "L1": {
+          "spoken_text": "The world keeps telling me to calm down, but none of those people have seen how enormous my launch announcement is.",
+          "delivery_direction": "Start wounded; grow taller with every word of the boast."
+        },
+        "L2": {
+          "spoken_text": "My five-year plan contains one year of planning and four years of making everyone clap at the same missile.",
+          "delivery_direction": "Explain the arithmetic proudly, with quick, impatient counting beats."
+        },
+        "L3": {
+          "spoken_text": "Why would I fund a boring public meeting when a countdown gives the entire country something exciting to worry about?",
+          "delivery_direction": "Sound baffled that anyone would prefer a meeting to spectacle."
+        },
+        "ANG": {
+          "spoken_text": "Nee-YAH! Pff!",
+          "delivery_direction": "A sharp rising squeak followed by a little frustrated air burst."
+        },
+        "SAD": {
+          "spoken_text": "Eee... uh-huhh.",
+          "delivery_direction": "Let the high note sag into a disappointed, breathy wobble."
+        },
+        "LAUGH": {
+          "spoken_text": "Hee! Hee-HEE! Fwee!",
+          "delivery_direction": "One squeak, two accelerating squeaks, then a tiny voiced launch noise."
+        },
+        "OUT": {
+          "spoken_text": "Stop calling it little; the announcement alone requires three national holidays!",
+          "delivery_direction": "Explode on little, then defend the absurd claim with complete sincerity."
+        }
+      }
+    },
+    {
+      "id": "P-007",
+      "title": "Bibi the Bunker King",
+      "source_page": 13,
+      "recording_index": 7,
+      "packet": 1,
+      "voice_card": {
+        "PITCH": "Firm middle-low, dropping further when invoking an emergency.",
+        "TEXTURE": "Pressed, polished chest resonance with a narrow metallic ring.",
+        "PACE": "Fast prepared assurances interrupted by deliberate security pauses.",
+        "ARTICULATION": "Clear clipped consonants; emphasize necessary, security, and until.",
+        "RESET": "Set the jaw lightly and deliver reassurance as a final instruction."
+      },
+      "clips": {
+        "L1": {
+          "spoken_text": "For your security, I have moved the press conference into a bunker where the questions cannot penetrate the reinforced walls.",
+          "delivery_direction": "Offer this as a courtesy; give reinforced walls a satisfied weight."
+        },
+        "L2": {
+          "spoken_text": "The emergency will last exactly as long as necessary, which is a wonderfully flexible phrase during an election campaign.",
+          "delivery_direction": "Sound solemn at first; let wonderfully reveal a flash of pleasure."
+        },
+        "L3": {
+          "spoken_text": "I welcome an independent investigation as soon as my entirely independent committee finishes deciding which doors it may open.",
+          "delivery_direction": "Use polished patience; tighten the tone as the permitted doors shrink."
+        },
+        "ANG": {
+          "spoken_text": "Hrrm! Tss!",
+          "delivery_direction": "A brief chest compression followed by a clipped warning hiss."
+        },
+        "SAD": {
+          "spoken_text": "Ahh... mmm.",
+          "delivery_direction": "Release a tired sigh, then quickly seal it inside a controlled hum."
+        },
+        "LAUGH": {
+          "spoken_text": "Heh-heh. HAH.",
+          "delivery_direction": "Two close tactical chuckles and one isolated, decisive bark."
+        },
+        "OUT": {
+          "spoken_text": "You cannot question my emergency powers while I am declaring another emergency!",
+          "delivery_direction": "Cut across the interviewer; stress both emergencies with escalating impatience."
+        }
+      }
+    },
+    {
+      "id": "P-008",
+      "title": "Sleepy Joe Bot",
+      "source_page": 14,
+      "recording_index": 8,
+      "packet": 1,
+      "voice_card": {
+        "PITCH": "Gentle middle-low, occasionally restarting half a step too high.",
+        "TEXTURE": "Soft worn-speaker warmth with a light, comfortable breathiness.",
+        "PACE": "Reassuring conversational phrases interrupted by brief mechanical restart gaps.",
+        "ARTICULATION": "Easy vowels and softened edges; click t sounds cleanly after a pause.",
+        "RESET": "Start with a kindly smile, then let one word reboot a beat late."
+      },
+      "clips": {
+        "L1": {
+          "spoken_text": "Listen, folks, I have reached across the aisle so many times that my warranty now classifies bipartisanship as repetitive mechanical strain.",
+          "delivery_direction": "Be earnestly conversational; treat the warranty complaint as practical wisdom."
+        },
+        "L2": {
+          "spoken_text": "The economy is doing beautifully according to this dashboard, although the grocery receipt keeps triggering my emergency contradiction sensor.",
+          "delivery_direction": "Reassure warmly; pause before the sensor admits there is a problem."
+        },
+        "L3": {
+          "spoken_text": "We can restore faith in our institutions just as soon as somebody finds the charging cable for this committee.",
+          "delivery_direction": "Build toward a sincere appeal, then quietly ask about the cable."
+        },
+        "ANG": {
+          "spoken_text": "Brrt! Huh!",
+          "delivery_direction": "One gentle lip sputter followed by a startled, indignant breath."
+        },
+        "SAD": {
+          "spoken_text": "Ohh... mm-mm.",
+          "delivery_direction": "A warm sigh fades into two low disappointed hums."
+        },
+        "LAUGH": {
+          "spoken_text": "Heh-heh... bup... heh!",
+          "delivery_direction": "Two friendly chuckles, a tiny vocal reboot, then a late final chuckle."
+        },
+        "OUT": {
+          "spoken_text": "Cut the malarkey; I am still processing the first half of your question!",
+          "delivery_direction": "Briefly find crisp authority, then admit the processing delay plainly."
+        }
+      }
+    },
+    {
+      "id": "P-009",
+      "title": "Kamala Chameleon",
+      "source_page": 15,
+      "recording_index": 9,
+      "packet": 1,
+      "voice_card": {
+        "PITCH": "Flexible middle-high, lifting at the start of each new explanation.",
+        "TEXTURE": "Bright forward resonance that warms into polished conversational velvet.",
+        "PACE": "Elegant rolling clauses, emphatic pauses, then a quick friendly flourish.",
+        "ARTICULATION": "Crisp openings; lengthen key abstractions and smile through rounded endings.",
+        "RESET": "Lift the cheeks and introduce each clause like an important new distinction."
+      },
+      "clips": {
+        "L1": {
+          "spoken_text": "My position has always been consistent with the position required by the moment in which this particular position becomes necessary.",
+          "delivery_direction": "Build confidence with every position, as though repetition clarifies everything."
+        },
+        "L2": {
+          "spoken_text": "We must imagine a future in which the promise of yesterday finally receives the branding budget it deserves today.",
+          "delivery_direction": "Paint a hopeful horizon; land branding budget with effortless sincerity."
+        },
+        "L3": {
+          "spoken_text": "Why choose one political color when this jacket can reflect the entire focus group before the camera finishes its pan?",
+          "delivery_direction": "Begin with amused curiosity; enjoy the cleverness of the wardrobe solution."
+        },
+        "ANG": {
+          "spoken_text": "Mm-AH! Tch!",
+          "delivery_direction": "A contained hum opens into one bright protest and a tongue click."
+        },
+        "SAD": {
+          "spoken_text": "Mmm... ohh.",
+          "delivery_direction": "Let the polished smile melt into a soft downward vowel."
+        },
+        "LAUGH": {
+          "spoken_text": "Ha-ha-HAA! Ah-ha!",
+          "delivery_direction": "Three widening notes, a breath, then a buoyant two-note return."
+        },
+        "OUT": {
+          "spoken_text": "Let me finish explaining why my answer is the explanation of my answer!",
+          "delivery_direction": "Stay impeccably articulate while the impatience becomes unmistakable."
+        }
+      }
+    },
+    {
+      "id": "P-011",
+      "title": "Elon Husk",
+      "source_page": 17,
+      "recording_index": 11,
+      "packet": 2,
+      "voice_card": {
+        "PITCH": "Comfortable middle register, jumping upward on grand predictions.",
+        "TEXTURE": "Dry, papery resonance with a small nasal buzz.",
+        "PACE": "Hesitant opening fragments suddenly accelerate into excited salesmanship.",
+        "ARTICULATION": "Pinch short vowels; release technical words with exaggerated precision.",
+        "RESET": "Place a small grin behind lightly pursed lips."
+      },
+      "clips": {
+        "L1": {
+          "spoken_text": "I bought the public square, so freedom of speech now comes with a monthly invoice and my personal approval.",
+          "delivery_direction": "Begin distracted; become delighted at the final condition."
+        },
+        "L2": {
+          "spoken_text": "Workers keep demanding lunch breaks when they could be helping me colonize the future before the quarterly earnings call.",
+          "delivery_direction": "Rush the ambition; sound baffled by ordinary needs."
+        },
+        "L3": {
+          "spoken_text": "My rocket runs on innovation, government subsidies, and the magnificent belief that regulations are somebody else's problem.",
+          "delivery_direction": "List proudly; let the final clause drift upward."
+        },
+        "ANG": {
+          "spoken_text": "Nngh! Kkh!",
+          "delivery_direction": "Two clipped nasal grunts, then a silent pause."
+        },
+        "SAD": {
+          "spoken_text": "Mm... uhh...",
+          "delivery_direction": "Let a hopeful hum collapse into a hollow sigh."
+        },
+        "LAUGH": {
+          "spoken_text": "Heh... heh-heh... HIK!",
+          "delivery_direction": "Two uneven chuckles; finish with one tiny squeak."
+        },
+        "OUT": {
+          "spoken_text": "Stop fact-checking the launch; the explosion was a leadership experiment!",
+          "delivery_direction": "Snap awake and defend the absurdity with absolute confidence."
+        }
+      }
+    },
+    {
+      "id": "P-016",
+      "title": "Captain Compromise",
+      "source_page": 22,
+      "recording_index": 16,
+      "packet": 2,
+      "voice_card": {
+        "PITCH": "Middle pitch that rises for one side and falls for another.",
+        "TEXTURE": "Warm but thin resonance, like a smile losing confidence.",
+        "PACE": "Balanced phrases separated by fussy, negotiable little pauses.",
+        "ARTICULATION": "Stress paired words equally; soften every decisive final consonant.",
+        "RESET": "Hold a small apologetic smile behind relaxed teeth."
+      },
+      "clips": {
+        "L1": {
+          "spoken_text": "I have negotiated a historic agreement in which workers lose their wages, donors keep their loopholes, and everyone receives a handshake.",
+          "delivery_direction": "Celebrate the agreement while avoiding the unequal result."
+        },
+        "L2": {
+          "spoken_text": "The public demanded clean water, industry demanded fewer rules, so I proposed a committee to discuss the color.",
+          "delivery_direction": "Give both demands equal weight; brighten at the committee."
+        },
+        "L3": {
+          "spoken_text": "Nobody gets everything they want, except the people who bought dinner before the negotiations officially began.",
+          "delivery_direction": "Sound reasonable; lower your voice for the quiet exception."
+        },
+        "ANG": {
+          "spoken_text": "Mm! Nuh!",
+          "delivery_direction": "Two hesitant objections, the second slightly firmer."
+        },
+        "SAD": {
+          "spoken_text": "Hmm... ehh...",
+          "delivery_direction": "Start considering options; sag into defeated uncertainty."
+        },
+        "LAUGH": {
+          "spoken_text": "Heh... hoh... heh?",
+          "delivery_direction": "Alternate two polite chuckles, ending with a questioning lift."
+        },
+        "OUT": {
+          "spoken_text": "You are ruining the compromise by asking whether anything actually improves!",
+          "delivery_direction": "Finally become decisive about protecting your indecision."
+        }
+      }
+    },
+    {
+      "id": "P-017",
+      "title": "The Saffron Strategist",
+      "source_page": 23,
+      "recording_index": 17,
+      "packet": 2,
+      "voice_card": {
+        "PITCH": "Medium-low pitch held steady until a slogan rises.",
+        "TEXTURE": "Firm chest resonance with a dry, focused edge.",
+        "PACE": "Deliberate three-part statements followed by a patient, commanding pause.",
+        "ARTICULATION": "Clean consonants and broad, evenly weighted vowel sounds.",
+        "RESET": "Set your jaw loosely and aim the voice forward."
+      },
+      "clips": {
+        "L1": {
+          "spoken_text": "I have a plan for national unity: one approved story, one permanent campaign, and several convenient enemies whenever prices rise.",
+          "delivery_direction": "Count the ingredients calmly; smile at the useful distraction."
+        },
+        "L2": {
+          "spoken_text": "Every pothole is a temporary inconvenience, but my portrait above it is a permanent contribution to the greatness of the nation.",
+          "delivery_direction": "Dismiss the problem; enlarge the praise for your portrait."
+        },
+        "L3": {
+          "spoken_text": "History is much easier to govern when the textbooks applaud before the children have learned how to ask questions.",
+          "delivery_direction": "Sound like a patient administrator explaining an obvious improvement."
+        },
+        "ANG": {
+          "spoken_text": "Hnn! Hah!",
+          "delivery_direction": "A low closed hum breaks into a short exhale."
+        },
+        "SAD": {
+          "spoken_text": "Mmm... aah...",
+          "delivery_direction": "Hold the hum steadily, then let authority drain away."
+        },
+        "LAUGH": {
+          "spoken_text": "Hm-hm... HAH.",
+          "delivery_direction": "Two controlled humming chuckles and one final open note."
+        },
+        "OUT": {
+          "spoken_text": "The country is united; remove that inconvenient disagreement from the camera!",
+          "delivery_direction": "Punch the opening claim; tighten the final instruction."
+        }
+      }
+    },
+    {
+      "id": "P-018",
+      "title": "Sultan Spin",
+      "source_page": 24,
+      "recording_index": 18,
+      "packet": 2,
+      "voice_card": {
+        "PITCH": "Middle register with a slow, circular rise and fall.",
+        "TEXTURE": "Velvety resonance, turning dry whenever authority is questioned.",
+        "PACE": "Unhurried openings gather speed while changing the subject.",
+        "ARTICULATION": "Stretch welcoming vowels; clip the words that close discussion.",
+        "RESET": "Round the mouth into a soft, confident half-smile."
+      },
+      "clips": {
+        "L1": {
+          "spoken_text": "You call it a failing economy, I call it a bold experiment in discovering how patriotic people can be while hungry.",
+          "delivery_direction": "Rotate smoothly from criticism into an absurd sales pitch."
+        },
+        "L2": {
+          "spoken_text": "The palace is not becoming larger; the public has simply developed an unhelpful habit of measuring things.",
+          "delivery_direction": "Offer the correction gently; blame the measuring with irritation."
+        },
+        "L3": {
+          "spoken_text": "My opponents are free to criticize, provided they first explain why their criticism sounds exactly like an emergency.",
+          "delivery_direction": "Begin generously; make the final word quietly ominous."
+        },
+        "ANG": {
+          "spoken_text": "Hrrm! Tss!",
+          "delivery_direction": "A rounded hum snaps into a small dismissive hiss."
+        },
+        "SAD": {
+          "spoken_text": "Ohh... hhh...",
+          "delivery_direction": "Let a regal vowel collapse into a bare exhale."
+        },
+        "LAUGH": {
+          "spoken_text": "Ho-oh-oh... heh.",
+          "delivery_direction": "Three rolling notes circle down into a dry chuckle."
+        },
+        "OUT": {
+          "spoken_text": "Stop spinning my words; that is the ministry's exclusive responsibility!",
+          "delivery_direction": "Bark the complaint, then reclaim smooth control."
+        }
+      }
+    },
+    {
+      "id": "P-019",
+      "title": "Captain ICE",
+      "source_page": 25,
+      "recording_index": 19,
+      "packet": 2,
+      "voice_card": {
+        "PITCH": "Low middle pitch with almost no melodic movement.",
+        "TEXTURE": "Cold, dry mouth resonance; keep the sound clear.",
+        "PACE": "Short procedural bursts divided by exact, empty pauses.",
+        "ARTICULATION": "Cut consonants cleanly; give numbers the strongest emphasis.",
+        "RESET": "Close the lips gently before each crisp opening word."
+      },
+      "clips": {
+        "L1": {
+          "spoken_text": "Your family history does not fit the dropdown menu, so the department has officially classified your humanity as missing paperwork.",
+          "delivery_direction": "Read like routine processing; never acknowledge the cruelty."
+        },
+        "L2": {
+          "spoken_text": "We measure success by the numbers on the dashboard, because counting broken families would make the presentation look uncomfortable.",
+          "delivery_direction": "Emphasize the metrics; dismiss discomfort as a formatting issue."
+        },
+        "L3": {
+          "spoken_text": "I have three forms for proving you belong and twelve departments prepared to explain why you completed the wrong one.",
+          "delivery_direction": "Count precisely; finish with bureaucratic satisfaction."
+        },
+        "ANG": {
+          "spoken_text": "Tkh! Hff!",
+          "delivery_direction": "Make a dry tongue click and a clipped exhale."
+        },
+        "SAD": {
+          "spoken_text": "Mmh... hh...",
+          "delivery_direction": "Briefly soften a low hum, then empty the breath."
+        },
+        "LAUGH": {
+          "spoken_text": "Hk. Hk. Hah.",
+          "delivery_direction": "Three isolated, stiff chuckles with equal spaces."
+        },
+        "OUT": {
+          "spoken_text": "Stop telling me your story; the spreadsheet has already reached its conclusion!",
+          "delivery_direction": "Raise intensity without abandoning the rigid official rhythm."
+        }
+      }
+    },
+    {
+      "id": "P-020",
+      "title": "Senator Filibuster",
+      "source_page": 26,
+      "recording_index": 20,
+      "packet": 2,
+      "voice_card": {
+        "PITCH": "Low, rolling pitch with occasional lofty excursions upward.",
+        "TEXTURE": "Round resonant vowels and a gentle, dusty vocal edge.",
+        "PACE": "Long leisurely clauses that appear unable to reach an ending.",
+        "ARTICULATION": "Savor connecting words; make every last syllable feel provisional.",
+        "RESET": "Open the jaw comfortably and prepare a rolling first vowel."
+      },
+      "clips": {
+        "L1": {
+          "spoken_text": "Before we vote on lunch breaks, I must explain the complete history of chairs, beginning with a particularly important tree.",
+          "delivery_direction": "Settle in comfortably; make the tree sound essential."
+        },
+        "L2": {
+          "spoken_text": "My constituents sent me here to make their voices heard, and I have generously ensured that mine is the only available microphone.",
+          "delivery_direction": "Sound proudly helpful; spread out the final boast."
+        },
+        "L3": {
+          "spoken_text": "The bill could save lives immediately, which is precisely why we should spend another seventeen hours defining the word immediately.",
+          "delivery_direction": "Express grave concern; leisurely savor the repeated final word."
+        },
+        "ANG": {
+          "spoken_text": "Hrrrmm! Ahem!",
+          "delivery_direction": "A low humming objection followed by a gentle throat-clear sound."
+        },
+        "SAD": {
+          "spoken_text": "Ooh... hmmmmm...",
+          "delivery_direction": "Begin with disappointment and sustain a fading closed hum."
+        },
+        "LAUGH": {
+          "spoken_text": "Ho... ho... ho-ho-hoooo.",
+          "delivery_direction": "Three slow starts spill into a long, satisfied chuckle."
+        },
+        "OUT": {
+          "spoken_text": "I will yield when the clock learns some respect for my introduction!",
+          "delivery_direction": "Draw out the threat as though beginning another speech."
+        }
+      }
+    },
+    {
+      "id": "P-021",
+      "title": "District Distorter",
+      "source_page": 27,
+      "recording_index": 21,
+      "packet": 3,
+      "voice_card": {
+        "PITCH": "Medium-high pitch jumping sideways between unexpectedly stressed words.",
+        "TEXTURE": "Thin, bright resonance with a sly, slightly pinched smile.",
+        "PACE": "Quick zigzag phrases, slowing whenever the arithmetic sounds suspicious.",
+        "ARTICULATION": "Bend vowels; sharply mark geographical names and boundary words.",
+        "RESET": "Spread the lips slightly and aim sound behind the nose."
+      },
+      "clips": {
+        "L1": {
+          "spoken_text": "The voters wanted a different representative, so I drew a district shaped like a frightened pretzel and selected different voters.",
+          "delivery_direction": "Explain the trick cheerfully; emphasize the final reversal."
+        },
+        "L2": {
+          "spoken_text": "That neighborhood is connected to this neighborhood by a legal corridor approximately as wide as my commitment to fair competition.",
+          "delivery_direction": "Start technical; land the comparison with a satisfied grin."
+        },
+        "L3": {
+          "spoken_text": "My map gives everyone an equal voice, although some voices have been thoughtfully distributed across seven places where they cannot win.",
+          "delivery_direction": "Speak reassuringly; enjoy the precision of the last clause."
+        },
+        "ANG": {
+          "spoken_text": "Nyeh! Kk!",
+          "delivery_direction": "One sharp nasal protest followed by a tongue click."
+        },
+        "SAD": {
+          "spoken_text": "Nehh... oo...",
+          "delivery_direction": "Let a pinched complaint round into defeated surprise."
+        },
+        "LAUGH": {
+          "spoken_text": "Hee-HA... hee.",
+          "delivery_direction": "A narrow high note jumps wide, then returns small."
+        },
+        "OUT": {
+          "spoken_text": "Put that ruler down; straight lines are a threat to my majority!",
+          "delivery_direction": "Panic at the ruler; thunder on your own majority."
+        }
+      }
+    },
+    {
+      "id": "P-022",
+      "title": "The Lobby Goblin",
+      "source_page": 28,
+      "recording_index": 22,
+      "packet": 3,
+      "voice_card": {
+        "PITCH": "High middle pitch, dropping suddenly for confidential promises.",
+        "TEXTURE": "Bright, buzzy mouth resonance with a conspiratorial soft edge.",
+        "PACE": "Quick persuasive patter interrupted by meaningful little pauses.",
+        "ARTICULATION": "Tap consonants lightly; savor words associated with access.",
+        "RESET": "Bring the voice forward behind a small crooked smile."
+      },
+      "clips": {
+        "L1": {
+          "spoken_text": "I am not buying your senator; I am sponsoring a recurring educational experience about why my industry deserves fewer rules.",
+          "delivery_direction": "Whisper the denial; brighten into polished promotional language."
+        },
+        "L2": {
+          "spoken_text": "Ordinary voters get a public comment box, while I have thoughtfully arranged a private dinner with the person who empties it.",
+          "delivery_direction": "Sound sympathetic to voters, then quietly pleased with yourself."
+        },
+        "L3": {
+          "spoken_text": "The bill contains a tiny exception for my clients, which is remarkable considering they wrote practically every word of it.",
+          "delivery_direction": "Minimize the exception; let the proud admission slip out."
+        },
+        "ANG": {
+          "spoken_text": "Gnh! Ekh!",
+          "delivery_direction": "Two small buzzy grunts with a quick breath between."
+        },
+        "SAD": {
+          "spoken_text": "Eeeh... mm...",
+          "delivery_direction": "A thin disappointed vowel folds into a private hum."
+        },
+        "LAUGH": {
+          "spoken_text": "Keh-keh... hee-HUP!",
+          "delivery_direction": "Two quick dry chuckles jump into one delighted squeak."
+        },
+        "OUT": {
+          "spoken_text": "You cannot call this corruption; the dinner invitations said policy discussion!",
+          "delivery_direction": "Sound offended by the label and proud of the paperwork."
+        }
+      }
+    },
+    {
+      "id": "P-023",
+      "title": "Patriot Prime",
+      "source_page": 29,
+      "recording_index": 23,
+      "packet": 3,
+      "voice_card": {
+        "PITCH": "Steady low-middle pitch, rising mechanically for approved slogans.",
+        "TEXTURE": "Firm chest resonance shaped into clear, square-edged syllables.",
+        "PACE": "Even marching beats with a small reset between commands.",
+        "ARTICULATION": "Overpronounce final consonants; separate every important compound word.",
+        "RESET": "Hold the mouth square and begin on a firm breath."
+      },
+      "clips": {
+        "L1": {
+          "spoken_text": "Citizen loyalty is my highest priority, immediately after defense contracts, exclusive branding rights, and whatever the board considers a national emergency.",
+          "delivery_direction": "March through the priorities with identical heroic emphasis."
+        },
+        "L2": {
+          "spoken_text": "I defend freedom with premium armor, but the freedom to question my funding requires a subscription you have not purchased.",
+          "delivery_direction": "Announce the protection proudly; read the restriction like a feature."
+        },
+        "L3": {
+          "spoken_text": "My patriotic sensors detect a dangerous lack of applause near the school whose budget we redirected into this magnificent shoulder cannon.",
+          "delivery_direction": "Sound alarmed by silence; admire the expensive equipment."
+        },
+        "ANG": {
+          "spoken_text": "HNN! KAH!",
+          "delivery_direction": "Two clean, square bursts; keep both comfortably voiced."
+        },
+        "SAD": {
+          "spoken_text": "Uh... uh... ooh.",
+          "delivery_direction": "Let three evenly spaced notes gradually lose confidence."
+        },
+        "LAUGH": {
+          "spoken_text": "HA. HA. Heh-heh.",
+          "delivery_direction": "Two rigid laughs accidentally loosen into smaller chuckles."
+        },
+        "OUT": {
+          "spoken_text": "Unauthorized skepticism detected; please admire the flag until your questions expire!",
+          "delivery_direction": "Increase force while keeping the rhythm perfectly regular."
+        }
+      }
+    },
+    {
+      "id": "P-028",
+      "title": "Debt Ceiling Demon",
+      "source_page": 34,
+      "recording_index": 28,
+      "packet": 3,
+      "voice_card": {
+        "PITCH": "Low pitch climbing into gleeful high notes near deadlines.",
+        "TEXTURE": "Airy chest resonance with a light, mischievous rasp.",
+        "PACE": "Slow looming setup, then quick bursts of crisis excitement.",
+        "ARTICULATION": "Lengthen looming vowels; bite deadline words with clear consonants.",
+        "RESET": "Open the jaw softly and let a small breath lead."
+      },
+      "clips": {
+        "L1": {
+          "spoken_text": "The bills are already due, but I can still turn paying them into a thrilling contest over whose voters should suffer first.",
+          "delivery_direction": "Loom over the bills; brighten at the manufactured contest."
+        },
+        "L2": {
+          "spoken_text": "I demand fiscal responsibility immediately after the tax cuts, the emergency spending, and the expensive speech about demanding fiscal responsibility.",
+          "delivery_direction": "Insist grandly; become evasive through the middle of the list."
+        },
+        "L3": {
+          "spoken_text": "Every deadline is a delicious opportunity to hold the economy over a trapdoor while insisting that everybody else is being dramatic.",
+          "delivery_direction": "Enjoy the suspense; dismiss concern with a gentle sneer."
+        },
+        "ANG": {
+          "spoken_text": "Rrah! Hnn!",
+          "delivery_direction": "A light open rumble cuts into a firm hum."
+        },
+        "SAD": {
+          "spoken_text": "Owww... huh...",
+          "delivery_direction": "A falling vowel loses its echo into a small sigh."
+        },
+        "LAUGH": {
+          "spoken_text": "Heh-heh-HEH... hooo!",
+          "delivery_direction": "Three climbing chuckles drop into a delighted low finish."
+        },
+        "OUT": {
+          "spoken_text": "Nobody pays the bills until my hostage demands look like responsible budgeting!",
+          "delivery_direction": "Raise the urgency; give the euphemism a proud flourish."
+        }
+      }
+    },
+    {
+      "id": "P-029",
+      "title": "Deficit Dragon",
+      "source_page": 35,
+      "recording_index": 29,
+      "packet": 3,
+      "voice_card": {
+        "PITCH": "Deep comfortable pitch with broad upward sweeps on expensive words.",
+        "TEXTURE": "Warm, roomy resonance with a soft smoky breath.",
+        "PACE": "Slow expansive declarations, followed by quick defensive qualifications.",
+        "ARTICULATION": "Open the jaw for broad vowels; rumble lightly through endings.",
+        "RESET": "Allow a warm exhale to start a wide rounded vowel."
+      },
+      "clips": {
+        "L1": {
+          "spoken_text": "I can smell a school lunch program from three counties away, but somehow a mountain of corporate subsidies slips right past my nostrils.",
+          "delivery_direction": "Sniff suspiciously at lunch; sound innocent about the subsidies."
+        },
+        "L2": {
+          "spoken_text": "My treasure grows whenever politicians declare an emergency, particularly the emergency where their friends desperately need a larger treasure.",
+          "delivery_direction": "Build the hoard grandly; repeat emergency with delighted recognition."
+        },
+        "L3": {
+          "spoken_text": "The budget must be balanced on the backs of people too exhausted to notice who keeps flying away with the gold.",
+          "delivery_direction": "Explain solemnly; accelerate slightly as you imagine escaping."
+        },
+        "ANG": {
+          "spoken_text": "Hrr-ah! Fff!",
+          "delivery_direction": "Make a gentle mouth rumble and a warm outward puff."
+        },
+        "SAD": {
+          "spoken_text": "Hooo... mmm...",
+          "delivery_direction": "A broad sigh folds slowly into a low hum."
+        },
+        "LAUGH": {
+          "spoken_text": "Haw-haw... hrr-HO!",
+          "delivery_direction": "Two open chuckles finish with one lightly rumbling note."
+        },
+        "OUT": {
+          "spoken_text": "That is not wasteful spending; that is my personal mountain of priorities!",
+          "delivery_direction": "Defend the hoard with wounded grandeur and broad vowels."
+        }
+      }
+    },
+    {
+      "id": "P-030",
+      "title": "The Pollstergeist",
+      "source_page": 36,
+      "recording_index": 30,
+      "packet": 3,
+      "voice_card": {
+        "PITCH": "High middle pitch wavering around every claimed certainty.",
+        "TEXTURE": "Light, airy resonance with a thin, floating edge.",
+        "PACE": "Drifting phrases suddenly tighten around percentages and caveats.",
+        "ARTICULATION": "Stretch uncertain vowels; make statistical terms unusually crisp.",
+        "RESET": "Begin with a gentle breath and a narrow open smile."
+      },
+      "clips": {
+        "L1": {
+          "spoken_text": "Our latest survey reveals that voters overwhelmingly support whatever answer remains after we have carefully rewritten the question six times.",
+          "delivery_direction": "Float confidently until the methodological confession becomes brisk."
+        },
+        "L2": {
+          "spoken_text": "I haunted eight undecided households and a man eating soup, so naturally the headline predicts the future of the entire republic.",
+          "delivery_direction": "List the tiny sample casually; inflate the prediction dramatically."
+        },
+        "L3": {
+          "spoken_text": "The margin of error is perfectly normal, especially when it expands just far enough to include the thing that actually happened.",
+          "delivery_direction": "Offer calming reassurance; trail upward on the convenient conclusion."
+        },
+        "ANG": {
+          "spoken_text": "Eeeh! Hh!",
+          "delivery_direction": "One wavering high complaint and a short breath."
+        },
+        "SAD": {
+          "spoken_text": "Ooo... ee...",
+          "delivery_direction": "Float downward, then end on a tiny uncertain note."
+        },
+        "LAUGH": {
+          "spoken_text": "Hee... hoo... hee-eee!",
+          "delivery_direction": "Three airy notes drift apart, the last wavering upward."
+        },
+        "OUT": {
+          "spoken_text": "The voters are wrong; my carefully weighted spreadsheet was feeling extremely confident!",
+          "delivery_direction": "Panic at reality, then plead for faith in the numbers."
+        }
+      }
+    },
+    {
+      "id": "P-038",
+      "title": "The Goy Boy",
+      "source_page": 44,
+      "recording_index": 38,
+      "packet": 4,
+      "voice_card": {
+        "PITCH": "Upper-middle pitch with eager rises and embarrassed downward endings.",
+        "TEXTURE": "Bright, slightly thin resonance with a performative friendly smile.",
+        "PACE": "Fast approval-seeking explanations, pausing to check imagined reactions.",
+        "ARTICULATION": "Overstress borrowed slogans; rush through admissions of uncertainty.",
+        "RESET": "Wear a tentative smile and start with light forward sound."
+      },
+      "clips": {
+        "L1": {
+          "spoken_text": "I volunteered to defend the official position before learning what it was, because confidence looks much better on camera than preparation.",
+          "delivery_direction": "Sound proudly helpful; briefly wobble at the missing preparation."
+        },
+        "L2": {
+          "spoken_text": "My foreign policy comes from whichever spokesperson last called me a valuable ally, and I am available for another reassuring compliment.",
+          "delivery_direction": "Confess warmly; lean eagerly toward the hoped-for compliment."
+        },
+        "L3": {
+          "spoken_text": "I cannot explain the treaty, but I can repeat the approved slogan with enough enthusiasm to make questions seem terribly impolite.",
+          "delivery_direction": "Admit ignorance quickly; deliver the slogan boast with gusto."
+        },
+        "ANG": {
+          "spoken_text": "Eh! Nnh!",
+          "delivery_direction": "A startled protest catches in a small closed hum."
+        },
+        "SAD": {
+          "spoken_text": "Uhh... aw...",
+          "delivery_direction": "Let uncertainty soften into an openly disappointed vowel."
+        },
+        "LAUGH": {
+          "spoken_text": "Heh-heh... AH-heh?",
+          "delivery_direction": "Two eager chuckles overcompensate, then end in uncertainty."
+        },
+        "OUT": {
+          "spoken_text": "I defended your talking points; why does everybody keep asking what they mean!",
+          "delivery_direction": "Let the need for approval turn into flustered indignation."
+        }
+      }
+    },
+    {
+      "id": "P-039",
+      "title": "Iron Dome Daddy",
+      "source_page": 45,
+      "recording_index": 39,
+      "packet": 4,
+      "voice_card": {
+        "PITCH": "Low rounded pitch, rising protectively at the start of warnings.",
+        "TEXTURE": "Warm chest resonance with an overconfident paternal edge.",
+        "PACE": "Slow reassuring statements followed by brisk funding demands.",
+        "ARTICULATION": "Round reassuring vowels; punch costs and conditions very clearly.",
+        "RESET": "Open a broad soft mouth shape and settle the breath."
+      },
+      "clips": {
+        "L1": {
+          "spoken_text": "I can promise protection from incoming missiles, but apparently protection from politicians turning fear into an endless budget is a separate contract.",
+          "delivery_direction": "Reassure warmly; grow tired at the political exception."
+        },
+        "L2": {
+          "spoken_text": "Every alarm brings another speech about security, and somehow the children sheltering underneath it still get less attention than the procurement chart.",
+          "delivery_direction": "Lower the bravado; place clear weight on the children."
+        },
+        "L3": {
+          "spoken_text": "My shield has impressive coverage, although nobody has explained why basic accountability keeps finding a convenient gap in the system.",
+          "delivery_direction": "Advertise confidently; narrow into irritated suspicion at the gap."
+        },
+        "ANG": {
+          "spoken_text": "Hrrm! Hah!",
+          "delivery_direction": "A low protective hum opens into one firm exhale."
+        },
+        "SAD": {
+          "spoken_text": "Ooh... hhaa...",
+          "delivery_direction": "Hold a worried low vowel and release it slowly."
+        },
+        "LAUGH": {
+          "spoken_text": "Ho-ho... hah-hm.",
+          "delivery_direction": "Two warm chuckles turn into a small thoughtful rumble."
+        },
+        "OUT": {
+          "spoken_text": "Protecting people is the job; stop using them as scenery for your sales pitch!",
+          "delivery_direction": "Drop the reassuring tone for firm, direct anger."
+        }
+      }
+    },
+    {
+      "id": "P-073",
+      "title": "The Vatican Veto",
+      "source_page": 79,
+      "recording_index": 73,
+      "packet": 8,
+      "voice_card": {
+        "PITCH": "Rich lower-middle register with formal ceremonial rises",
+        "TEXTURE": "Rounded sonorous tone ending in a discreet nasal pinch",
+        "PACE": "Unhurried declarations, then a swift decisive refusal",
+        "ARTICULATION": "Long open vowels and immaculate final refusal consonants",
+        "RESET": "Round your lips and leave space before saying no"
+      },
+      "clips": {
+        "L1": {
+          "spoken_text": "Our institution welcomes difficult questions, provided nobody expects the answers to disturb the furniture of authority.",
+          "delivery_direction": "Start expansive, then grow protective on authority."
+        },
+        "L2": {
+          "spoken_text": "I support meaningful reform in principle, which is the safest place to leave it indefinitely.",
+          "delivery_direction": "Give in principle a luxuriant ceremonial pause."
+        },
+        "L3": {
+          "spoken_text": "Why hurry accountability when a commission can preserve the mystery for several beautifully upholstered generations?",
+          "delivery_direction": "Make upholstered sound like a sacred administrative virtue."
+        },
+        "ANG": {
+          "spoken_text": "Orrm! Nnh! Orrm!",
+          "delivery_direction": "Two rounded protests framing one clipped objection."
+        },
+        "SAD": {
+          "spoken_text": "Aah... ooh... mm.",
+          "delivery_direction": "A dignified sigh folds into private disappointment."
+        },
+        "LAUGH": {
+          "spoken_text": "Ho-hm-hm! Hooh.",
+          "delivery_direction": "Two discreet internal chuckles after a solemn opening."
+        },
+        "OUT": {
+          "spoken_text": "I did not approve this unauthorized outbreak of responsibility!",
+          "delivery_direction": "Formal indignation with a tiny crack in composure."
+        }
+      }
+    },
+    {
+      "id": "P-118",
+      "title": "Pastor PayPal",
+      "source_page": 124,
+      "recording_index": 118,
+      "packet": 12,
+      "voice_card": {
+        "PITCH": "Warm middle register rising into bright pleading crescendos",
+        "TEXTURE": "Honeyed rounded tone with a polished commercial sparkle",
+        "PACE": "Sermonlike swells, then rapid practical donation instructions",
+        "ARTICULATION": "Open welcoming vowels and sharply clear payment-related words",
+        "RESET": "Smile warmly and let the final phrase lean upward"
+      },
+      "clips": {
+        "L1": {
+          "spoken_text": "Your faith can move mountains, but my fundraising platform would prefer that it first move a recurring amount from your checking account.",
+          "delivery_direction": "Preach warmly, then become smoothly practical about payment."
+        },
+        "L2": {
+          "spoken_text": "I preach humility from a tax-exempt stage large enough to park the campaign bus of whichever politician booked my blessing.",
+          "delivery_direction": "Sound modest while casually enlarging the scene."
+        },
+        "L3": {
+          "spoken_text": "Why question my political influence when the donation page clearly labels every purchased endorsement as a voluntary expression of fellowship?",
+          "delivery_direction": "Let fellowship glow with comically misplaced sincerity."
+        },
+        "ANG": {
+          "spoken_text": "Ah-hnh! Eh! Ah-hnh!",
+          "delivery_direction": "Two wounded breathy protests around one sharp objection."
+        },
+        "SAD": {
+          "spoken_text": "Ooh... mm... aah.",
+          "delivery_direction": "A tender theatrical sigh briefly drops its public smile."
+        },
+        "LAUGH": {
+          "spoken_text": "Ho-lah-heh! Ho-lah!",
+          "delivery_direction": "A warm rolling triplet followed by a shorter smiling pair."
+        },
+        "OUT": {
+          "spoken_text": "Don't close that payment window while I'm still declaring your breakthrough!",
+          "delivery_direction": "Warm persuasion becomes an urgent unmistakable sales demand."
+        }
+      }
+    },
+    {
+      "id": "R-001",
+      "title": "Pope Prophetess",
+      "source_page": 125,
+      "recording_index": 119,
+      "packet": 12,
+      "voice_card": {
+        "PITCH": "Middle-low, rising in stately arcs before settling into certainty.",
+        "TEXTURE": "Clear and spacious with a faintly breathy ceremonial edge.",
+        "PACE": "Slow public proclamations, followed by quick practical asides.",
+        "ARTICULATION": "Long open vowels; make personal privileges cleanly and firmly audible.",
+        "RESET": "Lift the chest comfortably and let the mouth open without tension."
+      },
+      "clips": {
+        "L1": {
+          "spoken_text": "My vision revealed a government devoted to humble service, with a very large ceremonial balcony reserved exclusively for my humble speeches.",
+          "delivery_direction": "Rise grandly toward service; quietly enjoy the balcony detail."
+        },
+        "L2": {
+          "spoken_text": "I welcome questions from every citizen, provided the questions committee has first verified that the answers make me look wise.",
+          "delivery_direction": "Keep the welcome expansive while narrowing the permission."
+        },
+        "L3": {
+          "spoken_text": "The palace must embrace reform immediately, beginning with a new portrait of me personally announcing that reform has already happened.",
+          "delivery_direction": "Treat the portrait as decisive evidence of meaningful progress."
+        },
+        "ANG": {
+          "spoken_text": "Hoh! Hrrm-ah!",
+          "delivery_direction": "One offended open vowel and a short commanding hum."
+        },
+        "SAD": {
+          "spoken_text": "Aah... mmmh...",
+          "delivery_direction": "Let a spacious sigh sink into a quiet closed hum."
+        },
+        "LAUGH": {
+          "spoken_text": "Oho... ho-ho... hah.",
+          "delivery_direction": "A ceremonial opening chuckle softens into a private amused finish."
+        },
+        "OUT": {
+          "spoken_text": "You may question my prophecy after the cameras have left!",
+          "delivery_direction": "Keep the command stately; stress the condition with sudden speed."
+        }
+      }
+    },
+    {
+      "id": "R-005",
+      "title": "Guru Gullible",
+      "source_page": 129,
+      "recording_index": 123,
+      "packet": 13,
+      "voice_card": {
+        "PITCH": "High-middle, always a little surprised by the next thought.",
+        "TEXTURE": "Breathy and round with an eager, soft-edged brightness.",
+        "PACE": "Quick discoveries, wondering pauses, then faster enthusiastic conclusions.",
+        "ARTICULATION": "Round hopeful vowels; stumble lightly before impressive borrowed terminology.",
+        "RESET": "Relax the jaw and let a bright, curious breath start the voice."
+      },
+      "clips": {
+        "L1": {
+          "spoken_text": "A stranger sold me a certificate of universal wisdom, so I am now qualified to advise the government on everything.",
+          "delivery_direction": "Sound honestly thrilled by the certificate and its implications."
+        },
+        "L2": {
+          "spoken_text": "My retreat teaches independent thinking by asking students to repeat whichever life-changing claim I most recently heard at breakfast.",
+          "delivery_direction": "Celebrate independent thinking; mention breakfast with innocent pride."
+        },
+        "L3": {
+          "spoken_text": "I endorsed the minister because his brochure said integrity, and surely a professionally printed brochure would never misuse such an important word.",
+          "delivery_direction": "Treat the printing quality as your strongest possible evidence."
+        },
+        "ANG": {
+          "spoken_text": "Eh-eh! Hff!",
+          "delivery_direction": "Two startled little vowels end in a disappointed puff."
+        },
+        "SAD": {
+          "spoken_text": "Ooh? Ehh...",
+          "delivery_direction": "Begin with confused hope, then let it deflate."
+        },
+        "LAUGH": {
+          "spoken_text": "Hih-hih... oh-ho!",
+          "delivery_direction": "Two delighted tiny giggles open into a surprised rounded chuckle."
+        },
+        "OUT": {
+          "spoken_text": "Stop confusing me with evidence; I already bought the deluxe certificate!",
+          "delivery_direction": "Plead for simplicity, then defend the purchase with sudden firmness."
+        }
+      }
+    },
+    {
+      "id": "R-006",
+      "title": "Master Manipulator",
+      "source_page": 130,
+      "recording_index": 124,
+      "packet": 13,
+      "voice_card": {
+        "PITCH": "Low-middle, controlled closely with small reassuring upward turns.",
+        "TEXTURE": "Silken and intimate, with a firm center beneath the softness.",
+        "PACE": "Slow coaxing clauses; leave space for imaginary agreement.",
+        "ARTICULATION": "Gentle beginnings; clearly underline obligations hidden inside caring phrases.",
+        "RESET": "Soften the cheeks and place the voice close behind relaxed lips."
+      },
+      "clips": {
+        "L1": {
+          "spoken_text": "You are always free to leave my movement, and everyone you love is always free to stop speaking to you afterward.",
+          "delivery_direction": "Keep the entire condition soft, patient and apparently supportive."
+        },
+        "L2": {
+          "spoken_text": "I never tell followers what to think; I simply explain which thoughts prove they have betrayed everyone who cares about them.",
+          "delivery_direction": "Sound compassionate while carefully tightening the emotional condition."
+        },
+        "L3": {
+          "spoken_text": "My candidate respects personal choice, so we made a public list of every member who made the wrong personal choice.",
+          "delivery_direction": "Treat the public list as ordinary community assistance."
+        },
+        "ANG": {
+          "spoken_text": "Hnn! Sshh-uh!",
+          "delivery_direction": "A restrained low hum slips into a quiet hiss."
+        },
+        "SAD": {
+          "spoken_text": "Huhh... mm...",
+          "delivery_direction": "Let a gentle breath settle into a small inward hum."
+        },
+        "LAUGH": {
+          "spoken_text": "Hhm-heh... heh.",
+          "delivery_direction": "One close humming chuckle, then a smaller confirming breath laugh."
+        },
+        "OUT": {
+          "spoken_text": "After everything I gave you, you dare call that your decision?",
+          "delivery_direction": "Stay quiet; make the final question unmistakably possessive."
+        }
+      }
+    },
+    {
+      "id": "R-007",
+      "title": "Prophet Doomsday",
+      "source_page": 131,
+      "recording_index": 125,
+      "packet": 13,
+      "voice_card": {
+        "PITCH": "Low-middle, wavering upward during announcements of imminent catastrophe.",
+        "TEXTURE": "Dry and hollow with a tremulous, breath-led edge.",
+        "PACE": "Slow ominous buildups, suddenly rushed when defending missed predictions.",
+        "ARTICULATION": "Stretch dangerous nouns; clip dates and inconvenient qualifying details.",
+        "RESET": "Let the mouth hang loosely and start with a comfortable low exhale."
+      },
+      "clips": {
+        "L1": {
+          "spoken_text": "The end arrives this Friday, unless the opposition wins the vote, in which case I will announce a more politically useful Friday.",
+          "delivery_direction": "Build dread, then hurry the scheduling exception without embarrassment."
+        },
+        "L2": {
+          "spoken_text": "My emergency survival fund remains open because the apocalypse keeps approaching at a speed remarkably compatible with monthly fundraising targets.",
+          "delivery_direction": "Sound grave while describing the convenient recurring timetable."
+        },
+        "L3": {
+          "spoken_text": "The empty sky proves my warning worked, and the coming storm will also prove my warning worked, so please renew your support.",
+          "delivery_direction": "Give both proofs equal certainty and the renewal urgent warmth."
+        },
+        "ANG": {
+          "spoken_text": "Rrah! Hhh-hnn!",
+          "delivery_direction": "One light open rasp closes into a shaky hum."
+        },
+        "SAD": {
+          "spoken_text": "Ooo-uh... ahh...",
+          "delivery_direction": "Let the first vowel wobble, then release a falling sigh."
+        },
+        "LAUGH": {
+          "spoken_text": "Hoh... heh-heh... aah.",
+          "delivery_direction": "A hollow chuckle becomes nervous giggles and an exhausted breath."
+        },
+        "OUT": {
+          "spoken_text": "Do not check the calendar; catastrophe operates on my timetable!",
+          "delivery_direction": "Snap at calendar, then restore your ominous ceremonial pace."
+        }
+      }
+    },
+    {
+      "id": "R-008",
+      "title": "Reverend End Times",
+      "source_page": 132,
+      "recording_index": 126,
+      "packet": 13,
+      "voice_card": {
+        "PITCH": "Middle, rising through repeated steps to a bright ringing peak.",
+        "TEXTURE": "Broad and rhythmic, with a lightly gravelly speaking center.",
+        "PACE": "Bouncing public-address phrases followed by sudden commercial briskness.",
+        "ARTICULATION": "Firm rhythmic stresses; make invitations open and selling points unmistakable.",
+        "RESET": "Set a relaxed chest resonance and open the smile on stressed syllables."
+      },
+      "clips": {
+        "L1": {
+          "spoken_text": "The last days are upon us, friends, and our building campaign cannot afford to wait until the last days are officially confirmed.",
+          "delivery_direction": "Build a public-address rhythm, then briskly defend the campaign."
+        },
+        "L2": {
+          "spoken_text": "I warned the council that moral collapse was imminent, then offered to postpone my warning in exchange for a favorable broadcasting permit.",
+          "delivery_direction": "Keep the warning grand and the bargaining pleasantly practical."
+        },
+        "L3": {
+          "spoken_text": "Pack lightly for eternity, but buy the premium luggage from my ministry so we can travel into the unknown as paying partners.",
+          "delivery_direction": "Sound welcoming; bounce cheerfully through the luggage sales pitch."
+        },
+        "ANG": {
+          "spoken_text": "Hah! Huh-rr!",
+          "delivery_direction": "A rhythmic open burst followed by one brief chest grumble."
+        },
+        "SAD": {
+          "spoken_text": "Awh... huhh... mm.",
+          "delivery_direction": "Let a broad lament shrink through breath into a hum."
+        },
+        "LAUGH": {
+          "spoken_text": "Ha-haw! Heh-haw!",
+          "delivery_direction": "Two swinging pairs of chuckles with a higher second start."
+        },
+        "OUT": {
+          "spoken_text": "The world can end after we reach the fundraising target!",
+          "delivery_direction": "Drive the sentence forward and punch the last two words."
+        }
+      }
+    },
+    {
+      "id": "R-009",
+      "title": "Brother Brainwash",
+      "source_page": 133,
+      "recording_index": 127,
+      "packet": 13,
+      "voice_card": {
+        "PITCH": "Middle-low, restricted to a soothing two-note rocking pattern.",
+        "TEXTURE": "Soft and smooth with a faint closed-mouth nasal quality.",
+        "PACE": "Regular repeated units; suddenly fast when an outsider interrupts.",
+        "ARTICULATION": "Round connecting syllables; make instructions unnaturally even and clear.",
+        "RESET": "Keep the jaw loose and rock a gentle hum between two notes."
+      },
+      "clips": {
+        "L1": {
+          "spoken_text": "You are becoming your true self whenever your true self repeats my exact opinions without the exhausting burden of considering alternatives.",
+          "delivery_direction": "Keep the rhythm gentle and make alternatives sound tiring."
+        },
+        "L2": {
+          "spoken_text": "Our discussion circle welcomes disagreement, which we carefully transform into agreement before anyone is permitted to leave the discussion circle.",
+          "delivery_direction": "Use the same soothing rhythm for welcome and restriction."
+        },
+        "L3": {
+          "spoken_text": "The minister asked for loyal citizens, so I taught the group to clap whenever the minister pauses to breathe.",
+          "delivery_direction": "Sound pleased by the simplicity of your civic training."
+        },
+        "ANG": {
+          "spoken_text": "Mmm! Mmm! Hh!",
+          "delivery_direction": "Two equal closed hums end in a short breath release."
+        },
+        "SAD": {
+          "spoken_text": "Mmm... mmm... uh...",
+          "delivery_direction": "Repeat softly, then let the last sound lose the pattern."
+        },
+        "LAUGH": {
+          "spoken_text": "Hm-ha, hm-ha, hm-ha.",
+          "delivery_direction": "Three identical rocking pairs, each gently emphasized on ha."
+        },
+        "OUT": {
+          "spoken_text": "Stop thinking ahead; you are getting out of synchronization!",
+          "delivery_direction": "Break the soothing rhythm into a sudden brisk correction."
+        }
+      }
+    },
+    {
+      "id": "R-010",
+      "title": "Messiah Maximus",
+      "source_page": 134,
+      "recording_index": 128,
+      "packet": 13,
+      "voice_card": {
+        "PITCH": "Low, climbing dramatically into a broad heroic middle register.",
+        "TEXTURE": "Booming and rounded with a theatrical chest resonance.",
+        "PACE": "Large declarative beats followed by sweeping, breath-filled conclusions.",
+        "ARTICULATION": "Overpronounce titles; make every personal achievement sound physically enormous.",
+        "RESET": "Stand comfortably tall and give broad vowels plenty of open mouth space."
+      },
+      "clips": {
+        "L1": {
+          "spoken_text": "My movement requires a larger stadium because the ordinary stadium cannot adequately contain the humility of my historic national mission.",
+          "delivery_direction": "Grow larger with every phrase; land grandly on humility."
+        },
+        "L2": {
+          "spoken_text": "I promised to lift the people, so the production crew raised my platform until everyone could clearly see who was doing the lifting.",
+          "delivery_direction": "Make the technical arrangement sound like a heroic fulfillment."
+        },
+        "L3": {
+          "spoken_text": "The constitution needs one minor adjustment: wherever it says public servant, insert my name in letters visible from the moon.",
+          "delivery_direction": "Keep minor adjustment casual, then expand magnificently toward moon."
+        },
+        "ANG": {
+          "spoken_text": "HROH! Hah!",
+          "delivery_direction": "Use two broad comfortable chest bursts without forcing volume."
+        },
+        "SAD": {
+          "spoken_text": "Oooh... aaahh...",
+          "delivery_direction": "Two spacious descending vowels, the second visibly deflated."
+        },
+        "LAUGH": {
+          "spoken_text": "HOH-hoh! Ha-ha-HAA!",
+          "delivery_direction": "A deep pair climbs into three increasingly expansive laughs."
+        },
+        "OUT": {
+          "spoken_text": "Who authorized a miracle without placing my name above it?",
+          "delivery_direction": "Sound thunderously offended by the missing credit."
+        }
+      }
+    },
+    {
+      "id": "R-012",
+      "title": "Rabbi Revenue",
+      "source_page": 136,
+      "recording_index": 130,
+      "packet": 13,
+      "voice_card": {
+        "PITCH": "Middle-low, warm and thoughtful with measured upward questioning turns.",
+        "TEXTURE": "Clear and mellow, with a dry edge when authority is challenged.",
+        "PACE": "Patient teaching rhythm, becoming brisk around personal administrative decisions.",
+        "ARTICULATION": "Fully articulate each clause; underline distinctions that conveniently excuse the speaker.",
+        "RESET": "Keep the jaw loose and place a warm hum behind the upper palate."
+      },
+      "clips": {
+        "L1": {
+          "spoken_text": "I promised our congregation open books, then commissioned a very expensive lecture on why transparency requires a closed committee.",
+          "delivery_direction": "Begin like a patient teacher; make the reversal sound scholarly."
+        },
+        "L2": {
+          "spoken_text": "Ask about my community grants and I will explain the impressive size of my portrait on every envelope distributed by the council.",
+          "delivery_direction": "Grow quietly proud as the answer drifts toward your portrait."
+        },
+        "L3": {
+          "spoken_text": "I asked the council to protect religious freedom, then submitted a zoning exception protecting my private guesthouse from the council.",
+          "delivery_direction": "Give freedom sincere warmth; become brisk about your guesthouse."
+        },
+        "ANG": {
+          "spoken_text": "Hmm! Ah-rr!",
+          "delivery_direction": "A firm thoughtful hum breaks into one brief open protest."
+        },
+        "SAD": {
+          "spoken_text": "Ohh... mm-huh...",
+          "delivery_direction": "A warm falling vowel ends in a small breath-led hum."
+        },
+        "LAUGH": {
+          "spoken_text": "Ah-heh... hm-heh-heh.",
+          "delivery_direction": "One thoughtful chuckle becomes three compact, privately pleased pulses."
+        },
+        "OUT": {
+          "spoken_text": "Question the policy all you like; leave my special exception alone!",
+          "delivery_direction": "Stay measured until special exception receives a sharp personal emphasis."
+        }
+      }
+    },
+    {
+      "id": "R-014",
+      "title": "The Holy Lobbyist",
+      "source_page": 138,
+      "recording_index": 132,
+      "packet": 14,
+      "voice_card": {
+        "PITCH": "Middle, slightly lifted with a low confidential landing.",
+        "TEXTURE": "Satiny and close, with an easy diplomatic smile.",
+        "PACE": "Fluid networking phrases; pause precisely before offering special access.",
+        "ARTICULATION": "Gentle vowels and clean titles; make favors sound like neutral procedure.",
+        "RESET": "Let the lips relax into a small smile and keep resonance forward."
+      },
+      "clips": {
+        "L1": {
+          "spoken_text": "I represent the sacred right of my institution to bypass the parking rules imposed on every other institution in the district.",
+          "delivery_direction": "Give sacred right grandeur, then treat parking as equally weighty."
+        },
+        "L2": {
+          "spoken_text": "Before the council vote, I arranged a private listening session where only the people already agreeing with me received invitations.",
+          "delivery_direction": "Sound pleasantly organized and proud of the carefully chosen listeners."
+        },
+        "L3": {
+          "spoken_text": "My conscience remains entirely independent, although its preferred legislation does arrive in the same envelope as my exclusive banquet invitations.",
+          "delivery_direction": "Leave a discreet pause before mentioning the shared envelope."
+        },
+        "ANG": {
+          "spoken_text": "Hnn! Tss-ah!",
+          "delivery_direction": "A low contained objection opens into a soft short hiss."
+        },
+        "SAD": {
+          "spoken_text": "Huh... ooh-mm...",
+          "delivery_direction": "Release a disappointed breath, then round it into a hum."
+        },
+        "LAUGH": {
+          "spoken_text": "Hah-heh... heh-hum.",
+          "delivery_direction": "A polished social chuckle closes into a quietly satisfied hum."
+        },
+        "OUT": {
+          "spoken_text": "Do not put this in the minutes; we are building relationships!",
+          "delivery_direction": "Hush the opening urgently; smile through the official explanation."
+        }
+      }
+    },
+    {
+      "id": "R-015",
+      "title": "Guru Goldfinger",
+      "source_page": 139,
+      "recording_index": 133,
+      "packet": 14,
+      "voice_card": {
+        "PITCH": "Low-middle, rising sensually around luxurious or exclusive promises.",
+        "TEXTURE": "Smooth and rounded with a soft, indulgent breath underneath.",
+        "PACE": "Slow enticing phrases punctuated by unexpectedly firm instructions.",
+        "ARTICULATION": "Stretch tactile vowels; make expensive adjectives unusually warm and clear.",
+        "RESET": "Relax the lips and let a comfortable low hum open slowly."
+      },
+      "clips": {
+        "L1": {
+          "spoken_text": "I teach freedom from material attachment in a room where every chair bears the name of someone who bought my personal attention.",
+          "delivery_direction": "Offer serenity, then savor the room and its careful arrangement."
+        },
+        "L2": {
+          "spoken_text": "The minister called my private island excessive, so I invited him to experience the healing properties of exempting private islands from tax.",
+          "delivery_direction": "Make the invitation soft and the exemption wonderfully restorative."
+        },
+        "L3": {
+          "spoken_text": "My golden touch transforms public grants into spiritual luxury, which is why the retreat has marble fountains and the village still needs plumbing.",
+          "delivery_direction": "Keep the luxury soothing; mention the plumbing as distant background."
+        },
+        "ANG": {
+          "spoken_text": "Hrr-om! Hah!",
+          "delivery_direction": "A rounded low grumble ends in one short open objection."
+        },
+        "SAD": {
+          "spoken_text": "Ommm... uh...",
+          "delivery_direction": "Let a comfortable humming vowel lose its final support."
+        },
+        "LAUGH": {
+          "spoken_text": "Oho-ho... heh.",
+          "delivery_direction": "A luxurious rolling chuckle ends in one private dry pulse."
+        },
+        "OUT": {
+          "spoken_text": "Hands off the fountain; that is where I contemplate other people suffering!",
+          "delivery_direction": "Protect the fountain sharply, then recover your serene self-importance."
+        }
+      }
+    },
+    {
+      "id": "R-016",
+      "title": "Guru Premium",
+      "source_page": 140,
+      "recording_index": 134,
+      "packet": 14,
+      "voice_card": {
+        "PITCH": "Middle-high, hovering smoothly above an ordinary conversational register.",
+        "TEXTURE": "Breathy and polished with a conspicuously delicate finish.",
+        "PACE": "Spacious elegant pauses; quick efficient delivery of access conditions.",
+        "ARTICULATION": "Soft rounded beginnings; make tier names and restrictions perfectly crisp.",
+        "RESET": "Lift the soft palate and keep a small, relaxed smile."
+      },
+      "clips": {
+        "L1": {
+          "spoken_text": "Basic enlightenment teaches acceptance, while my premium course explains how to stop accepting the basic enlightenment package and purchase the advanced one.",
+          "delivery_direction": "Stay serene while making the upgrade sound spiritually inevitable."
+        },
+        "L2": {
+          "spoken_text": "I advised the government to make wellbeing accessible, then asked that my exclusive wellbeing center remain inaccessible to ordinary government inspection.",
+          "delivery_direction": "Give accessible a warm glow; handle inspection briskly."
+        },
+        "L3": {
+          "spoken_text": "Your inner peace is priceless, which means my assistant and I must discuss a very serious price before you are allowed inside.",
+          "delivery_direction": "Pause after priceless; finish with gently immovable certainty."
+        },
+        "ANG": {
+          "spoken_text": "Hih! Sss-hm!",
+          "delivery_direction": "A small offended vowel slides into a restrained hiss-hum."
+        },
+        "SAD": {
+          "spoken_text": "Iih... ooh... mm.",
+          "delivery_direction": "Let a delicate vowel fall into a tiny closed hum."
+        },
+        "LAUGH": {
+          "spoken_text": "Hee... heh... hih-hih.",
+          "delivery_direction": "Two airy isolated chuckles end in a quick refined pair."
+        },
+        "OUT": {
+          "spoken_text": "Please lower your expectations; your plan does not include unlimited serenity!",
+          "delivery_direction": "Keep please exquisite while making the restriction unmistakable."
+        }
+      }
+    },
+    {
+      "id": "R-019",
+      "title": "Doctor Vibrations",
+      "source_page": 143,
+      "recording_index": 137,
+      "packet": 14,
+      "voice_card": {
+        "PITCH": "Low-middle, wavering mildly around an otherwise steady speaking note.",
+        "TEXTURE": "Reedy and humming, with a dry, learned-sounding center.",
+        "PACE": "Measured demonstrations followed by quick leaps to sweeping conclusions.",
+        "ARTICULATION": "Overarticulate technical-sounding terms; blur the jump between evidence and certainty.",
+        "RESET": "Start from a comfortable closed hum and gently open the lips."
+      },
+      "clips": {
+        "L1": {
+          "spoken_text": "My device detects invisible political negativity, particularly when the negativity comes from officials asking whether my device has ever passed a test.",
+          "delivery_direction": "Present the objection as impressive confirmation of the device."
+        },
+        "L2": {
+          "spoken_text": "The laboratory rejected my findings, so I founded a laboratory whose findings cannot be rejected without first receiving my written permission.",
+          "delivery_direction": "Make the new laboratory sound like a practical scientific advance."
+        },
+        "L3": {
+          "spoken_text": "I vibrated beside the hospital budget until the minister agreed to fund my vibration room instead of replacing the broken ambulance.",
+          "delivery_direction": "Keep the cadence clinical while revealing the funding priority."
+        },
+        "ANG": {
+          "spoken_text": "Vmm! Rr-ah!",
+          "delivery_direction": "Use a gentle humming buzz, then one short open grumble."
+        },
+        "SAD": {
+          "spoken_text": "Ummm... ooo...",
+          "delivery_direction": "Let the hum drift downward into a fading round vowel."
+        },
+        "LAUGH": {
+          "spoken_text": "Vhm-heh, vhm-heh, heh.",
+          "delivery_direction": "Two humming chuckles and one dry final pulse."
+        },
+        "OUT": {
+          "spoken_text": "Stop asking for measurements; your skepticism is interfering with my equipment!",
+          "delivery_direction": "Grow brisk and defensive while preserving your precise lecture diction."
+        }
+      }
+    }
+  ],
+  "references": [
+    {
+      "canonical_id": "P-003",
+      "character_id": "4baf2282-de61-54d2-aeb5-f61adb39f2ce",
+      "name": "Xi Jinping / communist superhero concept",
+      "clip_code": "L1",
+      "reference_path": "production/voice-intake-20261117/clips/P-003/P-003_L1.wav",
+      "reference_sha256": "8665a7572ae67152544cd7dfa9e5fb5139c00c1a06253f7c17cf3d9f2773f6a4",
+      "duration_seconds": 8.18,
+      "reference_text": "america can keep its applause i prefer five year plan in which communism wins and the microphones agree",
+      "script_text": "America can keep its applause; I prefer a five-year plan in which communism wins and the microphones agree.",
+      "transcript_basis": "Timestamped local Whisper ASR of the performance; script is kept separately",
+      "audition_reviewed": false,
+      "match_score": 0.9474,
+      "source_filename": "jingjingjing and Putin prison.mp3",
+      "source_sha256": "e671d38a3768635d530ba6f541fc3c8771e70eea2f44f9acb34c73963f1a094a",
+      "start_seconds": 6.28,
+      "end_seconds": 14.46
+    },
+    {
+      "canonical_id": "P-004",
+      "character_id": "4fcbc954-ab89-5fd4-b997-fb4e2315a1a2",
+      "name": "Putin Prison",
+      "clip_code": "L1",
+      "reference_path": "production/voice-intake-20261117/clips/P-004/P-004_L1.wav",
+      "reference_sha256": "e340dc423ec79a0d8e221ad5fa8721a2dbe52e38680a645d9061d41756f02951",
+      "duration_seconds": 7.84,
+      "reference_text": "my opponents enjoy complete freedom of expression provided they express it quietly from the correct side of these bars",
+      "script_text": "My opponents enjoy complete freedom of expression, provided they express it quietly from the correct side of these bars.",
+      "transcript_basis": "Timestamped local Whisper ASR of the performance; script is kept separately",
+      "audition_reviewed": false,
+      "match_score": 1.0,
+      "source_filename": "jingjingjing and Putin prison.mp3",
+      "source_sha256": "e671d38a3768635d530ba6f541fc3c8771e70eea2f44f9acb34c73963f1a094a",
+      "start_seconds": 62.57,
+      "end_seconds": 70.41
+    },
+    {
+      "canonical_id": "P-005",
+      "character_id": "3ae5f184-65c7-5bb5-811f-92e3bc4a2436",
+      "name": "King John Boom",
+      "clip_code": "L2",
+      "reference_path": "production/voice-intake-20261117/clips/P-005/P-005_L2.wav",
+      "reference_sha256": "866a10eaacb87aee7077c0412d9c362326ed3be47975221302437634316bff95",
+      "duration_seconds": 7.3,
+      "reference_text": "other governments need public approval but i have a crown and a balcony and a button marked national",
+      "script_text": "Other governments need public approval, but I have a crown, a balcony, and a button marked national enthusiasm.",
+      "transcript_basis": "Timestamped local Whisper ASR of the performance; script is kept separately",
+      "audition_reviewed": false,
+      "match_score": 0.9444,
+      "source_filename": "kingjohnboom and lil rocket.mp3",
+      "source_sha256": "8678d861ce2df997247a66308be43e0ade7471c409c9399a7e7bbd809f93d92e",
+      "start_seconds": 21.12,
+      "end_seconds": 28.42
+    },
+    {
+      "canonical_id": "P-006",
+      "character_id": "6882a9c3-724b-592a-b069-4a98fedb2deb",
+      "name": "Supreme Little Rocket",
+      "clip_code": "L2",
+      "reference_path": "production/voice-intake-20261117/clips/P-006/P-006_L2.wav",
+      "reference_sha256": "98d651c7cfbf644140445821ffe61f97f014c1af73d93f1f4041c175cf67e427",
+      "duration_seconds": 6.02,
+      "reference_text": "my five year plan contains one year of planning and four years of making everyone clap at the same",
+      "script_text": "My five-year plan contains one year of planning and four years of making everyone clap at the same missile.",
+      "transcript_basis": "Timestamped local Whisper ASR of the performance; script is kept separately",
+      "audition_reviewed": false,
+      "match_score": 0.95,
+      "source_filename": "kingjohnboom and lil rocket.mp3",
+      "source_sha256": "8678d861ce2df997247a66308be43e0ade7471c409c9399a7e7bbd809f93d92e",
+      "start_seconds": 72.15,
+      "end_seconds": 78.17
+    },
+    {
+      "canonical_id": "P-007",
+      "character_id": "2cc9179e-7059-5daa-bfee-85ab939fd413",
+      "name": "Bibi the Bunker King",
+      "clip_code": "L3",
+      "reference_path": "production/voice-intake-20261117/clips/P-007/P-007_L3.wav",
+      "reference_sha256": "9eeca690c01b7de96a825958ba7fc43872442eb3ad39176a3ce5a7fb9313285c",
+      "duration_seconds": 10.54,
+      "reference_text": "i welcome an independent investigation as soon as my entirely independent committee finishes deciding which doors it may open",
+      "script_text": "I welcome an independent investigation as soon as my entirely independent committee finishes deciding which doors it may open.",
+      "transcript_basis": "Timestamped local Whisper ASR of the performance; script is kept separately",
+      "audition_reviewed": false,
+      "match_score": 1.0,
+      "source_filename": "bibi bunker king.mp3",
+      "source_sha256": "235d2a142ce0a9b2c01dfaa87e63e8b598d6535ff3364943177bcd1bd5e48975",
+      "start_seconds": 32.31,
+      "end_seconds": 42.85
+    },
+    {
+      "canonical_id": "P-008",
+      "character_id": "4819d464-b672-5c57-a8bf-9a1ded6ccbd6",
+      "name": "Sleepy Joe Bot",
+      "clip_code": "L2",
+      "reference_path": "production/voice-intake-20261117/clips/P-008/P-008_L2.wav",
+      "reference_sha256": "c2d3dd9bff6b3605418392a7657c32e961665ba6f8f6e3f58c0e143331d5bd2d",
+      "duration_seconds": 13.7,
+      "reference_text": "the economy is doing beautifully according to this dashboard although the grocery receipt keeps triggering my emergency contradiction sensor",
+      "script_text": "The economy is doing beautifully according to this dashboard, although the grocery receipt keeps triggering my emergency contradiction sensor.",
+      "transcript_basis": "Timestamped local Whisper ASR of the performance; script is kept separately",
+      "audition_reviewed": false,
+      "match_score": 1.0,
+      "source_filename": "sleepy koe.mp3",
+      "source_sha256": "f56128033131822849a34f90fa99d15a66101672698977aaf3cdf38a28198e6e",
+      "start_seconds": 22.35,
+      "end_seconds": 36.05
+    },
+    {
+      "canonical_id": "P-009",
+      "character_id": "d6511554-2770-5ef5-9b14-06596f60485f",
+      "name": "Kamala Chameleon",
+      "clip_code": "L1",
+      "reference_path": "production/voice-intake-20261117/clips/P-009/P-009_L1.wav",
+      "reference_sha256": "b9844ceef5876ef2b717f6a8e7716e624338341322318a0b1607b558cd708237",
+      "duration_seconds": 9.94,
+      "reference_text": "my position has always been consistent with the position required by the moment in this particular position becomes necessary",
+      "script_text": "My position has always been consistent with the position required by the moment in which this particular position becomes necessary.",
+      "transcript_basis": "Timestamped local Whisper ASR of the performance; script is kept separately",
+      "audition_reviewed": false,
+      "match_score": 0.95,
+      "source_filename": "kamala chameleon .mp3",
+      "source_sha256": "2a3038fb8eb7ea4dd272f8c1dccd912cb8a9b0a97f4839831dcfa16727e83c08",
+      "start_seconds": 5.95,
+      "end_seconds": 15.89
+    },
+    {
+      "canonical_id": "P-011",
+      "character_id": "e6792b3a-6110-5005-a880-e02f2c5f5636",
+      "name": "Elon Husk",
+      "clip_code": "L1",
+      "reference_path": "production/voice-intake-20261117/clips/P-011/P-011_L1.wav",
+      "reference_sha256": "924e328102935b040c786c40ea30e47b0642b80a4fc772f683fe7263825a77c5",
+      "duration_seconds": 9.04,
+      "reference_text": "i bought the public sphere so freedom of speech now comes with a monthly invoice and my personal approval",
+      "script_text": "I bought the public square, so freedom of speech now comes with a monthly invoice and my personal approval.",
+      "transcript_basis": "Timestamped local Whisper ASR of the performance; script is kept separately",
+      "audition_reviewed": false,
+      "match_score": 0.9474,
+      "source_filename": "a lot.mp3",
+      "source_sha256": "55bd33974fb90b96e96a8ae0bf47368c3e163b7645b1e2543d85c68dcff9bbfa",
+      "start_seconds": 34.67,
+      "end_seconds": 43.71
+    },
+    {
+      "canonical_id": "P-016",
+      "character_id": "124996be-41f1-5b24-8325-496b83353102",
+      "name": "Captain Compromise",
+      "clip_code": "L1",
+      "reference_path": "production/voice-intake-20261117/clips/P-016/P-016_L1.wav",
+      "reference_sha256": "08937458e9d9e0220eeeb251d008a519d2267ba3b6069cf2298b94f787a9c252",
+      "duration_seconds": 10.52,
+      "reference_text": "i have negotiated a historic agreement in which workers lose their wages and donors keep their loopholes and everyone receives a",
+      "script_text": "I have negotiated a historic agreement in which workers lose their wages, donors keep their loopholes, and everyone receives a handshake.",
+      "transcript_basis": "Timestamped local Whisper ASR of the performance; script is kept separately",
+      "audition_reviewed": false,
+      "match_score": 0.9524,
+      "source_filename": "2026_11_17_12_23_12.mp3",
+      "source_sha256": "72aaae2f8a60534c2f6cc28b4e96fc7b09b7a832c4006827de66f461295c3937",
+      "start_seconds": 7.9,
+      "end_seconds": 18.42
+    },
+    {
+      "canonical_id": "P-017",
+      "character_id": "b25904fb-5e5f-5cf0-94e7-9cefa9bd68d5",
+      "name": "The Saffron Strategist",
+      "clip_code": "L3",
+      "reference_path": "production/voice-intake-20261117/clips/P-017/P-017_L3.wav",
+      "reference_sha256": "90486a64aa925ec2b0d2fa0dd903d24b01339f1a5a3caf1da2486e5b220e08e6",
+      "duration_seconds": 6.22,
+      "reference_text": "history is much easier to govern when the textbooks applaud before the children have learned how to ask questions",
+      "script_text": "History is much easier to govern when the textbooks applaud before the children have learned how to ask questions.",
+      "transcript_basis": "Timestamped local Whisper ASR of the performance; script is kept separately",
+      "audition_reviewed": false,
+      "match_score": 1.0,
+      "source_filename": "2026_11_17_12_23_12.mp3",
+      "source_sha256": "72aaae2f8a60534c2f6cc28b4e96fc7b09b7a832c4006827de66f461295c3937",
+      "start_seconds": 112.58,
+      "end_seconds": 118.8
+    },
+    {
+      "canonical_id": "P-018",
+      "character_id": "8fa923bd-cae7-5ebb-bbc8-ffff586df7d9",
+      "name": "Sultan Spin",
+      "clip_code": "L3",
+      "reference_path": "production/voice-intake-20261117/clips/P-018/P-018_L3.wav",
+      "reference_sha256": "1078252e31af51ba1b9f429e5bb30a6e492a7717dff5494b5bbcbd639c878e8a",
+      "duration_seconds": 6.38,
+      "reference_text": "my opponents are free to criticize provided they explain why their criticism sounds exactly like an emergency",
+      "script_text": "My opponents are free to criticize, provided they first explain why their criticism sounds exactly like an emergency.",
+      "transcript_basis": "Timestamped local Whisper ASR of the performance; script is kept separately",
+      "audition_reviewed": false,
+      "match_score": 0.9444,
+      "source_filename": "2026_11_17_12_23_12.mp3",
+      "source_sha256": "72aaae2f8a60534c2f6cc28b4e96fc7b09b7a832c4006827de66f461295c3937",
+      "start_seconds": 174.57,
+      "end_seconds": 180.95
+    },
+    {
+      "canonical_id": "P-019",
+      "character_id": "24e44d02-94ab-57cc-b779-a432c22f83f8",
+      "name": "Captain ICE",
+      "clip_code": "L3",
+      "reference_path": "production/voice-intake-20261117/clips/P-019/P-019_L3.wav",
+      "reference_sha256": "b7d40bb41e3f16fb65e8d01150de6377fe2cda6dec9e557218bc0f0737e5ea5a",
+      "duration_seconds": 8.26,
+      "reference_text": "i have three forms for proving you belong and 12 departments prepared to explain why you completed the wrong one",
+      "script_text": "I have three forms for proving you belong and twelve departments prepared to explain why you completed the wrong one.",
+      "transcript_basis": "Timestamped local Whisper ASR of the performance; script is kept separately",
+      "audition_reviewed": false,
+      "match_score": 0.95,
+      "source_filename": "2026_11_17_12_23_12.mp3",
+      "source_sha256": "72aaae2f8a60534c2f6cc28b4e96fc7b09b7a832c4006827de66f461295c3937",
+      "start_seconds": 222.52,
+      "end_seconds": 230.78
+    },
+    {
+      "canonical_id": "P-020",
+      "character_id": "c5a7c53d-ed8a-5083-94c8-7fb1e0aa0f83",
+      "name": "Senator Filibuster",
+      "clip_code": "L3",
+      "reference_path": "production/voice-intake-20261117/clips/P-020/P-020_L3.wav",
+      "reference_sha256": "8313be1cc024998a24d7b991a6f082b60e29104b9228b4a0cb69ce80541ba385",
+      "duration_seconds": 14.82,
+      "reference_text": "the bill could save lives immediately which is precisely why we should spend another 17 hours defining the word immediately",
+      "script_text": "The bill could save lives immediately, which is precisely why we should spend another seventeen hours defining the word immediately.",
+      "transcript_basis": "Timestamped local Whisper ASR of the performance; script is kept separately",
+      "audition_reviewed": false,
+      "match_score": 0.95,
+      "source_filename": "2026_11_17_12_23_12.mp3",
+      "source_sha256": "72aaae2f8a60534c2f6cc28b4e96fc7b09b7a832c4006827de66f461295c3937",
+      "start_seconds": 308.22,
+      "end_seconds": 323.04
+    },
+    {
+      "canonical_id": "P-021",
+      "character_id": "607033cf-3535-5ae2-b7d9-b7802bf8c059",
+      "name": "District Distorter",
+      "clip_code": "L1",
+      "reference_path": "production/voice-intake-20261117/clips/P-021/P-021_L1.wav",
+      "reference_sha256": "bc6f2ca32f7dc30fc92c115603d7e8776995f52da72a8a4e68a40aca07e8c2a6",
+      "duration_seconds": 12.52,
+      "reference_text": "the voters have wanted a different representative so i drew a distinct shape just like a frightened pretzel and selected different voters",
+      "script_text": "The voters wanted a different representative, so I drew a district shaped like a frightened pretzel and selected different voters.",
+      "transcript_basis": "Timestamped local Whisper ASR of the performance; script is kept separately",
+      "audition_reviewed": false,
+      "match_score": 0.8372,
+      "source_filename": "2026_11_17_12_23_12.mp3",
+      "source_sha256": "72aaae2f8a60534c2f6cc28b4e96fc7b09b7a832c4006827de66f461295c3937",
+      "start_seconds": 368.54,
+      "end_seconds": 381.06
+    },
+    {
+      "canonical_id": "P-022",
+      "character_id": "dc5eb274-8ab1-5ce9-b059-8f3e086c1275",
+      "name": "The Lobby Goblin",
+      "clip_code": "L2",
+      "reference_path": "production/voice-intake-20261117/clips/P-022/P-022_L2.wav",
+      "reference_sha256": "77acf07d015e5c4f72ac393543b1c6d03c5fe12e3e7da29dc89a61aabe30d399",
+      "duration_seconds": 8.28,
+      "reference_text": "ordinary voters get a public comment box while i have thoughtfully arranged a private dinner with the person who empties it",
+      "script_text": "Ordinary voters get a public comment box, while I have thoughtfully arranged a private dinner with the person who empties it.",
+      "transcript_basis": "Timestamped local Whisper ASR of the performance; script is kept separately",
+      "audition_reviewed": false,
+      "match_score": 1.0,
+      "source_filename": "2026_11_17_12_23_12.mp3",
+      "source_sha256": "72aaae2f8a60534c2f6cc28b4e96fc7b09b7a832c4006827de66f461295c3937",
+      "start_seconds": 430.58,
+      "end_seconds": 438.86
+    },
+    {
+      "canonical_id": "P-023",
+      "character_id": "7f75273f-e14c-53fd-a582-dd87deb3d1af",
+      "name": "Patriot Prime",
+      "clip_code": "L1",
+      "reference_path": "production/voice-intake-20261117/clips/P-023/P-023_L1.wav",
+      "reference_sha256": "bed2a626f7e4e0de85b1cc3a8dd42352c292027909e0ba8ca1428557fc72564f",
+      "duration_seconds": 10.3,
+      "reference_text": "citizen loyalty is my highest priority immediately after defense contracts exclusive branding rights and whatever the board considers a national emergency",
+      "script_text": "Citizen loyalty is my highest priority, immediately after defense contracts, exclusive branding rights, and whatever the board considers a national emergency.",
+      "transcript_basis": "Timestamped local Whisper ASR of the performance; script is kept separately",
+      "audition_reviewed": false,
+      "match_score": 1.0,
+      "source_filename": "2026_11_17_12_23_12.mp3",
+      "source_sha256": "72aaae2f8a60534c2f6cc28b4e96fc7b09b7a832c4006827de66f461295c3937",
+      "start_seconds": 469.26,
+      "end_seconds": 479.56
+    },
+    {
+      "canonical_id": "P-028",
+      "character_id": "ee8b8b0b-c290-541e-8715-e8fc4c5dcee3",
+      "name": "Debt Ceiling Demon",
+      "clip_code": "L1",
+      "reference_path": "production/voice-intake-20261117/clips/P-028/P-028_L1.wav",
+      "reference_sha256": "0c9bab3e3a67aa17cff404fa2ec6c1be4a8a999eb1c67a434fdb333215cb91d0",
+      "duration_seconds": 8.26,
+      "reference_text": "the bills are due but i can still turn paying them into a thrilling contest over whose voters should suffer first",
+      "script_text": "The bills are already due, but I can still turn paying them into a thrilling contest over whose voters should suffer first.",
+      "transcript_basis": "Timestamped local Whisper ASR of the performance; script is kept separately",
+      "audition_reviewed": false,
+      "match_score": 0.9545,
+      "source_filename": "2026_11_17_12_23_12.mp3",
+      "source_sha256": "72aaae2f8a60534c2f6cc28b4e96fc7b09b7a832c4006827de66f461295c3937",
+      "start_seconds": 564.74,
+      "end_seconds": 573.0
+    },
+    {
+      "canonical_id": "P-029",
+      "character_id": "f55dd262-b7e7-536a-b25c-0a277b10bfe0",
+      "name": "Deficit Dragon",
+      "clip_code": "L2",
+      "reference_path": "production/voice-intake-20261117/clips/P-029/P-029_L2.wav",
+      "reference_sha256": "763ec6c88a80496e910c8aed44f051ec465a88fb1a6cd701eeabaad404168678",
+      "duration_seconds": 11.3,
+      "reference_text": "my treasure grows whenever politicians declare an emergency particularly the emergency where their friends desperately need a larger treasure",
+      "script_text": "My treasure grows whenever politicians declare an emergency, particularly the emergency where their friends desperately need a larger treasure.",
+      "transcript_basis": "Timestamped local Whisper ASR of the performance; script is kept separately",
+      "audition_reviewed": false,
+      "match_score": 1.0,
+      "source_filename": "2026_11_17_12_23_12.mp3",
+      "source_sha256": "72aaae2f8a60534c2f6cc28b4e96fc7b09b7a832c4006827de66f461295c3937",
+      "start_seconds": 633.99,
+      "end_seconds": 645.29
+    },
+    {
+      "canonical_id": "P-030",
+      "character_id": "ae57fa74-2b54-5ede-8c3d-d0147e91d391",
+      "name": "The Pollstergeist",
+      "clip_code": "L2",
+      "reference_path": "production/voice-intake-20261117/clips/P-030/P-030_L2.wav",
+      "reference_sha256": "ceb606a3d0b3023dda7ac1c3d612f46d3a5ae78f43a6bcfbde330a3d5b59c577",
+      "duration_seconds": 10.76,
+      "reference_text": "i haunted eight undecided households and a man eating soup so naturally the headline predicts the future of the entire republic",
+      "script_text": "I haunted eight undecided households and a man eating soup, so naturally the headline predicts the future of the entire republic.",
+      "transcript_basis": "Timestamped local Whisper ASR of the performance; script is kept separately",
+      "audition_reviewed": false,
+      "match_score": 1.0,
+      "source_filename": "2026_11_17_12_23_12.mp3",
+      "source_sha256": "72aaae2f8a60534c2f6cc28b4e96fc7b09b7a832c4006827de66f461295c3937",
+      "start_seconds": 696.1,
+      "end_seconds": 706.86
+    },
+    {
+      "canonical_id": "P-038",
+      "character_id": "3a727713-5c44-5adc-9b6e-ea590125ea45",
+      "name": "The Goy Boy",
+      "clip_code": "L1",
+      "reference_path": "production/voice-intake-20261117/clips/P-038/P-038_L1.wav",
+      "reference_sha256": "22255b0bbb6df8de1560f3fdf939c1ddb62225e14c7736b03f189b262e700aaf",
+      "duration_seconds": 11.23,
+      "reference_text": "i volunteer to defend the official position before learning what it was because confidence looks much better on camera than preparation",
+      "script_text": "I volunteered to defend the official position before learning what it was, because confidence looks much better on camera than preparation.",
+      "transcript_basis": "Timestamped local Whisper ASR of the performance; script is kept separately",
+      "audition_reviewed": false,
+      "match_score": 0.9524,
+      "source_filename": "2026_11_17_12_23_12.mp3",
+      "source_sha256": "72aaae2f8a60534c2f6cc28b4e96fc7b09b7a832c4006827de66f461295c3937",
+      "start_seconds": 805.28,
+      "end_seconds": 816.51
+    },
+    {
+      "canonical_id": "P-039",
+      "character_id": "4f32b206-7963-5bdd-917a-7e0466208369",
+      "name": "Iron Dome Daddy",
+      "clip_code": "L3",
+      "reference_path": "production/voice-intake-20261117/clips/P-039/P-039_L3.wav",
+      "reference_sha256": "f436aca73c096010af1e7e47e0ef7c72ee240085ac05eb4f2fdeb1ae40042dfe",
+      "duration_seconds": 8.42,
+      "reference_text": "my shield has impressive coverage although nobody has explained why basic accountability keeps finding a convenient gap in the system",
+      "script_text": "My shield has impressive coverage, although nobody has explained why basic accountability keeps finding a convenient gap in the system.",
+      "transcript_basis": "Timestamped local Whisper ASR of the performance; script is kept separately",
+      "audition_reviewed": false,
+      "match_score": 1.0,
+      "source_filename": "2026_11_17_12_23_12.mp3",
+      "source_sha256": "72aaae2f8a60534c2f6cc28b4e96fc7b09b7a832c4006827de66f461295c3937",
+      "start_seconds": 890.18,
+      "end_seconds": 898.6
+    },
+    {
+      "canonical_id": "P-073",
+      "character_id": "65faf2a0-1de3-5006-b254-c3590e48b1a9",
+      "name": "The Vatican Veto",
+      "clip_code": "L1",
+      "reference_path": "production/voice-intake-20261117/clips/P-073/P-073_L1.wav",
+      "reference_sha256": "6441a43e2553d3dfcd415bee4c4ae7a3f9cc36a1245e3888fdd867a560cce260",
+      "duration_seconds": 8.54,
+      "reference_text": "our institution welcomes difficult questions provided nobody expects the answers to disturb the furniture of authority",
+      "script_text": "Our institution welcomes difficult questions, provided nobody expects the answers to disturb the furniture of authority.",
+      "transcript_basis": "Timestamped local Whisper ASR of the performance; script is kept separately",
+      "audition_reviewed": false,
+      "match_score": 1.0,
+      "source_filename": "2026_11_17_12_23_12.mp3",
+      "source_sha256": "72aaae2f8a60534c2f6cc28b4e96fc7b09b7a832c4006827de66f461295c3937",
+      "start_seconds": 992.12,
+      "end_seconds": 1000.66
+    },
+    {
+      "canonical_id": "P-118",
+      "character_id": "c68d3491-bd1b-5ff4-8410-285e1fd7b9c5",
+      "name": "Pastor PayPal",
+      "clip_code": "OUT",
+      "reference_path": "production/voice-intake-20261117/clips/P-118/P-118_OUT.wav",
+      "reference_sha256": "dfdd758c67540adec958864196ecbcc2ac35da53708485731cff43e37aac7d0d",
+      "duration_seconds": 4.7,
+      "reference_text": "don't close that payment window while i'm still declaring your breakthrough",
+      "script_text": "Don't close that payment window while I'm still declaring your breakthrough!",
+      "transcript_basis": "Timestamped local Whisper ASR of the performance; script is kept separately",
+      "audition_reviewed": false,
+      "match_score": 1.0,
+      "source_filename": "2026_11_17_12_23_12.mp3",
+      "source_sha256": "72aaae2f8a60534c2f6cc28b4e96fc7b09b7a832c4006827de66f461295c3937",
+      "start_seconds": 1175.77,
+      "end_seconds": 1180.47
+    },
+    {
+      "canonical_id": "R-001",
+      "character_id": "143039f6-eceb-5ba0-a67c-9bc46ab4f00a",
+      "name": "Pope Prophetess",
+      "clip_code": "L2",
+      "reference_path": "production/voice-intake-20261117/clips/R-001/R-001_L2.wav",
+      "reference_sha256": "572919d0089b380734f8b5690489957cb1cd661f6a4418fc16322d571716b748",
+      "duration_seconds": 14.88,
+      "reference_text": "i welcome questions from every citizen provided the questions committee has first verified that the answers make me look wise",
+      "script_text": "I welcome questions from every citizen, provided the questions committee has first verified that the answers make me look wise.",
+      "transcript_basis": "Timestamped local Whisper ASR of the performance; script is kept separately",
+      "audition_reviewed": false,
+      "match_score": 1.0,
+      "source_filename": "2026_11_17_12_23_12.mp3",
+      "source_sha256": "72aaae2f8a60534c2f6cc28b4e96fc7b09b7a832c4006827de66f461295c3937",
+      "start_seconds": 1204.61,
+      "end_seconds": 1219.49
+    },
+    {
+      "canonical_id": "R-005",
+      "character_id": "2931d560-9422-5262-95ae-578d9ad07a2e",
+      "name": "Guru Gullible",
+      "clip_code": "L2",
+      "reference_path": "production/voice-intake-20261117/clips/R-005/R-005_L2.wav",
+      "reference_sha256": "c93a2f04eb6c45f71370fcf0cae42e87e5a56ae0083b40fa995a66b5884e3bb1",
+      "duration_seconds": 7.92,
+      "reference_text": "my retreat teaches independent thinking by asking students to repeat whichever life changing claim i am most recently heard at",
+      "script_text": "My retreat teaches independent thinking by asking students to repeat whichever life-changing claim I most recently heard at breakfast.",
+      "transcript_basis": "Timestamped local Whisper ASR of the performance; script is kept separately",
+      "audition_reviewed": false,
+      "match_score": 0.95,
+      "source_filename": "2026_11_17_12_23_12.mp3",
+      "source_sha256": "72aaae2f8a60534c2f6cc28b4e96fc7b09b7a832c4006827de66f461295c3937",
+      "start_seconds": 1283.04,
+      "end_seconds": 1290.96
+    },
+    {
+      "canonical_id": "R-006",
+      "character_id": "6376ada6-5da4-5e4c-8a06-f349e1e56667",
+      "name": "Master Manipulator",
+      "clip_code": "L1",
+      "reference_path": "production/voice-intake-20261117/clips/R-006/R-006_L1.wav",
+      "reference_sha256": "ba35e1e09ae98be3dfd183a9f2fc7a2b53d22e4622214e098d88e8d2bf871bcc",
+      "duration_seconds": 8.32,
+      "reference_text": "you are always free to leave my movement and everyone you love is always free to stop speaking to you afterward",
+      "script_text": "You are always free to leave my movement, and everyone you love is always free to stop speaking to you afterward.",
+      "transcript_basis": "Timestamped local Whisper ASR of the performance; script is kept separately",
+      "audition_reviewed": false,
+      "match_score": 1.0,
+      "source_filename": "2026_11_17_12_23_12.mp3",
+      "source_sha256": "72aaae2f8a60534c2f6cc28b4e96fc7b09b7a832c4006827de66f461295c3937",
+      "start_seconds": 1321.14,
+      "end_seconds": 1329.46
+    },
+    {
+      "canonical_id": "R-007",
+      "character_id": "889c5eb0-0b13-5bf7-84f3-0ce61fdc1bcc",
+      "name": "Prophet Doomsday",
+      "clip_code": "L2",
+      "reference_path": "production/voice-intake-20261117/clips/R-007/R-007_L2.wav",
+      "reference_sha256": "88f43bbbd52aa979080a04b902babcc79ca7581cf9731de4b3860ab3b4d8cb7c",
+      "duration_seconds": 14.12,
+      "reference_text": "my emergency survival fund remains open because the apocalypse keeps approaching at a speed remarkly compatible with monthly fundraising targets",
+      "script_text": "My emergency survival fund remains open because the apocalypse keeps approaching at a speed remarkably compatible with monthly fundraising targets.",
+      "transcript_basis": "Timestamped local Whisper ASR of the performance; script is kept separately",
+      "audition_reviewed": false,
+      "match_score": 0.95,
+      "source_filename": "2026_11_17_12_23_12.mp3",
+      "source_sha256": "72aaae2f8a60534c2f6cc28b4e96fc7b09b7a832c4006827de66f461295c3937",
+      "start_seconds": 1454.44,
+      "end_seconds": 1468.56
+    },
+    {
+      "canonical_id": "R-008",
+      "character_id": "d3ff4541-1a18-5569-9b71-6d9f74623115",
+      "name": "Reverend End Times",
+      "clip_code": "L1",
+      "reference_path": "production/voice-intake-20261117/clips/R-008/R-008_L1.wav",
+      "reference_sha256": "f0e1c310b064c8dd5908447fed40983146756a55a3733cb83a1d92283fe6e70b",
+      "duration_seconds": 13.82,
+      "reference_text": "the last days are upon us friends and our building campaign cannot afford to wait until the last days are officially confirmed",
+      "script_text": "The last days are upon us, friends, and our building campaign cannot afford to wait until the last days are officially confirmed.",
+      "transcript_basis": "Timestamped local Whisper ASR of the performance; script is kept separately",
+      "audition_reviewed": false,
+      "match_score": 1.0,
+      "source_filename": "2026_11_17_12_23_12.mp3",
+      "source_sha256": "72aaae2f8a60534c2f6cc28b4e96fc7b09b7a832c4006827de66f461295c3937",
+      "start_seconds": 1369.93,
+      "end_seconds": 1383.75
+    },
+    {
+      "canonical_id": "R-009",
+      "character_id": "7a01618d-7578-5cb2-80b1-2beff1f818b3",
+      "name": "Brother Brainwash",
+      "clip_code": "L3",
+      "reference_path": "production/voice-intake-20261117/clips/R-009/R-009_L3.wav",
+      "reference_sha256": "1fd75c7fc1c3eea8f15e8445282d945e39c521fef5ce37fd32b6b0d918e3d28c",
+      "duration_seconds": 7.12,
+      "reference_text": "the minister asks for loyal citizens so i taught the group to clap whenever the minister pauses to breathe",
+      "script_text": "The minister asked for loyal citizens, so I taught the group to clap whenever the minister pauses to breathe.",
+      "transcript_basis": "Timestamped local Whisper ASR of the performance; script is kept separately",
+      "audition_reviewed": false,
+      "match_score": 0.9474,
+      "source_filename": "2026_11_17_12_23_12.mp3",
+      "source_sha256": "72aaae2f8a60534c2f6cc28b4e96fc7b09b7a832c4006827de66f461295c3937",
+      "start_seconds": 1537.97,
+      "end_seconds": 1545.09
+    },
+    {
+      "canonical_id": "R-010",
+      "character_id": "f05839af-2a99-54a6-b596-c6202117eef6",
+      "name": "Messiah Maximus",
+      "clip_code": "L1",
+      "reference_path": "production/voice-intake-20261117/clips/R-010/R-010_L1.wav",
+      "reference_sha256": "e6dac576f45ba3390729b4e9cbe7ed4a1fb6af43e8432c4928df0d510f23d465",
+      "duration_seconds": 10.38,
+      "reference_text": "my movement requires a larger stadium because the ordinary stadium cannot adequately contain the humility of my historic national mission",
+      "script_text": "My movement requires a larger stadium because the ordinary stadium cannot adequately contain the humility of my historic national mission.",
+      "transcript_basis": "Timestamped local Whisper ASR of the performance; script is kept separately",
+      "audition_reviewed": false,
+      "match_score": 1.0,
+      "source_filename": "2026_11_17_12_23_12.mp3",
+      "source_sha256": "72aaae2f8a60534c2f6cc28b4e96fc7b09b7a832c4006827de66f461295c3937",
+      "start_seconds": 1565.6,
+      "end_seconds": 1575.98
+    },
+    {
+      "canonical_id": "R-012",
+      "character_id": "c0021d78-e1f4-551e-b71b-e8988f75977e",
+      "name": "Rabbi Revenue",
+      "clip_code": "L2",
+      "reference_path": "production/voice-intake-20261117/clips/R-012/R-012_L2.wav",
+      "reference_sha256": "4a545aaf30ddbf204a46681860f280192e1fbebd2b6b3a0d47645139e0b8a727",
+      "duration_seconds": 9.04,
+      "reference_text": "about why my community grants and i will explain the impressive size of my portrait on every envelope distributed by the council",
+      "script_text": "Ask about my community grants and I will explain the impressive size of my portrait on every envelope distributed by the council.",
+      "transcript_basis": "Timestamped local Whisper ASR of the performance; script is kept separately",
+      "audition_reviewed": false,
+      "match_score": 0.9545,
+      "source_filename": "2026_11_17_12_23_12.mp3",
+      "source_sha256": "72aaae2f8a60534c2f6cc28b4e96fc7b09b7a832c4006827de66f461295c3937",
+      "start_seconds": 1639.39,
+      "end_seconds": 1648.43
+    },
+    {
+      "canonical_id": "R-014",
+      "character_id": "117c577c-9810-5f49-9bc1-e8ab7b0ef835",
+      "name": "The Holy Lobbyist",
+      "clip_code": "L3",
+      "reference_path": "production/voice-intake-20261117/clips/R-014/R-014_L3.wav",
+      "reference_sha256": "8fced37383656bca2c5949a8a9080d696440a32e2bace3d69064d9ab8c6fefb2",
+      "duration_seconds": 12.77,
+      "reference_text": "my conscience remains entirely independent although its preferred legislation does arrive in the same envelope as my exclusive banquet invitations",
+      "script_text": "My conscience remains entirely independent, although its preferred legislation does arrive in the same envelope as my exclusive banquet invitations.",
+      "transcript_basis": "Timestamped local Whisper ASR of the performance; script is kept separately",
+      "audition_reviewed": false,
+      "match_score": 1.0,
+      "source_filename": "2026_11_17_12_23_12.mp3",
+      "source_sha256": "72aaae2f8a60534c2f6cc28b4e96fc7b09b7a832c4006827de66f461295c3937",
+      "start_seconds": 1703.64,
+      "end_seconds": 1716.41
+    },
+    {
+      "canonical_id": "R-015",
+      "character_id": "dbdbb6af-821b-5c2d-aab6-b931393fac5d",
+      "name": "Guru Goldfinger",
+      "clip_code": "L3",
+      "reference_path": "production/voice-intake-20261117/clips/R-015/R-015_L3.wav",
+      "reference_sha256": "cee377ea79bac26497afccb1fff119409b80518bf1353915668e33315c26ebe8",
+      "duration_seconds": 12.54,
+      "reference_text": "my golden touch transforms public grants into spiritual luxury which is why the retreat with marble fountains and the village still needs plumbing",
+      "script_text": "My golden touch transforms public grants into spiritual luxury, which is why the retreat has marble fountains and the village still needs plumbing.",
+      "transcript_basis": "Timestamped local Whisper ASR of the performance; script is kept separately",
+      "audition_reviewed": false,
+      "match_score": 0.9565,
+      "source_filename": "2026_11_17_12_23_12.mp3",
+      "source_sha256": "72aaae2f8a60534c2f6cc28b4e96fc7b09b7a832c4006827de66f461295c3937",
+      "start_seconds": 1764.31,
+      "end_seconds": 1776.85
+    },
+    {
+      "canonical_id": "R-016",
+      "character_id": "174aa068-b990-533b-a755-05c2f7d08ecd",
+      "name": "Guru Premium",
+      "clip_code": "L3",
+      "reference_path": "production/voice-intake-20261117/clips/R-016/R-016_L3.wav",
+      "reference_sha256": "b7d2d4cb7acef9f9402cb368a09d24057367572656f6a60603f43ef6ba67b304",
+      "duration_seconds": 9.0,
+      "reference_text": "inner peace is priceless which means my assistant and i must discuss a very serious price before you are allowed inside",
+      "script_text": "Your inner peace is priceless, which means my assistant and I must discuss a very serious price before you are allowed inside.",
+      "transcript_basis": "Timestamped local Whisper ASR of the performance; script is kept separately",
+      "audition_reviewed": false,
+      "match_score": 0.9545,
+      "source_filename": "2026_11_17_12_23_12.mp3",
+      "source_sha256": "72aaae2f8a60534c2f6cc28b4e96fc7b09b7a832c4006827de66f461295c3937",
+      "start_seconds": 1830.6,
+      "end_seconds": 1839.6
+    },
+    {
+      "canonical_id": "R-019",
+      "character_id": "a639a02d-dda0-5b2a-8acb-0f63783e4b2e",
+      "name": "Doctor Vibrations",
+      "clip_code": "L3",
+      "reference_path": "production/voice-intake-20261117/clips/R-019/R-019_L3.wav",
+      "reference_sha256": "6beb326599a0d458349d0ee3a54c250df26d7fd50c10c375d3ad53e1a9c00c97",
+      "duration_seconds": 13.6,
+      "reference_text": "i vibrated inside the hospital budget until the minister agreed to fund my vibration room instead of replacing the broken ambulance",
+      "script_text": "I vibrated beside the hospital budget until the minister agreed to fund my vibration room instead of replacing the broken ambulance.",
+      "transcript_basis": "Timestamped local Whisper ASR of the performance; script is kept separately",
+      "audition_reviewed": false,
+      "match_score": 0.9524,
+      "source_filename": "2026_11_17_12_23_12.mp3",
+      "source_sha256": "72aaae2f8a60534c2f6cc28b4e96fc7b09b7a832c4006827de66f461295c3937",
+      "start_seconds": 1884.52,
+      "end_seconds": 1898.12
+    }
+  ],
+  "recorded_characters": 35,
+  "limitations": "References are ASR-selected rehearsal candidates, not human-audition-approved voices. Scoped to Ian's 35 recorded characters."
+}

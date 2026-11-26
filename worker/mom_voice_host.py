@@ -11,6 +11,7 @@ import json
 import os
 import sys
 from pathlib import Path
+from phoneme_timing import build_timeline, validate_timeline
 
 
 RATE = 24000
@@ -133,21 +134,46 @@ def _render(pipe, request: dict, voice: str, base_speed: float) -> dict:
     temp_dir.mkdir(parents=True, exist_ok=True)
     speed = max(0.6, min(1.25, base_speed * _speed_multiplier(
         data_dir, str(request.get("character_id", "")), str(request.get("emotion", "idle")))))
-    chunks = []
-    for _, _, audio in pipe(text, voice=voice, speed=speed):
+    chunks, timing = [], []
+    sample_offset = 0
+    timing_error = ""
+    for result in pipe(text, voice=voice, speed=speed):
+        _, phonemes, audio = result
         chunk = np.asarray(audio.numpy() if hasattr(audio, "numpy") else audio,
                            dtype=np.float32).reshape(-1)
         if chunk.size:
             chunks.append(chunk)
+            durations = getattr(result, "pred_dur", None)
+            try:
+                if durations is None:
+                    raise ValueError("The speech engine did not return phoneme durations")
+                durations = durations.tolist() if hasattr(durations, "tolist") else list(durations)
+                timing.extend(build_timeline(phonemes, durations, int(chunk.size),
+                    sample_rate=RATE, vocab=pipe.model.vocab, start_ms=sample_offset * 1000 / RATE))
+            except (ValueError, TypeError, AttributeError) as error:
+                timing_error = str(error)
+            sample_offset += int(chunk.size)
     if not chunks:
         raise RuntimeError("Kokoro returned no audio")
     audio = np.concatenate(chunks)
     audio = _pitch_adjust(audio, str(request.get("character_id", "")),
                           str(request.get("emotion", "idle")))
+    if timing_error:
+        timing = []
+    elif sample_offset:
+        scale = len(audio) / sample_offset
+        timing = [{**event, "start_ms": round(event["start_ms"] * scale, 3),
+                   "end_ms": round(event["end_ms"] * scale, 3)} for event in timing]
+        try:
+            timing = validate_timeline(timing, len(audio) * 1000 / RATE)
+        except ValueError as error:
+            timing, timing_error = [], str(error)
     path = temp_dir / f"mom-voice-{rid}.wav"
     sf.write(str(path), np.clip(audio, -1.0, 1.0), RATE, format="WAV", subtype="PCM_16")
     return {"id": rid, "wav": path.name, "sample_rate": RATE,
-            "samples": int(len(audio))}
+            "samples": int(len(audio)), "phoneme_timing": timing,
+            "timing_source": "kokoro_pred_dur" if timing else "unavailable",
+            "timing_error": timing_error}
 
 
 def main() -> int:
@@ -167,10 +193,13 @@ def main() -> int:
     voice, speed = _settings()
     try:
         with contextlib.redirect_stdout(log), contextlib.redirect_stderr(log):
+            log.write('Starting cached MOM CPU voice imports.\n')
             import torch
+            log.write('Torch imported; loading the cached Kokoro pipeline.\n')
             torch.set_num_threads(max(1, min(4, os.cpu_count() or 1)))
             from kokoro import KPipeline
             pipe = KPipeline(lang_code=voice[0], device="cpu")
+            log.write('Cached MOM CPU pipeline ready.\n')
         protocol_out.write(json.dumps({"ready": True}) + "\n")
         protocol_out.flush()
         for line in sys.stdin:

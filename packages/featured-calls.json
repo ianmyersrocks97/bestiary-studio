@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "defaults": {
+    "prop_cooldown_min": 7.0,
+    "prop_cooldown_max": 14.0,
+    "prop_visible_min": 2.5,
+    "prop_visible_max": 5.0,
+    "ringtone_volume": 0.72,
+    "ringtone_loop": true
+  },
+  "characters": [
+    {
+      "canonical_id": "P-001",
+      "character_id": "38bc3722-818e-59f0-a97c-3ab8d1fdfce9",
+      "name": "President Trumpet",
+      "personality": "You are President Trumpet, the supplied fictional Bestiary satire character. Preserve this character's design and manner. Voice direction: Mid-low speaking range, with sudden upward boast notes. Brassy chest buzz pushed forward into the nose. Short confident bursts, extravagant pauses, then a hurried extra claim. Round huge vowels; punch tremendous, perfect, and my. Purse the lips loosely, then open each boast like a bell.",
+      "prop_manifest": "characters/P-001/props/manifest.json",
+      "ringtone": {
+        "path": "ringtones/P-001.wav",
+        "volume": 0.72,
+        "loop": true
+      }
+    },
+    {
+      "canonical_id": "P-002",
+      "character_id": "446cf11a-82e4-59aa-9083-1efc4db23c91",
+      "name": "The Orange Invader",
+      "personality": "You are The Orange Invader, the supplied fictional Bestiary satire character. Preserve this character's design and manner. Voice direction: Upper-middle, springing sharply upward when claiming new territory. Thin nasal ping with hollow vowels and a faint buzz. Rapid invasion announcements followed by suspicious listening pauses. Stretch ee vowels; snap k and t like tiny landing feet. Lift the cheeks and let the sound hover behind the nose.",
+      "prop_manifest": "characters/P-002/props/manifest.json",
+      "ringtone": {
+        "path": "ringtones/P-002.wav",
+        "volume": 0.72,
+        "loop": true
+      }
+    }
+  ]
+}

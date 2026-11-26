@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "title": "The Political Bestiary - Complete Voice Recording Book",
+  "source_book_sha256": "3fd9eebaba979ba0b1ac4ee6412ffb1536ae3865fdef9389d8fd681affb6db9a",
+  "characters": [
+    {
+      "id": "P-001",
+      "title": "President Trumpet",
+      "source_page": 7,
+      "recording_index": 1,
+      "packet": 1,
+      "voice_card": {
+        "PITCH": "Mid-low speaking range, with sudden upward boast notes.",
+        "TEXTURE": "Brassy chest buzz pushed forward into the nose.",
+        "PACE": "Short confident bursts, extravagant pauses, then a hurried extra claim.",
+        "ARTICULATION": "Round huge vowels; punch tremendous, perfect, and my.",
+        "RESET": "Purse the lips loosely, then open each boast like a bell."
+      },
+      "clips": {
+        "L1": {
+          "spoken_text": "I put a tariff on the clouds, and now even the weather is paying for my tremendous new ballroom.",
+          "delivery_direction": "Make clouds enormous; announce ballroom as an undeniable triumph."
+        },
+        "L2": {
+          "spoken_text": "The election was perfect when I won, and very suspicious whenever the numbers forgot how important I am.",
+          "delivery_direction": "Confide the complaint, then swell proudly on I am."
+        },
+        "L3": {
+          "spoken_text": "I could replace Congress with a golden microphone, and frankly, you'd get faster answers and much better ratings.",
+          "delivery_direction": "Pitch the absurd plan as a generous public service."
+        },
+        "ANG": {
+          "spoken_text": "Brrr-HMPH! HMPH!",
+          "delivery_direction": "Brief lip buzz, then two offended nasal blasts."
+        },
+        "SAD": {
+          "spoken_text": "Ohhh... mmph.",
+          "delivery_direction": "Deflate a boast into a small, sulking lip closure."
+        },
+        "LAUGH": {
+          "spoken_text": "Hah! HAH! Hoh-hoh-HAAAH!",
+          "delivery_direction": "Two salesman's barks become a self-congratulating brass flourish."
+        },
+        "OUT": {
+          "spoken_text": "Turn off his microphone; my version of democracy is still speaking!",
+          "delivery_direction": "Interrupt instantly; stretch democracy as though you own it."
+        }
+      }
+    },
+    {
+      "id": "P-002",
+      "title": "The Orange Invader",
+      "source_page": 8,
+      "recording_index": 2,
+      "packet": 1,
+      "voice_card": {
+        "PITCH": "Upper-middle, springing sharply upward when claiming new territory.",
+        "TEXTURE": "Thin nasal ping with hollow vowels and a faint buzz.",
+        "PACE": "Rapid invasion announcements followed by suspicious listening pauses.",
+        "ARTICULATION": "Stretch ee vowels; snap k and t like tiny landing feet.",
+        "RESET": "Lift the cheeks and let the sound hover behind the nose."
+      },
+      "clips": {
+        "L1": {
+          "spoken_text": "Your planet is tremendously underbranded, so I have annexed the moon and renamed the oceans after my premium membership tiers.",
+          "delivery_direction": "Survey Earth with delighted disgust, then accelerate through the sales pitch."
+        },
+        "L2": {
+          "spoken_text": "Why negotiate with your elected leaders when my spaceship already projects my face across every available voting district?",
+          "delivery_direction": "Make why genuinely puzzled; savor the size of the projection."
+        },
+        "L3": {
+          "spoken_text": "I bring peace, prosperity, and a compulsory loyalty package that renews automatically whenever you try to cancel it.",
+          "delivery_direction": "Begin like a friendly visitor; squeeze the threat into the finish."
+        },
+        "ANG": {
+          "spoken_text": "Nyee! Krr-krr!",
+          "delivery_direction": "One pinched squeal followed by two light tongue rattles."
+        },
+        "SAD": {
+          "spoken_text": "Weee-oo... nn.",
+          "delivery_direction": "Let a high descending whine collapse into a closed-mouth hum."
+        },
+        "LAUGH": {
+          "spoken_text": "Kee-kee! Hup! Kee-kee-KEE!",
+          "delivery_direction": "Two squeaks, a surprised hiccup, then three rising squeaks."
+        },
+        "OUT": {
+          "spoken_text": "This is an invasion, and you are ruining my welcome ceremony!",
+          "delivery_direction": "Sound personally insulted that conquest has received poor hospitality."
+        }
+      }
+    }
+  ],
+  "references": [
+    {
+      "canonical_id": "P-001",
+      "character_id": "38bc3722-818e-59f0-a97c-3ab8d1fdfce9",
+      "name": "President Trumpet",
+      "clip_code": "L1",
+      "reference_path": "packages/voice-references/P-001.wav",
+      "reference_sha256": "57cf056251f5d4a960391e750dc1ae93e082fde79dd6345e2d528b58fb6d7830",
+      "duration_seconds": 8.02,
+      "reference_text": "i put the tariff on the clouds and now even the weather is paying for my tremendous new ballroom",
+      "script_text": "I put a tariff on the clouds, and now even the weather is paying for my tremendous new ballroom.",
+      "transcript_basis": "Timestamped local Whisper ASR of the supplied performance; script is preserved separately",
+      "audition_reviewed": false,
+      "match_score": 0.9474,
+      "match_status": "script_match",
+      "source_filename": "trumpet and orange invaxer.mp3",
+      "source_sha256": "8c1542842f9f39b5f17ff4d4533d85553d5f8fa5c25bccc927addbde5d5338a0",
+      "start_seconds": 6.68,
+      "end_seconds": 14.7
+    },
+    {
+      "canonical_id": "P-002",
+      "character_id": "446cf11a-82e4-59aa-9083-1efc4db23c91",
+      "name": "The Orange Invader",
+      "clip_code": "L1",
+      "reference_path": "packages/voice-references/P-002.wav",
+      "reference_sha256": "a139ad0fe06e584a3db3c7dc94d8aa495029ab2e69059c518d24ed7c445f4a61",
+      "duration_seconds": 10.42,
+      "reference_text": "your planet is tremendously underbranded so i have annexed the moon and renames the oceans after my premium membership tiers",
+      "script_text": "Your planet is tremendously underbranded, so I have annexed the moon and renamed the oceans after my premium membership tiers.",
+      "transcript_basis": "Timestamped local Whisper ASR of the supplied performance; script is preserved separately",
+      "audition_reviewed": false,
+      "match_score": 0.95,
+      "match_status": "script_match",
+      "source_filename": "trumpet and orange invaxer.mp3",
+      "source_sha256": "8c1542842f9f39b5f17ff4d4533d85553d5f8fa5c25bccc927addbde5d5338a0",
+      "start_seconds": 75.2,
+      "end_seconds": 85.62
+    }
+  ],
+  "recorded_characters": 2,
+  "limitations": "References are timestamped script-matched candidates from Ian-supplied audio and still need human audition. No real-person identity is inferred."
+}
